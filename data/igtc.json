@@ -42,58 +42,6 @@
    ]
   },
   {
-   "key": "nur-pro",
-   "name": "24h Nürburgring – Prolog",
-   "venue": "Nürburgring Nordschleife",
-   "tz": "Europe/Berlin",
-   "sessions": [
-    {
-     "key": "t",
-     "title": "Testfahrten / Prolog",
-     "date": "2027-04-02",
-     "days": 2
-    }
-   ],
-   "tv": "kostenloser YouTube-Stream"
-  },
-  {
-   "key": "nur-qual",
-   "name": "24h Nürburgring – Qualifiers",
-   "venue": "Nürburgring Nordschleife",
-   "tz": "Europe/Berlin",
-   "sessions": [
-    {
-     "key": "q",
-     "title": "Qualifying",
-     "start": "2027-04-30T15:00",
-     "minutes": 120,
-     "confirmed": false
-    },
-    {
-     "key": "race1",
-     "title": "Rennen 1",
-     "start": "2027-05-01T17:25",
-     "minutes": 275,
-     "confirmed": false
-    },
-    {
-     "key": "tq",
-     "title": "Top-Qualifying",
-     "start": "2027-05-02T10:35",
-     "minutes": 95,
-     "confirmed": false
-    },
-    {
-     "key": "race2",
-     "title": "Rennen 2",
-     "start": "2027-05-02T12:55",
-     "minutes": 275,
-     "confirmed": false
-    }
-   ],
-   "tv": "kostenloser YouTube-Stream"
-  },
-  {
    "key": "r03",
    "name": "24h Nürburgring",
    "venue": "Nürburgring Nordschleife",
