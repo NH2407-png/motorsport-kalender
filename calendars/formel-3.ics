@@ -1,0 +1,533 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//formel-3//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formel 3
+X-WR-CALDESC:Formel 3 – alle Sessions. TV in Deutschland: Sky Sport F1 / 
+ WOW (bisher im Rahmen der F1-Wochenenden)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#9E9E9E
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:formel-3-r01-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T073000Z
+DTEND:20270312T081500Z
+SUMMARY:F3 Bahrain · Training (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T095500Z
+DTEND:20270312T102500Z
+SUMMARY:F3 Bahrain · Qualifying (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r01-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T093000Z
+DTEND:20270313T101000Z
+SUMMARY:F3 Bahrain · Sprintrennen (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r01-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270314T084500Z
+DTEND:20270314T093000Z
+SUMMARY:F3 Bahrain · Hauptrennen (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r02-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270319T093000Z
+DTEND:20270319T101500Z
+SUMMARY:F3 Saudi-Arabien · Training (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270319T115500Z
+DTEND:20270319T122500Z
+SUMMARY:F3 Saudi-Arabien · Qualifying (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r02-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T103000Z
+DTEND:20270320T111000Z
+SUMMARY:F3 Saudi-Arabien · Sprintrennen (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r02-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270321T104500Z
+DTEND:20270321T113000Z
+SUMMARY:F3 Saudi-Arabien · Hauptrennen (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r03-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270401T213000Z
+DTEND:20270401T221500Z
+SUMMARY:F3 Australien · Training (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270401T235500Z
+DTEND:20270402T002500Z
+SUMMARY:F3 Australien · Qualifying (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r03-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T213000Z
+DTEND:20270402T221000Z
+SUMMARY:F3 Australien · Sprintrennen (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r03-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T224500Z
+DTEND:20270403T233000Z
+SUMMARY:F3 Australien · Hauptrennen (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r04-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T123000Z
+DTEND:20270521T131500Z
+SUMMARY:F3 Kanada · Training (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T145500Z
+DTEND:20270521T152500Z
+SUMMARY:F3 Kanada · Qualifying (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r04-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T133000Z
+DTEND:20270522T141000Z
+SUMMARY:F3 Kanada · Sprintrennen (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r04-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270523T114500Z
+DTEND:20270523T123000Z
+SUMMARY:F3 Kanada · Hauptrennen (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r05-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T063000Z
+DTEND:20270604T071500Z
+SUMMARY:F3 Monaco · Training (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T085500Z
+DTEND:20270604T092500Z
+SUMMARY:F3 Monaco · Qualifying (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r05-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T073000Z
+DTEND:20270605T081000Z
+SUMMARY:F3 Monaco · Sprintrennen (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r05-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270606T064500Z
+DTEND:20270606T073000Z
+SUMMARY:F3 Monaco · Hauptrennen (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r06-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T073000Z
+DTEND:20270702T081500Z
+SUMMARY:F3 Großbritannien · Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T095500Z
+DTEND:20270702T102500Z
+SUMMARY:F3 Großbritannien · Qualifying (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r06-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T083000Z
+DTEND:20270703T091000Z
+SUMMARY:F3 Großbritannien · Sprintrennen (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r06-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T074500Z
+DTEND:20270704T083000Z
+SUMMARY:F3 Großbritannien · Hauptrennen (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r07-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T073000Z
+DTEND:20270709T081500Z
+SUMMARY:F3 Österreich · Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T095500Z
+DTEND:20270709T102500Z
+SUMMARY:F3 Österreich · Qualifying (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r07-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T073000Z
+DTEND:20270710T081000Z
+SUMMARY:F3 Österreich · Sprintrennen (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r07-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T064500Z
+DTEND:20270711T073000Z
+SUMMARY:F3 Österreich · Hauptrennen (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r08-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T063000Z
+DTEND:20270903T071500Z
+SUMMARY:F3 Italien · Training (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r08-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T085500Z
+DTEND:20270903T092500Z
+SUMMARY:F3 Italien · Qualifying (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r08-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T073000Z
+DTEND:20270904T081000Z
+SUMMARY:F3 Italien · Sprintrennen (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r08-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T064500Z
+DTEND:20270905T073000Z
+SUMMARY:F3 Italien · Hauptrennen (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r09-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T073000Z
+DTEND:20270910T081500Z
+SUMMARY:F3 Spanien · Training (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r09-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T095500Z
+DTEND:20270910T102500Z
+SUMMARY:F3 Spanien · Qualifying (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r09-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T073000Z
+DTEND:20270911T081000Z
+SUMMARY:F3 Spanien · Sprintrennen (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r09-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270912T064500Z
+DTEND:20270912T073000Z
+SUMMARY:F3 Spanien · Hauptrennen (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r10-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T063000Z
+DTEND:20271001T071500Z
+SUMMARY:F3 Türkei · Training (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r10-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T085500Z
+DTEND:20271001T092500Z
+SUMMARY:F3 Türkei · Qualifying (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r10-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T063000Z
+DTEND:20271002T071000Z
+SUMMARY:F3 Türkei · Sprintrennen (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-3-r10-feature@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T054500Z
+DTEND:20271003T063000Z
+SUMMARY:F3 Türkei · Hauptrennen (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (bisher im Rahmen der F1-
+ Wochenenden)\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

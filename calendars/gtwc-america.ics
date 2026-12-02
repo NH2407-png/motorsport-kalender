@@ -1,0 +1,340 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//gtwc-america//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GT World Challenge America
+X-WR-CALDESC:GT World Challenge America – alle Sessions. TV in Deutschlan
+ d: kostenloser Livestream auf YouTube (GT World)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#43A047
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gtwc-america-r01-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T180000Z
+DTEND:20270402T193000Z
+SUMMARY:GTWC AM Sonoma · 1. Training (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r01-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T223000Z
+DTEND:20270403T000000Z
+SUMMARY:GTWC AM Sonoma · 2. Training (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T180000Z
+DTEND:20270403T190000Z
+SUMMARY:GTWC AM Sonoma · Qualifying (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T190000Z
+DTEND:20270404T220000Z
+SUMMARY:GTWC AM Sonoma · Rennen (3h) (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r02-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270507T160000Z
+DTEND:20270507T180000Z
+SUMMARY:GTWC AM Texas 8 Hour · Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nAuch La
+ uf zur Intercontinental GT Challenge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T200000Z
+DTEND:20270508T210000Z
+SUMMARY:GTWC AM Texas 8 Hour · Qualifying (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nAuch La
+ uf zur Intercontinental GT Challenge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270509T150000Z
+DTEND:20270509T230000Z
+SUMMARY:GTWC AM Texas 8 Hour · Rennen (8h) (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nAuch La
+ uf zur Intercontinental GT Challenge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r03-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T150000Z
+DTEND:20270521T163000Z
+SUMMARY:GTWC AM Watkins Glen · 1. Training (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r03-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T193000Z
+DTEND:20270521T210000Z
+SUMMARY:GTWC AM Watkins Glen · 2. Training (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T150000Z
+DTEND:20270522T160000Z
+SUMMARY:GTWC AM Watkins Glen · Qualifying (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270523T160000Z
+DTEND:20270523T190000Z
+SUMMARY:GTWC AM Watkins Glen · Rennen (3h) (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r04-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T150000Z
+DTEND:20270618T163000Z
+SUMMARY:GTWC AM Road Atlanta · 1. Training (vorläufig)
+LOCATION:Michelin Raceway Road Atlanta
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r04-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T193000Z
+DTEND:20270618T210000Z
+SUMMARY:GTWC AM Road Atlanta · 2. Training (vorläufig)
+LOCATION:Michelin Raceway Road Atlanta
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:GTWC AM Road Atlanta · Qualifying (vorläufig)
+LOCATION:Michelin Raceway Road Atlanta
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270620T160000Z
+DTEND:20270620T190000Z
+SUMMARY:GTWC AM Road Atlanta · Rennen (3h) (vorläufig)
+LOCATION:Michelin Raceway Road Atlanta
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r05-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270827T160000Z
+DTEND:20270827T173000Z
+SUMMARY:GTWC AM Road America · 1. Training (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r05-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270827T203000Z
+DTEND:20270827T220000Z
+SUMMARY:GTWC AM Road America · 2. Training (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T160000Z
+DTEND:20270828T170000Z
+SUMMARY:GTWC AM Road America · Qualifying (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270829T170000Z
+DTEND:20270829T200000Z
+SUMMARY:GTWC AM Road America · Rennen (3h) (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r06-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T160000Z
+DTEND:20270910T173000Z
+SUMMARY:GTWC AM Barber · 1. Training (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r06-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T203000Z
+DTEND:20270910T220000Z
+SUMMARY:GTWC AM Barber · 2. Training (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T160000Z
+DTEND:20270911T170000Z
+SUMMARY:GTWC AM Barber · Qualifying (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270912T170000Z
+DTEND:20270912T200000Z
+SUMMARY:GTWC AM Barber · Rennen (3h) (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r07-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T150000Z
+DTEND:20271001T163000Z
+SUMMARY:GTWC AM Indianapolis · 1. Training (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r07-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T193000Z
+DTEND:20271001T210000Z
+SUMMARY:GTWC AM Indianapolis · 2. Training (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T150000Z
+DTEND:20271002T160000Z
+SUMMARY:GTWC AM Indianapolis · Qualifying (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-america-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T160000Z
+DTEND:20271003T190000Z
+SUMMARY:GTWC AM Indianapolis · Rennen (3h) (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

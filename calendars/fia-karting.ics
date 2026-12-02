@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//fia-karting//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIA Karting-WM/EM
+X-WR-CALDESC:FIA Karting-WM/EM – alle Sessions. TV in Deutschland: kosten
+ loser Livestream auf dem YouTube-Kanal FIA Karting Kalender 2027 noch nich
+ t veröffentlicht – Termine werden ergänzt\, sobald die FIA sie bestät
+ igt.
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#607D8B
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+END:VCALENDAR

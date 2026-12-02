@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//igtc//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intercontinental GT Challenge
+X-WR-CALDESC:Intercontinental GT Challenge – alle Sessions. TV in Deutsch
+ land: kostenloser Livestream auf YouTube (GT World)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#1B5E20
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:igtc-r01-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270211T220000Z
+DTEND:20270212T000000Z
+SUMMARY:IGTC 12h Bathurst · Training (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270213T000000Z
+DTEND:20270213T010000Z
+SUMMARY:IGTC 12h Bathurst · Qualifying (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r01-shoot@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270213T043000Z
+DTEND:20270213T051000Z
+SUMMARY:IGTC 12h Bathurst · Top-10-Shootout (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270213T184500Z
+DTEND:20270214T064500Z
+SUMMARY:IGTC 12h Bathurst · Rennen (12h) (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r02-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270507T160000Z
+DTEND:20270507T180000Z
+SUMMARY:IGTC Texas 8 Hour · Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T200000Z
+DTEND:20270508T210000Z
+SUMMARY:IGTC Texas 8 Hour · Qualifying (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270509T150000Z
+DTEND:20270509T230000Z
+SUMMARY:IGTC Texas 8 Hour · Rennen (8h) (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270527T111500Z
+DTEND:20270527T131500Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 1 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270527T181500Z
+DTEND:20270527T204500Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 2 (Nacht) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-tq1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T065000Z
+DTEND:20270528T072500Z
+SUMMARY:IGTC 24h Nürburgring · Top-Qualifying 1 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-tq2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T074500Z
+DTEND:20270528T082000Z
+SUMMARY:IGTC 24h Nürburgring · Top-Qualifying 2 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T095500Z
+DTEND:20270528T115000Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 3 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T130000Z
+DTEND:20270530T130000Z
+SUMMARY:IGTC 24h Nürburgring · Rennen (24h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T110000Z
+DTEND:20270624T123000Z
+SUMMARY:IGTC 24h Spa · Freies Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T153000Z
+DTEND:20270624T163000Z
+SUMMARY:IGTC 24h Spa · Pre-Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T184500Z
+DTEND:20270624T194500Z
+SUMMARY:IGTC 24h Spa · Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-sp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270625T141500Z
+DTEND:20270625T151500Z
+SUMMARY:IGTC 24h Spa · Superpole (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-wu@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T093000Z
+DTEND:20270626T095000Z
+SUMMARY:IGTC 24h Spa · Warm-up (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T143000Z
+DTEND:20270627T143000Z
+SUMMARY:IGTC 24h Spa · Rennen (24h) (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r05-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T010000Z
+DTEND:20270904T023000Z
+SUMMARY:IGTC Suzuka 1000 km · Training (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nGemeins
+ ames Event mit der Super GT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T053000Z
+DTEND:20270904T063000Z
+SUMMARY:IGTC Suzuka 1000 km · Qualifying (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nGemeins
+ ames Event mit der Super GT
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T030000Z
+DTEND:20270905T090000Z
+SUMMARY:IGTC Suzuka 1000 km · Rennen (1000 km) (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.\nGemeins
+ ames Event mit der Super GT
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

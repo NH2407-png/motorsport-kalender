@@ -1,0 +1,261 @@
+{
+ "id": "gtwc-australia",
+ "name": "GT World Challenge Australia",
+ "short": "GTWC AUS",
+ "color": "#A5D6A7",
+ "tv": "kostenloser Livestream auf YouTube (GT World)",
+ "note": "Lauf 6 noch nicht bekannt gegeben.",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Phillip Island",
+   "venue": "Phillip Island",
+   "tz": "Australia/Melbourne",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-16T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-16T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-04-17T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-04-17T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-04-18T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-04-18T12:00",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "The Bend",
+   "venue": "The Bend Motorsport Park",
+   "tz": "Australia/Adelaide",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-05-28T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-05-28T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-29T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-05-29T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-05-30T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-05-30T12:00",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Sydney",
+   "venue": "Sydney Motorsport Park",
+   "tz": "Australia/Sydney",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-07-23T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-07-23T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-07-24T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-07-24T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-07-25T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-07-25T12:00",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Queensland",
+   "venue": "Queensland Raceway",
+   "tz": "Australia/Brisbane",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-17T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-09-17T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-09-18T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-09-18T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-09-19T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-09-19T12:00",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Bathurst",
+   "venue": "Mount Panorama",
+   "tz": "Australia/Sydney",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-10-29T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-10-29T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-10-30T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-10-30T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-10-31T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-10-31T12:00",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

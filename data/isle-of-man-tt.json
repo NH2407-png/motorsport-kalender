@@ -1,0 +1,130 @@
+{
+ "id": "isle-of-man-tt",
+ "name": "Isle of Man TT",
+ "short": "TT",
+ "color": "#880E4F",
+ "tv": "TT+ (offizieller Stream)",
+ "events": [
+  {
+   "key": "2027",
+   "name": "Isle of Man TT",
+   "venue": "Snaefell Mountain Course, Isle of Man",
+   "tz": "Europe/Isle_of_Man",
+   "sessions": [
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-31T18:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-06-01T18:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "q3",
+     "title": "Qualifying 3",
+     "start": "2027-06-02T18:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "q4",
+     "title": "Qualifying 4",
+     "start": "2027-06-03T18:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "q5",
+     "title": "Qualifying 5",
+     "start": "2027-06-04T18:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "sbk",
+     "title": "Superbike TT (6 Runden)",
+     "start": "2027-06-05T11:00",
+     "minutes": 110,
+     "confirmed": false
+    },
+    {
+     "key": "ss1",
+     "title": "Supersport TT Rennen 1 (4 Runden)",
+     "start": "2027-06-06T11:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "res1",
+     "title": "Reservetag",
+     "date": "2027-06-07",
+     "days": 1
+    },
+    {
+     "key": "stk",
+     "title": "Superstock TT (4 Runden)",
+     "start": "2027-06-08T10:45",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "sc1",
+     "title": "Sidecar TT Rennen 1 (2 Runden)",
+     "start": "2027-06-08T13:45",
+     "minutes": 45,
+     "confirmed": false,
+     "note": "Sidecar-Klasse nur unter Vorbehalt"
+    },
+    {
+     "key": "ss2",
+     "title": "Supersport TT Rennen 2 (4 Runden)",
+     "start": "2027-06-09T10:45",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "spb1",
+     "title": "Sportbike TT Rennen 1 (4 Runden)",
+     "start": "2027-06-09T13:30",
+     "minutes": 80,
+     "confirmed": false
+    },
+    {
+     "key": "res2",
+     "title": "Reservetag",
+     "date": "2027-06-10",
+     "days": 1
+    },
+    {
+     "key": "senior",
+     "title": "100. Senior TT (6 Runden)",
+     "start": "2027-06-11T11:00",
+     "minutes": 110,
+     "confirmed": false
+    },
+    {
+     "key": "sc2",
+     "title": "Sidecar TT Rennen 2 (2 Runden)",
+     "start": "2027-06-12T10:45",
+     "minutes": 45,
+     "confirmed": false,
+     "note": "Sidecar-Klasse nur unter Vorbehalt"
+    },
+    {
+     "key": "spb2",
+     "title": "Sportbike TT Rennen 2 (4 Runden)",
+     "start": "2027-06-12T13:30",
+     "minutes": 80,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

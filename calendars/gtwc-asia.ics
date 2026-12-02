@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//gtwc-asia//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GT World Challenge Asia
+X-WR-CALDESC:GT World Challenge Asia – alle Sessions. TV in Deutschland: 
+ kostenloser Livestream auf YouTube (GT World)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#66BB6A
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gtwc-asia-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T020000Z
+DTEND:20270402T030000Z
+SUMMARY:GTWC Asia Sepang · 1. Training (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r01-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T060000Z
+DTEND:20270402T070000Z
+SUMMARY:GTWC Asia Sepang · 2. Training (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r01-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T010000Z
+DTEND:20270403T013000Z
+SUMMARY:GTWC Asia Sepang · Qualifying 1 (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r01-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T071500Z
+DTEND:20270403T081500Z
+SUMMARY:GTWC Asia Sepang · Rennen 1 (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r01-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T010000Z
+DTEND:20270404T013000Z
+SUMMARY:GTWC Asia Sepang · Qualifying 2 (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r01-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T033000Z
+DTEND:20270404T043000Z
+SUMMARY:GTWC Asia Sepang · Rennen 2 (vorläufig)
+LOCATION:Sepang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T030000Z
+DTEND:20270430T040000Z
+SUMMARY:GTWC Asia Buriram · 1. Training (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T070000Z
+DTEND:20270430T080000Z
+SUMMARY:GTWC Asia Buriram · 2. Training (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T020000Z
+DTEND:20270501T023000Z
+SUMMARY:GTWC Asia Buriram · Qualifying 1 (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T081500Z
+DTEND:20270501T091500Z
+SUMMARY:GTWC Asia Buriram · Rennen 1 (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T020000Z
+DTEND:20270502T023000Z
+SUMMARY:GTWC Asia Buriram · Qualifying 2 (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r02-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T043000Z
+DTEND:20270502T053000Z
+SUMMARY:GTWC Asia Buriram · Rennen 2 (vorläufig)
+LOCATION:Chang International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270611T010000Z
+DTEND:20270611T020000Z
+SUMMARY:GTWC Asia Suzuka · 1. Training (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270611T050000Z
+DTEND:20270611T060000Z
+SUMMARY:GTWC Asia Suzuka · 2. Training (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T000000Z
+DTEND:20270612T003000Z
+SUMMARY:GTWC Asia Suzuka · Qualifying 1 (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T061500Z
+DTEND:20270612T071500Z
+SUMMARY:GTWC Asia Suzuka · Rennen 1 (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270613T000000Z
+DTEND:20270613T003000Z
+SUMMARY:GTWC Asia Suzuka · Qualifying 2 (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r03-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270613T023000Z
+DTEND:20270613T033000Z
+SUMMARY:GTWC Asia Suzuka · Rennen 2 (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T010000Z
+DTEND:20270709T020000Z
+SUMMARY:GTWC Asia Fuji · 1. Training (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T050000Z
+DTEND:20270709T060000Z
+SUMMARY:GTWC Asia Fuji · 2. Training (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T000000Z
+DTEND:20270710T003000Z
+SUMMARY:GTWC Asia Fuji · Qualifying 1 (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T061500Z
+DTEND:20270710T071500Z
+SUMMARY:GTWC Asia Fuji · Rennen 1 (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T000000Z
+DTEND:20270711T003000Z
+SUMMARY:GTWC Asia Fuji · Qualifying 2 (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r04-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T023000Z
+DTEND:20270711T033000Z
+SUMMARY:GTWC Asia Fuji · Rennen 2 (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T020000Z
+DTEND:20271001T030000Z
+SUMMARY:GTWC Asia Peking · 1. Training (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T060000Z
+DTEND:20271001T070000Z
+SUMMARY:GTWC Asia Peking · 2. Training (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T010000Z
+DTEND:20271002T013000Z
+SUMMARY:GTWC Asia Peking · Qualifying 1 (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T071500Z
+DTEND:20271002T081500Z
+SUMMARY:GTWC Asia Peking · Rennen 1 (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T010000Z
+DTEND:20271003T013000Z
+SUMMARY:GTWC Asia Peking · Qualifying 2 (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r05-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T033000Z
+DTEND:20271003T043000Z
+SUMMARY:GTWC Asia Peking · Rennen 2 (vorläufig)
+LOCATION:Beijing Street Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271022T020000Z
+DTEND:20271022T030000Z
+SUMMARY:GTWC Asia Shanghai · 1. Training (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271022T060000Z
+DTEND:20271022T070000Z
+SUMMARY:GTWC Asia Shanghai · 2. Training (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T010000Z
+DTEND:20271023T013000Z
+SUMMARY:GTWC Asia Shanghai · Qualifying 1 (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T071500Z
+DTEND:20271023T081500Z
+SUMMARY:GTWC Asia Shanghai · Rennen 1 (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271024T010000Z
+DTEND:20271024T013000Z
+SUMMARY:GTWC Asia Shanghai · Qualifying 2 (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-asia-r06-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271024T033000Z
+DTEND:20271024T043000Z
+SUMMARY:GTWC Asia Shanghai · Rennen 2 (vorläufig)
+LOCATION:Shanghai International Circuit
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

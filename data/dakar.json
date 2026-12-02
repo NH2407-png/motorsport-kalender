@@ -1,0 +1,37 @@
+{
+ "id": "dakar",
+ "name": "Rallye Dakar",
+ "short": "Dakar",
+ "color": "#D7B377",
+ "tv": "kein deutscher TV-Sender bekannt; Zusammenfassungen auf dakar.com",
+ "note": "Einzelne Etappentermine werden ergänzt, sobald das Roadbook veröffentlicht ist.",
+ "events": [
+  {
+   "key": "2027",
+   "name": "Rallye Dakar",
+   "venue": "Loulé (Portugal) → Marrakesch (Marokko)",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "pro",
+     "title": "Prolog (Loulé/Faro)",
+     "date": "2027-01-09",
+     "days": 1
+    },
+    {
+     "key": "stages",
+     "title": "Etappen 1–12 inkl. Ruhetag in Agadir",
+     "date": "2027-01-10",
+     "days": 13
+    },
+    {
+     "key": "finish",
+     "title": "Zieleinlauf Marrakesch",
+     "date": "2027-01-23",
+     "days": 1
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

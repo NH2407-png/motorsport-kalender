@@ -1,0 +1,878 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//indycar//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IndyCar
+X-WR-CALDESC:IndyCar – alle Sessions. TV in Deutschland: Sky Sport / WOW
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#FFD600
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:indycar-r01-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270305T180000Z
+DTEND:20270305T191500Z
+SUMMARY:IndyCar St. Petersburg · 1. Training (vorläufig)
+LOCATION:Streets of St. Petersburg
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r01-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270306T143000Z
+DTEND:20270306T153000Z
+SUMMARY:IndyCar St. Petersburg · 2. Training (vorläufig)
+LOCATION:Streets of St. Petersburg
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270306T183000Z
+DTEND:20270306T200000Z
+SUMMARY:IndyCar St. Petersburg · Qualifying (vorläufig)
+LOCATION:Streets of St. Petersburg
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r01-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270306T220000Z
+DTEND:20270306T223000Z
+SUMMARY:IndyCar St. Petersburg · Abschlusstraining (vorläufig)
+LOCATION:Streets of St. Petersburg
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270307T173000Z
+DTEND:20270307T193000Z
+SUMMARY:IndyCar St. Petersburg · Rennen (vorläufig)
+LOCATION:Streets of St. Petersburg
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r02-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T190000Z
+DTEND:20270312T203000Z
+SUMMARY:IndyCar Phoenix · Training (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T000000Z
+DTEND:20270313T010000Z
+SUMMARY:IndyCar Phoenix · Qualifying (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T230000Z
+DTEND:20270314T010000Z
+SUMMARY:IndyCar Phoenix · Rennen (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r03-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270319T180000Z
+DTEND:20270319T191500Z
+SUMMARY:IndyCar Arlington · 1. Training (vorläufig)
+LOCATION:Streets of Arlington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r03-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T143000Z
+DTEND:20270320T153000Z
+SUMMARY:IndyCar Arlington · 2. Training (vorläufig)
+LOCATION:Streets of Arlington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T183000Z
+DTEND:20270320T200000Z
+SUMMARY:IndyCar Arlington · Qualifying (vorläufig)
+LOCATION:Streets of Arlington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r03-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T220000Z
+DTEND:20270320T223000Z
+SUMMARY:IndyCar Arlington · Abschlusstraining (vorläufig)
+LOCATION:Streets of Arlington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270321T173000Z
+DTEND:20270321T193000Z
+SUMMARY:IndyCar Arlington · Rennen (vorläufig)
+LOCATION:Streets of Arlington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r04-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T180000Z
+DTEND:20270402T191500Z
+SUMMARY:IndyCar Barber · 1. Training (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r04-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T143000Z
+DTEND:20270403T153000Z
+SUMMARY:IndyCar Barber · 2. Training (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T183000Z
+DTEND:20270403T200000Z
+SUMMARY:IndyCar Barber · Qualifying (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r04-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T220000Z
+DTEND:20270403T223000Z
+SUMMARY:IndyCar Barber · Abschlusstraining (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T173000Z
+DTEND:20270404T193000Z
+SUMMARY:IndyCar Barber · Rennen (vorläufig)
+LOCATION:Barber Motorsports Park
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r05-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T200000Z
+DTEND:20270416T211500Z
+SUMMARY:IndyCar Long Beach · 1. Training (vorläufig)
+LOCATION:Streets of Long Beach
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r05-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T163000Z
+DTEND:20270417T173000Z
+SUMMARY:IndyCar Long Beach · 2. Training (vorläufig)
+LOCATION:Streets of Long Beach
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T203000Z
+DTEND:20270417T220000Z
+SUMMARY:IndyCar Long Beach · Qualifying (vorläufig)
+LOCATION:Streets of Long Beach
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r05-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270418T000000Z
+DTEND:20270418T003000Z
+SUMMARY:IndyCar Long Beach · Abschlusstraining (vorläufig)
+LOCATION:Streets of Long Beach
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270418T193000Z
+DTEND:20270418T213000Z
+SUMMARY:IndyCar Long Beach · Rennen (vorläufig)
+LOCATION:Streets of Long Beach
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r06-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270514T133000Z
+DTEND:20270514T144500Z
+SUMMARY:IndyCar Indianapolis Road Course · 1. Training (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270514T183000Z
+DTEND:20270514T200000Z
+SUMMARY:IndyCar Indianapolis Road Course · Qualifying (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270515T190000Z
+DTEND:20270515T210000Z
+SUMMARY:IndyCar Indianapolis Road Course · Rennen (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r07-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T150000Z
+DTEND:20270522T210000Z
+SUMMARY:IndyCar Indianapolis 500 · Qualifying Tag 1 (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r07-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270523T160000Z
+DTEND:20270523T210000Z
+SUMMARY:IndyCar Indianapolis 500 · Qualifying Tag 2 (Top 12 + Pole) (vorl
+ äufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r07-carb@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T150000Z
+DTEND:20270528T170000Z
+SUMMARY:IndyCar Indianapolis 500 · Carb Day (Abschlusstraining) (vorläufi
+ g)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270530T164500Z
+DTEND:20270530T201500Z
+SUMMARY:IndyCar Indianapolis 500 · Indy 500 (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r08-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T170000Z
+DTEND:20270604T181500Z
+SUMMARY:IndyCar Detroit · 1. Training (vorläufig)
+LOCATION:Streets of Detroit
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r08-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T133000Z
+DTEND:20270605T143000Z
+SUMMARY:IndyCar Detroit · 2. Training (vorläufig)
+LOCATION:Streets of Detroit
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r08-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T173000Z
+DTEND:20270605T190000Z
+SUMMARY:IndyCar Detroit · Qualifying (vorläufig)
+LOCATION:Streets of Detroit
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r08-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T210000Z
+DTEND:20270605T213000Z
+SUMMARY:IndyCar Detroit · Abschlusstraining (vorläufig)
+LOCATION:Streets of Detroit
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r08-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270606T163000Z
+DTEND:20270606T183000Z
+SUMMARY:IndyCar Detroit · Rennen (vorläufig)
+LOCATION:Streets of Detroit
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r09-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T160000Z
+DTEND:20270612T173000Z
+SUMMARY:IndyCar World Wide Technology Raceway · Training (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r09-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T200000Z
+DTEND:20270612T210000Z
+SUMMARY:IndyCar World Wide Technology Raceway · Qualifying (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r09-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270613T190000Z
+DTEND:20270613T210000Z
+SUMMARY:IndyCar World Wide Technology Raceway · Rennen (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r10-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270625T180000Z
+DTEND:20270625T191500Z
+SUMMARY:IndyCar Road America · 1. Training (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r10-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T143000Z
+DTEND:20270626T153000Z
+SUMMARY:IndyCar Road America · 2. Training (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r10-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T183000Z
+DTEND:20270626T200000Z
+SUMMARY:IndyCar Road America · Qualifying (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r10-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T220000Z
+DTEND:20270626T223000Z
+SUMMARY:IndyCar Road America · Abschlusstraining (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r10-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270627T173000Z
+DTEND:20270627T193000Z
+SUMMARY:IndyCar Road America · Rennen (vorläufig)
+LOCATION:Elkhart Lake
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r11-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T170000Z
+DTEND:20270702T181500Z
+SUMMARY:IndyCar Mid-Ohio · 1. Training (vorläufig)
+LOCATION:Lexington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r11-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T133000Z
+DTEND:20270703T143000Z
+SUMMARY:IndyCar Mid-Ohio · 2. Training (vorläufig)
+LOCATION:Lexington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r11-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T173000Z
+DTEND:20270703T190000Z
+SUMMARY:IndyCar Mid-Ohio · Qualifying (vorläufig)
+LOCATION:Lexington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r11-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T210000Z
+DTEND:20270703T213000Z
+SUMMARY:IndyCar Mid-Ohio · Abschlusstraining (vorläufig)
+LOCATION:Lexington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r11-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T163000Z
+DTEND:20270704T183000Z
+SUMMARY:IndyCar Mid-Ohio · Rennen (vorläufig)
+LOCATION:Lexington
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r12-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270716T110000Z
+DTEND:20270716T121500Z
+SUMMARY:IndyCar Barcelona · 1. Training (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r12-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T073000Z
+DTEND:20270717T083000Z
+SUMMARY:IndyCar Barcelona · 2. Training (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r12-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T113000Z
+DTEND:20270717T130000Z
+SUMMARY:IndyCar Barcelona · Qualifying (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r12-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T150000Z
+DTEND:20270717T153000Z
+SUMMARY:IndyCar Barcelona · Abschlusstraining (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r12-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270718T130000Z
+DTEND:20270718T150000Z
+SUMMARY:IndyCar Barcelona · Rennen (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r13-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270730T200000Z
+DTEND:20270730T211500Z
+SUMMARY:IndyCar Portland · 1. Training (vorläufig)
+LOCATION:Portland International Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r13-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T163000Z
+DTEND:20270731T173000Z
+SUMMARY:IndyCar Portland · 2. Training (vorläufig)
+LOCATION:Portland International Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r13-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T203000Z
+DTEND:20270731T220000Z
+SUMMARY:IndyCar Portland · Qualifying (vorläufig)
+LOCATION:Portland International Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r13-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T000000Z
+DTEND:20270801T003000Z
+SUMMARY:IndyCar Portland · Abschlusstraining (vorläufig)
+LOCATION:Portland International Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r13-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T193000Z
+DTEND:20270801T213000Z
+SUMMARY:IndyCar Portland · Rennen (vorläufig)
+LOCATION:Portland International Raceway
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r14-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270813T170000Z
+DTEND:20270813T181500Z
+SUMMARY:IndyCar Markham · 1. Training (vorläufig)
+LOCATION:Streets of Markham
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r14-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270814T133000Z
+DTEND:20270814T143000Z
+SUMMARY:IndyCar Markham · 2. Training (vorläufig)
+LOCATION:Streets of Markham
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r14-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270814T173000Z
+DTEND:20270814T190000Z
+SUMMARY:IndyCar Markham · Qualifying (vorläufig)
+LOCATION:Streets of Markham
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r14-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270814T210000Z
+DTEND:20270814T213000Z
+SUMMARY:IndyCar Markham · Abschlusstraining (vorläufig)
+LOCATION:Streets of Markham
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r14-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270815T163000Z
+DTEND:20270815T183000Z
+SUMMARY:IndyCar Markham · Rennen (vorläufig)
+LOCATION:Streets of Markham
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r15-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270827T180000Z
+DTEND:20270827T193000Z
+SUMMARY:IndyCar Milwaukee (Doppel) · Training (vorläufig)
+LOCATION:Milwaukee Mile
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r15-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T150000Z
+DTEND:20270828T160000Z
+SUMMARY:IndyCar Milwaukee (Doppel) · Qualifying (vorläufig)
+LOCATION:Milwaukee Mile
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r15-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T200000Z
+DTEND:20270828T220000Z
+SUMMARY:IndyCar Milwaukee (Doppel) · Rennen 1 (vorläufig)
+LOCATION:Milwaukee Mile
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r15-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270829T170000Z
+DTEND:20270829T190000Z
+SUMMARY:IndyCar Milwaukee (Doppel) · Rennen 2 (vorläufig)
+LOCATION:Milwaukee Mile
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r16-p1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T200000Z
+DTEND:20270903T211500Z
+SUMMARY:IndyCar Laguna Seca · 1. Training (vorläufig)
+LOCATION:WeatherTech Raceway Laguna Seca
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r16-p2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T163000Z
+DTEND:20270904T173000Z
+SUMMARY:IndyCar Laguna Seca · 2. Training (vorläufig)
+LOCATION:WeatherTech Raceway Laguna Seca
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r16-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T203000Z
+DTEND:20270904T220000Z
+SUMMARY:IndyCar Laguna Seca · Qualifying (vorläufig)
+LOCATION:WeatherTech Raceway Laguna Seca
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r16-final@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T000000Z
+DTEND:20270905T003000Z
+SUMMARY:IndyCar Laguna Seca · Abschlusstraining (vorläufig)
+LOCATION:WeatherTech Raceway Laguna Seca
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indycar-r16-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T193000Z
+DTEND:20270905T213000Z
+SUMMARY:IndyCar Laguna Seca · Rennen (vorläufig)
+LOCATION:WeatherTech Raceway Laguna Seca
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\nUhrzeit vorläufig (geschä
+ tzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald
+  der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

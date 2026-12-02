@@ -1,0 +1,240 @@
+{
+ "id": "elms",
+ "name": "European Le Mans Series",
+ "short": "ELMS",
+ "color": "#7B1FA2",
+ "tv": "kostenloser Livestream auf dem offiziellen YouTube-Kanal",
+ "events": [
+  {
+   "key": "pro",
+   "name": "Prolog",
+   "venue": "Barcelona",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "t",
+     "title": "Offizielle Testfahrten",
+     "date": "2027-03-08",
+     "days": 2
+    }
+   ]
+  },
+  {
+   "key": "r01",
+   "name": "4h Barcelona",
+   "venue": "Circuit de Barcelona-Catalunya",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-03-12T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-03-13T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-13T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-03-14T11:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "4h Le Castellet",
+   "venue": "Circuit Paul Ricard",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-30T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-05-01T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-01T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-05-02T11:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "4h Imola",
+   "venue": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-07-02T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-07-03T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-03T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-07-04T11:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "4h Spa",
+   "venue": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-08-20T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-08-21T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-21T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-08-22T11:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "4h Silverstone",
+   "venue": "Silverstone",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-03T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-09-04T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-04T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-09-05T11:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "4h Portimão",
+   "venue": "Portimão",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-30T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-10-01T09:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-01T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-10-02T16:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

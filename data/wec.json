@@ -1,0 +1,424 @@
+{
+ "id": "wec",
+ "name": "WEC",
+ "short": "WEC",
+ "color": "#0D47A1",
+ "tv": "Eurosport / HBO Max (Rennen); alle Sessions im FIAWEC+-Stream",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Katar 1812 km",
+   "venue": "Lusail",
+   "tz": "Asia/Qatar",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-03-25T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-03-25T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-03-26T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-03-26T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-27T13:00",
+     "minutes": 600,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "6h Imola",
+   "venue": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-09T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-09T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-04-10T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-04-10T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-11T13:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "6h Silverstone",
+   "venue": "Silverstone",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-23T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-23T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-04-24T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-04-24T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-25T12:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "6h Spa",
+   "venue": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-05-13T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-05-13T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-05-14T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-05-14T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-15T13:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "24h Le Mans",
+   "venue": "Circuit de la Sarthe",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "test",
+     "title": "Testtag",
+     "date": "2027-06-06",
+     "days": 1
+    },
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-06-09T14:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-09T19:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-06-09T22:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-06-10T14:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "hp",
+     "title": "Hyperpole",
+     "start": "2027-06-10T19:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp4",
+     "title": "4. Training",
+     "start": "2027-06-10T22:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "wu",
+     "title": "Warm-up",
+     "start": "2027-06-12T12:00",
+     "minutes": 15,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (24h)",
+     "start": "2027-06-12T16:00",
+     "minutes": 1440,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "6h São Paulo",
+   "venue": "Interlagos",
+   "tz": "America/Sao_Paulo",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-07-09T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-07-09T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-07-10T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-07-10T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-11T12:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Lone Star Le Mans",
+   "venue": "Circuit of the Americas",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-10T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-09-10T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-09-11T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-09-11T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-12T12:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "6h Fuji",
+   "venue": "Fuji Speedway",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-24T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-09-24T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-09-25T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-09-25T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-26T11:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "8h Bahrain",
+   "venue": "Sakhir",
+   "tz": "Asia/Bahrain",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-11-04T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-11-04T16:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "fp3",
+     "title": "3. Training",
+     "start": "2027-11-05T10:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying + Hyperpole",
+     "start": "2027-11-05T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-11-06T14:00",
+     "minutes": 480,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

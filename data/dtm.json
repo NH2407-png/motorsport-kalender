@@ -1,0 +1,410 @@
+{
+ "id": "dtm",
+ "name": "DTM",
+ "short": "DTM",
+ "color": "#212121",
+ "tv": "ProSieben + Joyn (Rennen); Trainings und Qualifyings im FAN TV Channel auf Joyn",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Red Bull Ring",
+   "venue": "Spielberg",
+   "tz": "Europe/Vienna",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-23T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-23T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-04-24T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-04-24T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-04-25T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-04-25T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Oschersleben",
+   "venue": "Motorsport Arena Oschersleben",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-05-07T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-05-07T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-08T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-05-08T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-05-09T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-05-09T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Lausitzring",
+   "venue": "DEKRA Lausitzring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-06-18T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-06-18T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-06-19T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-06-19T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-06-20T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-06-20T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Norisring",
+   "venue": "Nürnberg",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-07-02T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-07-02T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-07-03T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-07-03T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-07-04T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-07-04T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Zandvoort",
+   "venue": "Circuit Zandvoort",
+   "tz": "Europe/Amsterdam",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-08-06T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-08-06T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-08-07T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-08-07T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-08-08T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-08-08T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Nürburgring",
+   "venue": "Nürburgring GP-Strecke",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-08-20T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-08-20T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-08-21T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-08-21T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-08-22T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-08-22T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Sachsenring",
+   "venue": "Hohenstein-Ernstthal",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-09-24T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-09-24T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-09-25T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-09-25T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-09-26T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-09-26T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Hockenheim",
+   "venue": "Hockenheimring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-10-08T12:00",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-10-08T16:20",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-10-09T09:45",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-10-09T13:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-10-10T09:00",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-10-10T13:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

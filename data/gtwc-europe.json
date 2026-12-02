@@ -1,0 +1,454 @@
+{
+ "id": "gtwc-europe",
+ "name": "GT World Challenge Europe",
+ "short": "GTWC EU",
+ "color": "#2E7D32",
+ "tv": "kostenloser Livestream auf YouTube (GT World)",
+ "events": [
+  {
+   "key": "r01",
+   "name": "6h Le Castellet (Endurance)",
+   "venue": "Circuit Paul Ricard",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-04-16T11:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-04-16T16:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-17T10:30",
+     "minutes": 70,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (6h)",
+     "start": "2027-04-17T18:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Brands Hatch (Sprint)",
+   "venue": "Brands Hatch",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-04-30T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-04-30T15:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-01T09:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-05-01T14:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-05-02T09:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-05-02T14:15",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Imola (Endurance)",
+   "venue": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-05-22T10:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-05-22T14:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-22T18:15",
+     "minutes": 70,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-05-23T15:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "24h Spa (Endurance)",
+   "venue": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-06-24T13:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-06-24T17:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-24T20:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "sp",
+     "title": "Superpole",
+     "start": "2027-06-25T16:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "wu",
+     "title": "Warm-up",
+     "start": "2027-06-26T11:30",
+     "minutes": 20,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (24h)",
+     "start": "2027-06-26T16:30",
+     "minutes": 1440,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Misano (Sprint)",
+   "venue": "Misano",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-07-16T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-07-16T15:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-07-17T09:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-07-17T14:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-07-18T09:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-07-18T14:15",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Magny-Cours (Sprint)",
+   "venue": "Magny-Cours",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-07-30T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-07-30T15:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-07-31T09:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-07-31T14:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-08-01T09:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-08-01T14:15",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Nürburgring (Endurance)",
+   "venue": "Nürburgring GP-Strecke",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-08-28T10:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-08-28T14:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-28T18:15",
+     "minutes": 70,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-08-29T15:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Zandvoort (Sprint)",
+   "venue": "Zandvoort",
+   "tz": "Europe/Amsterdam",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-09-17T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-09-17T15:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-09-18T09:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-09-18T14:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-09-19T09:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-09-19T14:15",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Hungaroring (Sprint)",
+   "venue": "Budapest",
+   "tz": "Europe/Budapest",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-10-01T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-10-01T15:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-10-02T09:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-10-02T14:45",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-10-03T09:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-10-03T14:15",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Barcelona (Endurance)",
+   "venue": "Circuit de Barcelona-Catalunya",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "fp",
+     "title": "Freies Training",
+     "start": "2027-10-23T10:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "pq",
+     "title": "Pre-Qualifying",
+     "start": "2027-10-23T14:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-23T18:15",
+     "minutes": 70,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-10-24T15:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

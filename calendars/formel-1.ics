@@ -1,0 +1,1584 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//formel-1//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formel 1
+X-WR-CALDESC:Formel 1 – alle Sessions. TV in Deutschland: Sky Sport F1 / 
+ WOW (alle Sessions)\; ob RTL 2027 einzelne Rennen frei zeigt\, ist offen
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#E10600
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:formel-1-test-t@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:F1 Testfahrten · Vorsaison-Tests
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:F1 GP Bahrain · 1. Training (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r01-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T153000Z
+DTEND:20270312T161500Z
+SUMMARY:F1 GP Bahrain · Sprint-Qualifying (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r01-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T120000Z
+DTEND:20270313T123000Z
+SUMMARY:F1 GP Bahrain · Sprint (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:F1 GP Bahrain · Qualifying (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:F1 GP Bahrain · Rennen (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:F1 GP Saudi-Arabien · 1. Training (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:F1 GP Saudi-Arabien · 2. Training (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r02-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:F1 GP Saudi-Arabien · 3. Training (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:F1 GP Saudi-Arabien · Qualifying (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270321T170000Z
+DTEND:20270321T190000Z
+SUMMARY:F1 GP Saudi-Arabien · Rennen (vorläufig)
+LOCATION:Jeddah
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+SUMMARY:F1 GP Australien · 1. Training (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r03-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270402T053000Z
+DTEND:20270402T061500Z
+SUMMARY:F1 GP Australien · Sprint-Qualifying (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r03-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T000000Z
+DTEND:20270403T003000Z
+SUMMARY:F1 GP Australien · Sprint (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T040000Z
+DTEND:20270403T050000Z
+SUMMARY:F1 GP Australien · Qualifying (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T050000Z
+DTEND:20270404T070000Z
+SUMMARY:F1 GP Australien · Rennen (vorläufig)
+LOCATION:Melbourne
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:F1 GP Japan · 1. Training (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r04-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270409T063000Z
+DTEND:20270409T071500Z
+SUMMARY:F1 GP Japan · Sprint-Qualifying (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r04-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T020000Z
+DTEND:20270410T023000Z
+SUMMARY:F1 GP Japan · Sprint (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:F1 GP Japan · Qualifying (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270411T050000Z
+DTEND:20270411T070000Z
+SUMMARY:F1 GP Japan · Rennen (vorläufig)
+LOCATION:Suzuka
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T033000Z
+DTEND:20270416T043000Z
+SUMMARY:F1 GP China · 1. Training (vorläufig)
+LOCATION:Shanghai
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T070000Z
+DTEND:20270416T080000Z
+SUMMARY:F1 GP China · 2. Training (vorläufig)
+LOCATION:Shanghai
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r05-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T033000Z
+DTEND:20270417T043000Z
+SUMMARY:F1 GP China · 3. Training (vorläufig)
+LOCATION:Shanghai
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T070000Z
+DTEND:20270417T080000Z
+SUMMARY:F1 GP China · Qualifying (vorläufig)
+LOCATION:Shanghai
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:F1 GP China · Rennen (vorläufig)
+LOCATION:Shanghai
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r06-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T163000Z
+DTEND:20270430T173000Z
+SUMMARY:F1 GP Miami · 1. Training (vorläufig)
+LOCATION:Miami
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r06-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T200000Z
+DTEND:20270430T210000Z
+SUMMARY:F1 GP Miami · 2. Training (vorläufig)
+LOCATION:Miami
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r06-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T160000Z
+DTEND:20270501T170000Z
+SUMMARY:F1 GP Miami · 3. Training (vorläufig)
+LOCATION:Miami
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:F1 GP Miami · Qualifying (vorläufig)
+LOCATION:Miami
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T200000Z
+DTEND:20270502T220000Z
+SUMMARY:F1 GP Miami · Rennen (vorläufig)
+LOCATION:Miami
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r07-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:F1 GP Kanada · 1. Training (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r07-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270521T203000Z
+DTEND:20270521T211500Z
+SUMMARY:F1 GP Kanada · Sprint-Qualifying (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r07-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T160000Z
+DTEND:20270522T163000Z
+SUMMARY:F1 GP Kanada · Sprint (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:F1 GP Kanada · Qualifying (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270523T180000Z
+DTEND:20270523T200000Z
+SUMMARY:F1 GP Kanada · Rennen (vorläufig)
+LOCATION:Montréal
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r08-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T103000Z
+DTEND:20270604T113000Z
+SUMMARY:F1 GP Monaco · 1. Training (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r08-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T143000Z
+DTEND:20270604T151500Z
+SUMMARY:F1 GP Monaco · Sprint-Qualifying (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r08-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T100000Z
+DTEND:20270605T103000Z
+SUMMARY:F1 GP Monaco · Sprint (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r08-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:F1 GP Monaco · Qualifying (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r08-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:F1 GP Monaco · Rennen (vorläufig)
+LOCATION:Monte-Carlo
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r09-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T123000Z
+DTEND:20270618T133000Z
+SUMMARY:F1 GP Portugal · 1. Training (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r09-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T160000Z
+DTEND:20270618T170000Z
+SUMMARY:F1 GP Portugal · 2. Training (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r09-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:F1 GP Portugal · 3. Training (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r09-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:F1 GP Portugal · Qualifying (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r09-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:F1 GP Portugal · Rennen (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r10-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:F1 GP Großbritannien · 1. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r10-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T153000Z
+DTEND:20270702T161500Z
+SUMMARY:F1 GP Großbritannien · Sprint-Qualifying (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r10-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T110000Z
+DTEND:20270703T113000Z
+SUMMARY:F1 GP Großbritannien · Sprint (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r10-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:F1 GP Großbritannien · Qualifying (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r10-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:F1 GP Großbritannien · Rennen (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r11-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:F1 GP Österreich · 1. Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r11-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:F1 GP Österreich · 2. Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r11-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:F1 GP Österreich · 3. Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r11-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:F1 GP Österreich · Qualifying (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r11-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:F1 GP Österreich · Rennen (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r12-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:F1 GP Belgien · 1. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r12-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:F1 GP Belgien · 2. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r12-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:F1 GP Belgien · 3. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r12-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:F1 GP Belgien · Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r12-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:F1 GP Belgien · Rennen (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r13-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:F1 GP Ungarn · 1. Training (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r13-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:F1 GP Ungarn · 2. Training (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r13-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:F1 GP Ungarn · 3. Training (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r13-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:F1 GP Ungarn · Qualifying (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r13-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:F1 GP Ungarn · Rennen (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r14-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:F1 GP Italien · 1. Training (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r14-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T143000Z
+DTEND:20270903T151500Z
+SUMMARY:F1 GP Italien · Sprint-Qualifying (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r14-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T100000Z
+DTEND:20270904T103000Z
+SUMMARY:F1 GP Italien · Sprint (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r14-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:F1 GP Italien · Qualifying (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r14-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:F1 GP Italien · Rennen (vorläufig)
+LOCATION:Monza
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r15-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:F1 GP Spanien · 1. Training (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r15-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:F1 GP Spanien · 2. Training (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r15-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:F1 GP Spanien · 3. Training (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r15-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:F1 GP Spanien · Qualifying (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r15-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:F1 GP Spanien · Rennen (vorläufig)
+LOCATION:Madrid
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r16-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:F1 GP Aserbaidschan · 1. Training (vorläufig)
+LOCATION:Baku
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r16-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:F1 GP Aserbaidschan · 2. Training (vorläufig)
+LOCATION:Baku
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r16-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:F1 GP Aserbaidschan · 3. Training (vorläufig)
+LOCATION:Baku
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r16-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:F1 GP Aserbaidschan · Qualifying (vorläufig)
+LOCATION:Baku
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r16-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:F1 GP Aserbaidschan · Rennen (vorläufig)
+LOCATION:Baku
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r17-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T103000Z
+DTEND:20271001T113000Z
+SUMMARY:F1 GP Türkei · 1. Training (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r17-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T140000Z
+DTEND:20271001T150000Z
+SUMMARY:F1 GP Türkei · 2. Training (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r17-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T093000Z
+DTEND:20271002T103000Z
+SUMMARY:F1 GP Türkei · 3. Training (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r17-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T130000Z
+DTEND:20271002T140000Z
+SUMMARY:F1 GP Türkei · Qualifying (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r17-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:F1 GP Türkei · Rennen (vorläufig)
+LOCATION:Istanbul
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r18-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271008T093000Z
+DTEND:20271008T103000Z
+SUMMARY:F1 GP Singapur · 1. Training (vorläufig)
+LOCATION:Marina Bay
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r18-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:F1 GP Singapur · 2. Training (vorläufig)
+LOCATION:Marina Bay
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r18-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T093000Z
+DTEND:20271009T103000Z
+SUMMARY:F1 GP Singapur · 3. Training (vorläufig)
+LOCATION:Marina Bay
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r18-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:F1 GP Singapur · Qualifying (vorläufig)
+LOCATION:Marina Bay
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r18-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:F1 GP Singapur · Rennen (vorläufig)
+LOCATION:Marina Bay
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r19-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:F1 GP USA · 1. Training (vorläufig)
+LOCATION:Austin
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r19-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:F1 GP USA · 2. Training (vorläufig)
+LOCATION:Austin
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r19-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:F1 GP USA · 3. Training (vorläufig)
+LOCATION:Austin
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r19-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:F1 GP USA · Qualifying (vorläufig)
+LOCATION:Austin
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r19-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271024T190000Z
+DTEND:20271024T210000Z
+SUMMARY:F1 GP USA · Rennen (vorläufig)
+LOCATION:Austin
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r20-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271029T183000Z
+DTEND:20271029T193000Z
+SUMMARY:F1 GP Mexiko · 1. Training (vorläufig)
+LOCATION:Mexiko-Stadt
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r20-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271029T220000Z
+DTEND:20271029T230000Z
+SUMMARY:F1 GP Mexiko · 2. Training (vorläufig)
+LOCATION:Mexiko-Stadt
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r20-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:F1 GP Mexiko · 3. Training (vorläufig)
+LOCATION:Mexiko-Stadt
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r20-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:F1 GP Mexiko · Qualifying (vorläufig)
+LOCATION:Mexiko-Stadt
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r20-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:F1 GP Mexiko · Rennen (vorläufig)
+LOCATION:Mexiko-Stadt
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r21-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271105T143000Z
+DTEND:20271105T153000Z
+SUMMARY:F1 GP São Paulo · 1. Training (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r21-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271105T183000Z
+DTEND:20271105T191500Z
+SUMMARY:F1 GP São Paulo · Sprint-Qualifying (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r21-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271106T140000Z
+DTEND:20271106T143000Z
+SUMMARY:F1 GP São Paulo · Sprint (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r21-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:F1 GP São Paulo · Qualifying (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r21-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:F1 GP São Paulo · Rennen (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r22-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271119T023000Z
+DTEND:20271119T033000Z
+SUMMARY:F1 GP Las Vegas · 1. Training (vorläufig)
+LOCATION:Las Vegas
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r22-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271119T060000Z
+DTEND:20271119T070000Z
+SUMMARY:F1 GP Las Vegas · 2. Training (vorläufig)
+LOCATION:Las Vegas
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r22-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271120T023000Z
+DTEND:20271120T033000Z
+SUMMARY:F1 GP Las Vegas · 3. Training (vorläufig)
+LOCATION:Las Vegas
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r22-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271120T060000Z
+DTEND:20271120T070000Z
+SUMMARY:F1 GP Las Vegas · Qualifying (vorläufig)
+LOCATION:Las Vegas
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r22-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271121T060000Z
+DTEND:20271121T080000Z
+SUMMARY:F1 GP Las Vegas · Rennen (vorläufig)
+LOCATION:Las Vegas
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r23-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:F1 GP Katar · 1. Training (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r23-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271203T173000Z
+DTEND:20271203T181500Z
+SUMMARY:F1 GP Katar · Sprint-Qualifying (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r23-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271204T140000Z
+DTEND:20271204T143000Z
+SUMMARY:F1 GP Katar · Sprint (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r23-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:F1 GP Katar · Qualifying (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r23-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:F1 GP Katar · Rennen (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r24-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:F1 GP Abu Dhabi · 1. Training (vorläufig)
+LOCATION:Yas Marina
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r24-sq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271210T133000Z
+DTEND:20271210T141500Z
+SUMMARY:F1 GP Abu Dhabi · Sprint-Qualifying (vorläufig)
+LOCATION:Yas Marina
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r24-sprint@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T103000Z
+SUMMARY:F1 GP Abu Dhabi · Sprint (vorläufig)
+LOCATION:Yas Marina
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r24-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:F1 GP Abu Dhabi · Qualifying (vorläufig)
+LOCATION:Yas Marina
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:formel-1-r24-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:F1 GP Abu Dhabi · Rennen (vorläufig)
+LOCATION:Yas Marina
+DESCRIPTION:TV in Deutschland: Sky Sport F1 / WOW (alle Sessions)\; ob RTL 
+ 2027 einzelne Rennen frei zeigt\, ist offen\nUhrzeit vorläufig (geschätz
+ t nach dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald d
+ er offizielle Zeitplan erscheint.\nSprint-Wochenende
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

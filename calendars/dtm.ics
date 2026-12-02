@@ -1,0 +1,637 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//dtm//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DTM
+X-WR-CALDESC:DTM – alle Sessions. TV in Deutschland: ProSieben + Joyn (Re
+ nnen)\; Trainings und Qualifyings im FAN TV Channel auf Joyn
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#212121
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dtm-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270423T100000Z
+DTEND:20270423T104500Z
+SUMMARY:DTM Red Bull Ring · 1. Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r01-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270423T142000Z
+DTEND:20270423T150500Z
+SUMMARY:DTM Red Bull Ring · 2. Training (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r01-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T074500Z
+DTEND:20270424T080500Z
+SUMMARY:DTM Red Bull Ring · Qualifying 1 (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r01-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T113000Z
+DTEND:20270424T123000Z
+SUMMARY:DTM Red Bull Ring · Rennen 1 (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r01-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270425T070000Z
+DTEND:20270425T072000Z
+SUMMARY:DTM Red Bull Ring · Qualifying 2 (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r01-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270425T113000Z
+DTEND:20270425T123000Z
+SUMMARY:DTM Red Bull Ring · Rennen 2 (vorläufig)
+LOCATION:Spielberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270507T100000Z
+DTEND:20270507T104500Z
+SUMMARY:DTM Oschersleben · 1. Training (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270507T142000Z
+DTEND:20270507T150500Z
+SUMMARY:DTM Oschersleben · 2. Training (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T074500Z
+DTEND:20270508T080500Z
+SUMMARY:DTM Oschersleben · Qualifying 1 (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T113000Z
+DTEND:20270508T123000Z
+SUMMARY:DTM Oschersleben · Rennen 1 (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270509T070000Z
+DTEND:20270509T072000Z
+SUMMARY:DTM Oschersleben · Qualifying 2 (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r02-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270509T113000Z
+DTEND:20270509T123000Z
+SUMMARY:DTM Oschersleben · Rennen 2 (vorläufig)
+LOCATION:Motorsport Arena Oschersleben
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T100000Z
+DTEND:20270618T104500Z
+SUMMARY:DTM Lausitzring · 1. Training (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270618T142000Z
+DTEND:20270618T150500Z
+SUMMARY:DTM Lausitzring · 2. Training (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T074500Z
+DTEND:20270619T080500Z
+SUMMARY:DTM Lausitzring · Qualifying 1 (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:DTM Lausitzring · Rennen 1 (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270620T070000Z
+DTEND:20270620T072000Z
+SUMMARY:DTM Lausitzring · Qualifying 2 (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r03-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270620T113000Z
+DTEND:20270620T123000Z
+SUMMARY:DTM Lausitzring · Rennen 2 (vorläufig)
+LOCATION:DEKRA Lausitzring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T100000Z
+DTEND:20270702T104500Z
+SUMMARY:DTM Norisring · 1. Training (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T142000Z
+DTEND:20270702T150500Z
+SUMMARY:DTM Norisring · 2. Training (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T074500Z
+DTEND:20270703T080500Z
+SUMMARY:DTM Norisring · Qualifying 1 (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T113000Z
+DTEND:20270703T123000Z
+SUMMARY:DTM Norisring · Rennen 1 (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T070000Z
+DTEND:20270704T072000Z
+SUMMARY:DTM Norisring · Qualifying 2 (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r04-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T113000Z
+DTEND:20270704T123000Z
+SUMMARY:DTM Norisring · Rennen 2 (vorläufig)
+LOCATION:Nürnberg
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270806T100000Z
+DTEND:20270806T104500Z
+SUMMARY:DTM Zandvoort · 1. Training (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270806T142000Z
+DTEND:20270806T150500Z
+SUMMARY:DTM Zandvoort · 2. Training (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270807T074500Z
+DTEND:20270807T080500Z
+SUMMARY:DTM Zandvoort · Qualifying 1 (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270807T113000Z
+DTEND:20270807T123000Z
+SUMMARY:DTM Zandvoort · Rennen 1 (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270808T070000Z
+DTEND:20270808T072000Z
+SUMMARY:DTM Zandvoort · Qualifying 2 (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r05-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270808T113000Z
+DTEND:20270808T123000Z
+SUMMARY:DTM Zandvoort · Rennen 2 (vorläufig)
+LOCATION:Circuit Zandvoort
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270820T100000Z
+DTEND:20270820T104500Z
+SUMMARY:DTM Nürburgring · 1. Training (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270820T142000Z
+DTEND:20270820T150500Z
+SUMMARY:DTM Nürburgring · 2. Training (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T074500Z
+DTEND:20270821T080500Z
+SUMMARY:DTM Nürburgring · Qualifying 1 (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T113000Z
+DTEND:20270821T123000Z
+SUMMARY:DTM Nürburgring · Rennen 1 (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270822T070000Z
+DTEND:20270822T072000Z
+SUMMARY:DTM Nürburgring · Qualifying 2 (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r06-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270822T113000Z
+DTEND:20270822T123000Z
+SUMMARY:DTM Nürburgring · Rennen 2 (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T100000Z
+DTEND:20270924T104500Z
+SUMMARY:DTM Sachsenring · 1. Training (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T142000Z
+DTEND:20270924T150500Z
+SUMMARY:DTM Sachsenring · 2. Training (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T074500Z
+DTEND:20270925T080500Z
+SUMMARY:DTM Sachsenring · Qualifying 1 (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T113000Z
+DTEND:20270925T123000Z
+SUMMARY:DTM Sachsenring · Rennen 1 (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270926T070000Z
+DTEND:20270926T072000Z
+SUMMARY:DTM Sachsenring · Qualifying 2 (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r07-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270926T113000Z
+DTEND:20270926T123000Z
+SUMMARY:DTM Sachsenring · Rennen 2 (vorläufig)
+LOCATION:Hohenstein-Ernstthal
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271008T100000Z
+DTEND:20271008T104500Z
+SUMMARY:DTM Hockenheim · 1. Training (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271008T142000Z
+DTEND:20271008T150500Z
+SUMMARY:DTM Hockenheim · 2. Training (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T074500Z
+DTEND:20271009T080500Z
+SUMMARY:DTM Hockenheim · Qualifying 1 (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T113000Z
+DTEND:20271009T123000Z
+SUMMARY:DTM Hockenheim · Rennen 1 (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271010T070000Z
+DTEND:20271010T072000Z
+SUMMARY:DTM Hockenheim · Qualifying 2 (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-r08-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271010T113000Z
+DTEND:20271010T123000Z
+SUMMARY:DTM Hockenheim · Rennen 2 (vorläufig)
+LOCATION:Hockenheimring
+DESCRIPTION:TV in Deutschland: ProSieben + Joyn (Rennen)\; Trainings und Qu
+ alifyings im FAN TV Channel auf Joyn\nUhrzeit vorläufig (geschätzt nach 
+ dem Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offi
+ zielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

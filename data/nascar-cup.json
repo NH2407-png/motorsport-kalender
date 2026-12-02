@@ -1,0 +1,1121 @@
+{
+ "id": "nascar-cup",
+ "name": "NASCAR Cup Series",
+ "short": "NASCAR",
+ "color": "#795548",
+ "tv": "kein deutscher TV-Sender bekannt; Stream über NASCAR (international)",
+ "events": [
+  {
+   "key": "clash",
+   "name": "The Clash",
+   "venue": "Daytona",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-02-12T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-02-12T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-02-13T20:00",
+     "minutes": 150,
+     "confirmed": false
+    }
+   ],
+   "note": "Showrennen ohne Punkte"
+  },
+  {
+   "key": "r01",
+   "name": "Daytona 500",
+   "venue": "Daytona",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "pole",
+     "title": "Pole-Qualifying",
+     "start": "2027-02-17T20:15",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "duels",
+     "title": "Duel-Rennen (Startaufstellung)",
+     "start": "2027-02-18T19:00",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-02-19T17:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-02-21T14:30",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Atlanta",
+   "venue": "EchoPark Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-02-27T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-02-27T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-02-28T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "COTA",
+   "venue": "Circuit of the Americas",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-03-06T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-06T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-07T14:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Phoenix",
+   "venue": "Phoenix Raceway",
+   "tz": "America/Phoenix",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-03-13T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-13T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-14T12:30",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Las Vegas",
+   "venue": "Las Vegas Motor Speedway",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-03-20T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-20T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-21T12:30",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Darlington",
+   "venue": "Darlington Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-04-03T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-03T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-04T15:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Bristol",
+   "venue": "Bristol Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-04-10T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-10T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-11T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Martinsville",
+   "venue": "Martinsville Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-04-17T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-17T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-18T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Talladega",
+   "venue": "Talladega Superspeedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-04-24T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-24T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-25T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Texas",
+   "venue": "Texas Motor Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-05-01T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-01T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-02T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "Kansas",
+   "venue": "Kansas Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-05-08T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-08T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-09T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r12",
+   "name": "Dover",
+   "venue": "Dover Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-05-15T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-15T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-16T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "allstar",
+   "name": "All-Star Race",
+   "venue": "North Wilkesboro Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-05-22T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-22T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-23T20:00",
+     "minutes": 150,
+     "confirmed": false
+    }
+   ],
+   "note": "Showrennen ohne Punkte"
+  },
+  {
+   "key": "r13",
+   "name": "Coca-Cola 600",
+   "venue": "Charlotte Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-05-29T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-29T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-30T18:00",
+     "minutes": 300,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r14",
+   "name": "Nashville",
+   "venue": "Nashville Superspeedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-06-05T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-05T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-06T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r15",
+   "name": "Pocono",
+   "venue": "Pocono Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-06-12T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-12T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-13T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r16",
+   "name": "Michigan",
+   "venue": "Michigan International Speedway",
+   "tz": "America/Detroit",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-06-19T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-19T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-20T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r17",
+   "name": "Chicagoland",
+   "venue": "Chicagoland Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-06-26T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-26T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-27T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r18",
+   "name": "Iowa",
+   "venue": "Iowa Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-07-03T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-03T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-04T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r19",
+   "name": "Sonoma",
+   "venue": "Sonoma Raceway",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-07-10T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-10T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-11T12:30",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r20",
+   "name": "Atlanta (Sommer)",
+   "venue": "EchoPark Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-07-17T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-17T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-18T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r21",
+   "name": "Indianapolis",
+   "venue": "Indianapolis Motor Speedway",
+   "tz": "America/Indiana/Indianapolis",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-07-24T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-24T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-25T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r22",
+   "name": "San Diego",
+   "venue": "Naval Base Coronado",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-07-31T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-31T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-01T12:30",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r23",
+   "name": "Bristol (Nacht)",
+   "venue": "Bristol Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-08-13T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-13T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-14T19:30",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r24",
+   "name": "WWT Raceway",
+   "venue": "Madison (St. Louis)",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-08-21T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-21T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-22T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r25",
+   "name": "Daytona (Nacht)",
+   "venue": "Daytona",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-08-27T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-27T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-28T19:30",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r26",
+   "name": "Darlington (Saisonfinale reguläre Saison)",
+   "venue": "Darlington Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-09-04T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-04T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-05T18:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r27",
+   "name": "Richmond (Chase 1)",
+   "venue": "Richmond Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-09-10T14:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-10T15:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-11T19:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r28",
+   "name": "Watkins Glen (Chase 2)",
+   "venue": "Watkins Glen International",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-09-18T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-18T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-19T15:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r29",
+   "name": "New Hampshire (Chase 3)",
+   "venue": "New Hampshire Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-09-25T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-25T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-26T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r30",
+   "name": "Kansas (Chase 4)",
+   "venue": "Kansas Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-10-02T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-02T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-10-03T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r31",
+   "name": "Las Vegas (Chase 5)",
+   "venue": "Las Vegas Motor Speedway",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-10-09T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-09T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-10-10T12:30",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r32",
+   "name": "Charlotte (Chase 6)",
+   "venue": "Charlotte Motor Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-10-16T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-16T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-10-17T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r33",
+   "name": "Phoenix (Chase 7)",
+   "venue": "Phoenix Raceway",
+   "tz": "America/Phoenix",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-10-23T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-23T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-10-24T12:30",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r34",
+   "name": "Talladega (Chase 8)",
+   "venue": "Talladega Superspeedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-10-30T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-30T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-10-31T14:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r35",
+   "name": "Martinsville (Chase 9)",
+   "venue": "Martinsville Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-11-06T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-11-06T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-11-07T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r36",
+   "name": "Homestead (Finale)",
+   "venue": "Homestead-Miami Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p",
+     "title": "Training",
+     "start": "2027-11-13T10:35",
+     "minutes": 50,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-11-13T11:40",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-11-14T15:00",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

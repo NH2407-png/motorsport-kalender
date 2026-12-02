@@ -1,0 +1,256 @@
+{
+ "id": "gtwc-america",
+ "name": "GT World Challenge America",
+ "short": "GTWC AM",
+ "color": "#43A047",
+ "tv": "kostenloser Livestream auf YouTube (GT World)",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Sonoma",
+   "venue": "Sonoma Raceway",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-04-02T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-04-02T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-03T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-04-04T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Texas 8 Hour",
+   "venue": "Circuit of the Americas",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "Training",
+     "start": "2027-05-07T11:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-08T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (8h)",
+     "start": "2027-05-09T10:00",
+     "minutes": 480,
+     "confirmed": false
+    }
+   ],
+   "note": "Auch Lauf zur Intercontinental GT Challenge"
+  },
+  {
+   "key": "r03",
+   "name": "Watkins Glen",
+   "venue": "Watkins Glen International",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-05-21T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-05-21T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-22T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-05-23T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Road Atlanta",
+   "venue": "Michelin Raceway Road Atlanta",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-06-18T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-06-18T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-19T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-06-20T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Road America",
+   "venue": "Elkhart Lake",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-08-27T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-08-27T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-28T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-08-29T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Barber",
+   "venue": "Barber Motorsports Park",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-09-10T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-09-10T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-11T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-09-12T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Indianapolis",
+   "venue": "Indianapolis Motor Speedway",
+   "tz": "America/Indiana/Indianapolis",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-10-01T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-10-01T15:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-02T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (3h)",
+     "start": "2027-10-03T12:00",
+     "minutes": 180,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//dakar//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rallye Dakar
+X-WR-CALDESC:Rallye Dakar – alle Sessions. TV in Deutschland: kein deutsc
+ her TV-Sender bekannt\; Zusammenfassungen auf dakar.com Einzelne Etappente
+ rmine werden ergänzt\, sobald das Roadbook veröffentlicht ist.
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#D7B377
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dakar-2027-pro@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Dakar Rallye Dakar · Prolog (Loulé/Faro)
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-stages@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dakar Rallye Dakar · Etappen 1–12 inkl. Ruhetag in Agadir
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-finish@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Dakar Rallye Dakar · Zieleinlauf Marrakesch
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,637 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//gtwc-europe//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GT World Challenge Europe
+X-WR-CALDESC:GT World Challenge Europe – alle Sessions. TV in Deutschland
+ : kostenloser Livestream auf YouTube (GT World)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#2E7D32
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gtwc-europe-r01-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T093000Z
+DTEND:20270416T110000Z
+SUMMARY:GTWC EU 6h Le Castellet (Endurance) · Freies Training (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r01-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T140000Z
+DTEND:20270416T150000Z
+SUMMARY:GTWC EU 6h Le Castellet (Endurance) · Pre-Qualifying (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T083000Z
+DTEND:20270417T094000Z
+SUMMARY:GTWC EU 6h Le Castellet (Endurance) · Qualifying (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T160000Z
+DTEND:20270417T220000Z
+SUMMARY:GTWC EU 6h Le Castellet (Endurance) · Rennen (6h) (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T100000Z
+DTEND:20270430T110000Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Freies Training (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T143000Z
+DTEND:20270430T153000Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Pre-Qualifying (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T081500Z
+DTEND:20270501T091500Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Qualifying 1 (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T134500Z
+DTEND:20270501T144500Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Rennen 1 (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T080000Z
+DTEND:20270502T090000Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Qualifying 2 (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r02-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T131500Z
+DTEND:20270502T141500Z
+SUMMARY:GTWC EU Brands Hatch (Sprint) · Rennen 2 (vorläufig)
+LOCATION:Brands Hatch
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r03-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T083000Z
+DTEND:20270522T100000Z
+SUMMARY:GTWC EU Imola (Endurance) · Freies Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r03-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T123000Z
+DTEND:20270522T133000Z
+SUMMARY:GTWC EU Imola (Endurance) · Pre-Qualifying (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T161500Z
+DTEND:20270522T172500Z
+SUMMARY:GTWC EU Imola (Endurance) · Qualifying (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270523T130000Z
+DTEND:20270523T160000Z
+SUMMARY:GTWC EU Imola (Endurance) · Rennen (3h) (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T110000Z
+DTEND:20270624T123000Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Freies Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T153000Z
+DTEND:20270624T163000Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Pre-Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270624T184500Z
+DTEND:20270624T194500Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-sp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270625T141500Z
+DTEND:20270625T151500Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Superpole (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-wu@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T093000Z
+DTEND:20270626T095000Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Warm-up (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T143000Z
+DTEND:20270627T143000Z
+SUMMARY:GTWC EU 24h Spa (Endurance) · Rennen (24h) (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270716T090000Z
+DTEND:20270716T100000Z
+SUMMARY:GTWC EU Misano (Sprint) · Freies Training (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270716T133000Z
+DTEND:20270716T143000Z
+SUMMARY:GTWC EU Misano (Sprint) · Pre-Qualifying (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T071500Z
+DTEND:20270717T081500Z
+SUMMARY:GTWC EU Misano (Sprint) · Qualifying 1 (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T124500Z
+DTEND:20270717T134500Z
+SUMMARY:GTWC EU Misano (Sprint) · Rennen 1 (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270718T070000Z
+DTEND:20270718T080000Z
+SUMMARY:GTWC EU Misano (Sprint) · Qualifying 2 (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r05-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270718T121500Z
+DTEND:20270718T131500Z
+SUMMARY:GTWC EU Misano (Sprint) · Rennen 2 (vorläufig)
+LOCATION:Misano
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270730T090000Z
+DTEND:20270730T100000Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Freies Training (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270730T133000Z
+DTEND:20270730T143000Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Pre-Qualifying (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T071500Z
+DTEND:20270731T081500Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Qualifying 1 (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T124500Z
+DTEND:20270731T134500Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Rennen 1 (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T070000Z
+DTEND:20270801T080000Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Qualifying 2 (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r06-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T121500Z
+DTEND:20270801T131500Z
+SUMMARY:GTWC EU Magny-Cours (Sprint) · Rennen 2 (vorläufig)
+LOCATION:Magny-Cours
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r07-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T083000Z
+DTEND:20270828T100000Z
+SUMMARY:GTWC EU Nürburgring (Endurance) · Freies Training (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r07-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T123000Z
+DTEND:20270828T133000Z
+SUMMARY:GTWC EU Nürburgring (Endurance) · Pre-Qualifying (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T161500Z
+DTEND:20270828T172500Z
+SUMMARY:GTWC EU Nürburgring (Endurance) · Qualifying (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270829T130000Z
+DTEND:20270829T160000Z
+SUMMARY:GTWC EU Nürburgring (Endurance) · Rennen (3h) (vorläufig)
+LOCATION:Nürburgring GP-Strecke
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270917T090000Z
+DTEND:20270917T100000Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Freies Training (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270917T133000Z
+DTEND:20270917T143000Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Pre-Qualifying (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T071500Z
+DTEND:20270918T081500Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Qualifying 1 (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T124500Z
+DTEND:20270918T134500Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Rennen 1 (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270919T070000Z
+DTEND:20270919T080000Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Qualifying 2 (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r08-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270919T121500Z
+DTEND:20270919T131500Z
+SUMMARY:GTWC EU Zandvoort (Sprint) · Rennen 2 (vorläufig)
+LOCATION:Zandvoort
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T090000Z
+DTEND:20271001T100000Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Freies Training (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T133000Z
+DTEND:20271001T143000Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Pre-Qualifying (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T071500Z
+DTEND:20271002T081500Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Qualifying 1 (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T124500Z
+DTEND:20271002T134500Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Rennen 1 (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T070000Z
+DTEND:20271003T080000Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Qualifying 2 (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r09-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T121500Z
+DTEND:20271003T131500Z
+SUMMARY:GTWC EU Hungaroring (Sprint) · Rennen 2 (vorläufig)
+LOCATION:Budapest
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r10-fp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T083000Z
+DTEND:20271023T100000Z
+SUMMARY:GTWC EU Barcelona (Endurance) · Freies Training (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r10-pq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T123000Z
+DTEND:20271023T133000Z
+SUMMARY:GTWC EU Barcelona (Endurance) · Pre-Qualifying (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r10-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T161500Z
+DTEND:20271023T172500Z
+SUMMARY:GTWC EU Barcelona (Endurance) · Qualifying (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-europe-r10-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271024T130000Z
+DTEND:20271024T160000Z
+SUMMARY:GTWC EU Barcelona (Endurance) · Rennen (3h) (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

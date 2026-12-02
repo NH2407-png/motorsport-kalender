@@ -1,0 +1,648 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//wec//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WEC
+X-WR-CALDESC:WEC – alle Sessions. TV in Deutschland: Eurosport / HBO Max 
+ (Rennen)\; alle Sessions im FIAWEC+-Stream
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#0D47A1
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wec-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270325T080000Z
+DTEND:20270325T093000Z
+SUMMARY:WEC Katar 1812 km · 1. Training (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r01-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270325T130000Z
+DTEND:20270325T143000Z
+SUMMARY:WEC Katar 1812 km · 2. Training (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r01-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270326T072000Z
+DTEND:20270326T082000Z
+SUMMARY:WEC Katar 1812 km · 3. Training (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270326T120000Z
+DTEND:20270326T130000Z
+SUMMARY:WEC Katar 1812 km · Qualifying + Hyperpole (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270327T100000Z
+DTEND:20270327T200000Z
+SUMMARY:WEC Katar 1812 km · Rennen (vorläufig)
+LOCATION:Lusail
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270409T090000Z
+DTEND:20270409T103000Z
+SUMMARY:WEC 6h Imola · 1. Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270409T140000Z
+DTEND:20270409T153000Z
+SUMMARY:WEC 6h Imola · 2. Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r02-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T082000Z
+DTEND:20270410T092000Z
+SUMMARY:WEC 6h Imola · 3. Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T130000Z
+DTEND:20270410T140000Z
+SUMMARY:WEC 6h Imola · Qualifying + Hyperpole (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270411T110000Z
+DTEND:20270411T170000Z
+SUMMARY:WEC 6h Imola · Rennen (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270423T100000Z
+DTEND:20270423T113000Z
+SUMMARY:WEC 6h Silverstone · 1. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r03-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270423T150000Z
+DTEND:20270423T163000Z
+SUMMARY:WEC 6h Silverstone · 2. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r03-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T092000Z
+DTEND:20270424T102000Z
+SUMMARY:WEC 6h Silverstone · 3. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T140000Z
+DTEND:20270424T150000Z
+SUMMARY:WEC 6h Silverstone · Qualifying + Hyperpole (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T170000Z
+SUMMARY:WEC 6h Silverstone · Rennen (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270513T090000Z
+DTEND:20270513T103000Z
+SUMMARY:WEC 6h Spa · 1. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r04-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270513T140000Z
+DTEND:20270513T153000Z
+SUMMARY:WEC 6h Spa · 2. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r04-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270514T082000Z
+DTEND:20270514T092000Z
+SUMMARY:WEC 6h Spa · 3. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270514T130000Z
+DTEND:20270514T140000Z
+SUMMARY:WEC 6h Spa · Qualifying + Hyperpole (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270515T110000Z
+DTEND:20270515T170000Z
+SUMMARY:WEC 6h Spa · Rennen (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-test@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:WEC 24h Le Mans · Testtag
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270609T120000Z
+DTEND:20270609T150000Z
+SUMMARY:WEC 24h Le Mans · 1. Training (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270609T170000Z
+DTEND:20270609T180000Z
+SUMMARY:WEC 24h Le Mans · Qualifying (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270609T200000Z
+DTEND:20270609T220000Z
+SUMMARY:WEC 24h Le Mans · 2. Training (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270610T120000Z
+DTEND:20270610T150000Z
+SUMMARY:WEC 24h Le Mans · 3. Training (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-hp@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270610T173000Z
+DTEND:20270610T190000Z
+SUMMARY:WEC 24h Le Mans · Hyperpole (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-fp4@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270610T200000Z
+DTEND:20270610T220000Z
+SUMMARY:WEC 24h Le Mans · 4. Training (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-wu@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T100000Z
+DTEND:20270612T101500Z
+SUMMARY:WEC 24h Le Mans · Warm-up (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T140000Z
+DTEND:20270613T140000Z
+SUMMARY:WEC 24h Le Mans · Rennen (24h) (vorläufig)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r06-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T140000Z
+DTEND:20270709T153000Z
+SUMMARY:WEC 6h São Paulo · 1. Training (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r06-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270709T190000Z
+DTEND:20270709T203000Z
+SUMMARY:WEC 6h São Paulo · 2. Training (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r06-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T132000Z
+DTEND:20270710T142000Z
+SUMMARY:WEC 6h São Paulo · 3. Training (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T180000Z
+DTEND:20270710T190000Z
+SUMMARY:WEC 6h São Paulo · Qualifying + Hyperpole (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T150000Z
+DTEND:20270711T210000Z
+SUMMARY:WEC 6h São Paulo · Rennen (vorläufig)
+LOCATION:Interlagos
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r07-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T160000Z
+DTEND:20270910T173000Z
+SUMMARY:WEC Lone Star Le Mans · 1. Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r07-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T210000Z
+DTEND:20270910T223000Z
+SUMMARY:WEC Lone Star Le Mans · 2. Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r07-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T152000Z
+DTEND:20270911T162000Z
+SUMMARY:WEC Lone Star Le Mans · 3. Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T200000Z
+DTEND:20270911T210000Z
+SUMMARY:WEC Lone Star Le Mans · Qualifying + Hyperpole (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270912T170000Z
+DTEND:20270912T230000Z
+SUMMARY:WEC Lone Star Le Mans · Rennen (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r08-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T020000Z
+DTEND:20270924T033000Z
+SUMMARY:WEC 6h Fuji · 1. Training (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r08-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270924T070000Z
+DTEND:20270924T083000Z
+SUMMARY:WEC 6h Fuji · 2. Training (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r08-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T012000Z
+DTEND:20270925T022000Z
+SUMMARY:WEC 6h Fuji · 3. Training (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r08-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T060000Z
+DTEND:20270925T070000Z
+SUMMARY:WEC 6h Fuji · Qualifying + Hyperpole (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r08-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270926T020000Z
+DTEND:20270926T080000Z
+SUMMARY:WEC 6h Fuji · Rennen (vorläufig)
+LOCATION:Fuji Speedway
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r09-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271104T080000Z
+DTEND:20271104T093000Z
+SUMMARY:WEC 8h Bahrain · 1. Training (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r09-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271104T130000Z
+DTEND:20271104T143000Z
+SUMMARY:WEC 8h Bahrain · 2. Training (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r09-fp3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271105T072000Z
+DTEND:20271105T082000Z
+SUMMARY:WEC 8h Bahrain · 3. Training (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r09-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271105T120000Z
+DTEND:20271105T130000Z
+SUMMARY:WEC 8h Bahrain · Qualifying + Hyperpole (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-r09-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271106T110000Z
+DTEND:20271106T190000Z
+SUMMARY:WEC 8h Bahrain · Rennen (vorläufig)
+LOCATION:Sakhir
+DESCRIPTION:TV in Deutschland: Eurosport / HBO Max (Rennen)\; alle Sessions
+  im FIAWEC+-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vor
+ saison). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan er
+ scheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

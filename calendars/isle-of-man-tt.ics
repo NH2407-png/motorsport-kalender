@@ -1,0 +1,203 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//isle-of-man-tt//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Isle of Man TT
+X-WR-CALDESC:Isle of Man TT – alle Sessions. TV in Deutschland: TT+ (offi
+ zieller Stream)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#880E4F
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270531T170000Z
+DTEND:20270531T193000Z
+SUMMARY:TT Isle of Man TT · Qualifying 1 (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270601T170000Z
+DTEND:20270601T193000Z
+SUMMARY:TT Isle of Man TT · Qualifying 2 (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-q3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270602T170000Z
+DTEND:20270602T193000Z
+SUMMARY:TT Isle of Man TT · Qualifying 3 (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-q4@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270603T170000Z
+DTEND:20270603T193000Z
+SUMMARY:TT Isle of Man TT · Qualifying 4 (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-q5@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270604T170000Z
+DTEND:20270604T193000Z
+SUMMARY:TT Isle of Man TT · Qualifying 5 (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-sbk@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T100000Z
+DTEND:20270605T115000Z
+SUMMARY:TT Isle of Man TT · Superbike TT (6 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-ss1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270606T100000Z
+DTEND:20270606T111500Z
+SUMMARY:TT Isle of Man TT · Supersport TT Rennen 1 (4 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-res1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:TT Isle of Man TT · Reservetag
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-stk@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270608T094500Z
+DTEND:20270608T110000Z
+SUMMARY:TT Isle of Man TT · Superstock TT (4 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-sc1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270608T124500Z
+DTEND:20270608T133000Z
+SUMMARY:TT Isle of Man TT · Sidecar TT Rennen 1 (2 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.\nSidecar-Klasse nur unter Vor
+ behalt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-ss2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270609T094500Z
+DTEND:20270609T110000Z
+SUMMARY:TT Isle of Man TT · Supersport TT Rennen 2 (4 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-spb1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270609T123000Z
+DTEND:20270609T135000Z
+SUMMARY:TT Isle of Man TT · Sportbike TT Rennen 1 (4 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-res2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:TT Isle of Man TT · Reservetag
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-senior@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270611T100000Z
+DTEND:20270611T115000Z
+SUMMARY:TT Isle of Man TT · 100. Senior TT (6 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-sc2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T094500Z
+DTEND:20270612T103000Z
+SUMMARY:TT Isle of Man TT · Sidecar TT Rennen 2 (2 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.\nSidecar-Klasse nur unter Vor
+ behalt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isle-of-man-tt-2027-spb2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T123000Z
+DTEND:20270612T135000Z
+SUMMARY:TT Isle of Man TT · Sportbike TT Rennen 2 (4 Runden) (vorläufig)
+LOCATION:Snaefell Mountain Course\, Isle of Man
+DESCRIPTION:TV in Deutschland: TT+ (offizieller Stream)\nUhrzeit vorläufig
+  (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisiert
+ \, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

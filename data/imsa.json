@@ -1,0 +1,434 @@
+{
+ "id": "imsa",
+ "name": "IMSA",
+ "short": "IMSA",
+ "color": "#00BCD4",
+ "tv": "kein deutscher TV-Sender bekannt; Stream über IMSA (international)",
+ "events": [
+  {
+   "key": "r01",
+   "name": "24h Daytona",
+   "venue": "Daytona International Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "roarq",
+     "title": "Qualifying (Roar)",
+     "start": "2027-01-24T14:05",
+     "minutes": 45,
+     "confirmed": false
+    },
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-01-28T11:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-01-28T15:45",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "night",
+     "title": "Nachttraining",
+     "start": "2027-01-28T19:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p4",
+     "title": "Abschlusstraining",
+     "start": "2027-01-29T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (24h)",
+     "start": "2027-01-30T13:40",
+     "minutes": 1440,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "12h Sebring",
+   "venue": "Sebring International Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-03-18T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-03-18T15:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "night",
+     "title": "Nachttraining",
+     "start": "2027-03-18T19:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-19T11:20",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (12h)",
+     "start": "2027-03-20T10:10",
+     "minutes": 720,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Long Beach",
+   "venue": "Long Beach Street Circuit",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-04-16T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-04-16T14:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-16T16:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-17T14:05",
+     "minutes": 100,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Laguna Seca",
+   "venue": "WeatherTech Raceway Laguna Seca",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-04-30T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-05-01T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-01T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-02T13:40",
+     "minutes": 160,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Detroit",
+   "venue": "Detroit Street Circuit",
+   "tz": "America/Detroit",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-06-04T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-06-04T14:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-04T16:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-05T12:40",
+     "minutes": 100,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "6h Watkins Glen",
+   "venue": "Watkins Glen International",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-06-25T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-06-26T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-26T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-27T10:40",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Canadian Tire Motorsport Park",
+   "venue": "Bowmanville",
+   "tz": "America/Toronto",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-07-09T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-07-10T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-10T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-11T12:05",
+     "minutes": 160,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "6h Road America",
+   "venue": "Elkhart Lake",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-08-06T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-08-07T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-07T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-08T11:10",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Virginia International Raceway",
+   "venue": "Alton",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-08-20T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-08-21T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-21T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-22T13:30",
+     "minutes": 160,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Battle on the Bricks",
+   "venue": "Indianapolis Motor Speedway",
+   "tz": "America/Indiana/Indianapolis",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-09-17T10:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-09-18T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-18T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-19T14:05",
+     "minutes": 160,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "Petit Le Mans",
+   "venue": "Michelin Raceway Road Atlanta",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-10-07T10:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-10-07T15:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "night",
+     "title": "Nachttraining",
+     "start": "2027-10-07T19:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-08T11:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (10h)",
+     "start": "2027-10-09T12:10",
+     "minutes": 600,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

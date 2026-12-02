@@ -1,0 +1,655 @@
+{
+ "id": "wrc",
+ "name": "Rallye-WM (WRC)",
+ "short": "WRC",
+ "color": "#8BC34A",
+ "tv": "Rally.TV (auch über DAZN), jede Wertungsprüfung live; Highlights bei Sport1",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Rallye Monte-Carlo",
+   "venue": "Monaco/Gap",
+   "tz": "Europe/Monaco",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-01-21T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-01-22T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-01-23T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-01-24T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-01-24T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Rallye Schweden",
+   "venue": "Umeå",
+   "tz": "Europe/Stockholm",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-02-18T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-02-19T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-02-20T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-02-21T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-02-21T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Safari Rallye Kenia",
+   "venue": "Naivasha",
+   "tz": "Africa/Nairobi",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-03-18T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-03-19T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-03-20T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-03-21T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-03-21T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Rallye Kroatien",
+   "venue": "Zagreb",
+   "tz": "Europe/Zagreb",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-04-08T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-04-09T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-04-10T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-04-11T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-04-11T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Rallye Islas Canarias",
+   "venue": "Gran Canaria",
+   "tz": "Atlantic/Canary",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-05-06T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-05-07T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-05-08T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-05-09T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-05-09T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Rallye Japan",
+   "venue": "Toyota City",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-06-03T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-06-04T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-06-05T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-06-06T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-06-06T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Akropolis-Rallye",
+   "venue": "Griechenland",
+   "tz": "Europe/Athens",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-06-24T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-06-25T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-06-26T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-06-27T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-06-27T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Rally d'Italia",
+   "venue": "Rom/Latium",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-07-08T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-07-09T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-07-10T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-07-11T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-07-11T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Rallye Estland",
+   "venue": "Tartu",
+   "tz": "Europe/Tallinn",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-07-22T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-07-23T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-07-24T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-07-25T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-07-25T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Rallye Finnland",
+   "venue": "Jyväskylä",
+   "tz": "Europe/Helsinki",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-07-29T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-07-30T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-07-31T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-08-01T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-08-01T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "Rally US",
+   "venue": "Tennessee/Kentucky",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-08-26T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-08-27T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-08-28T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-08-29T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-08-29T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r12",
+   "name": "Rallye Schottland",
+   "venue": "Schottland",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-09-30T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-10-01T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-10-02T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-10-03T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-10-03T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r13",
+   "name": "Rallye Paraguay",
+   "venue": "Paraguay",
+   "tz": "America/Asuncion",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-10-21T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-10-22T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-10-23T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-10-24T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-10-24T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r14",
+   "name": "Rallye Chile Biobío",
+   "venue": "Concepción",
+   "tz": "America/Santiago",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-11-04T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-11-05T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-11-06T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-11-07T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-11-07T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r15",
+   "name": "Rallye Saudi-Arabien",
+   "venue": "Saudi-Arabien",
+   "tz": "Asia/Riyadh",
+   "sessions": [
+    {
+     "key": "shake",
+     "title": "Shakedown",
+     "start": "2027-11-25T09:00",
+     "minutes": 180,
+     "confirmed": false
+    },
+    {
+     "key": "day1",
+     "title": "Tag 1 (Wertungsprüfungen)",
+     "start": "2027-11-26T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day2",
+     "title": "Tag 2 (Wertungsprüfungen)",
+     "start": "2027-11-27T08:00",
+     "minutes": 660,
+     "confirmed": false
+    },
+    {
+     "key": "day3",
+     "title": "Tag 3 (Wertungsprüfungen)",
+     "start": "2027-11-28T08:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "ps",
+     "title": "Power Stage",
+     "start": "2027-11-28T13:15",
+     "minutes": 30,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

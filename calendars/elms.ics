@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//elms//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:European Le Mans Series
+X-WR-CALDESC:European Le Mans Series – alle Sessions. TV in Deutschland: 
+ kostenloser Livestream auf dem offiziellen YouTube-Kanal
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#7B1FA2
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:elms-pro-t@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:ELMS Prolog · Offizielle Testfahrten
+LOCATION:Barcelona
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270312T133000Z
+DTEND:20270312T150000Z
+SUMMARY:ELMS 4h Barcelona · 1. Training (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r01-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T083000Z
+DTEND:20270313T100000Z
+SUMMARY:ELMS 4h Barcelona · 2. Training (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r01-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T130000Z
+DTEND:20270313T140000Z
+SUMMARY:ELMS 4h Barcelona · Qualifying (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270314T103000Z
+DTEND:20270314T143000Z
+SUMMARY:ELMS 4h Barcelona · Rennen (4h) (vorläufig)
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T123000Z
+DTEND:20270430T140000Z
+SUMMARY:ELMS 4h Le Castellet · 1. Training (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T073000Z
+DTEND:20270501T090000Z
+SUMMARY:ELMS 4h Le Castellet · 2. Training (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T120000Z
+DTEND:20270501T130000Z
+SUMMARY:ELMS 4h Le Castellet · Qualifying (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T093000Z
+DTEND:20270502T133000Z
+SUMMARY:ELMS 4h Le Castellet · Rennen (4h) (vorläufig)
+LOCATION:Circuit Paul Ricard
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270702T123000Z
+DTEND:20270702T140000Z
+SUMMARY:ELMS 4h Imola · 1. Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r03-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T073000Z
+DTEND:20270703T090000Z
+SUMMARY:ELMS 4h Imola · 2. Training (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T120000Z
+DTEND:20270703T130000Z
+SUMMARY:ELMS 4h Imola · Qualifying (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T093000Z
+DTEND:20270704T133000Z
+SUMMARY:ELMS 4h Imola · Rennen (4h) (vorläufig)
+LOCATION:Imola
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270820T123000Z
+DTEND:20270820T140000Z
+SUMMARY:ELMS 4h Spa · 1. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r04-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T073000Z
+DTEND:20270821T090000Z
+SUMMARY:ELMS 4h Spa · 2. Training (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T120000Z
+DTEND:20270821T130000Z
+SUMMARY:ELMS 4h Spa · Qualifying (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270822T093000Z
+DTEND:20270822T133000Z
+SUMMARY:ELMS 4h Spa · Rennen (4h) (vorläufig)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270903T133000Z
+DTEND:20270903T150000Z
+SUMMARY:ELMS 4h Silverstone · 1. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T083000Z
+DTEND:20270904T100000Z
+SUMMARY:ELMS 4h Silverstone · 2. Training (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T130000Z
+DTEND:20270904T140000Z
+SUMMARY:ELMS 4h Silverstone · Qualifying (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T103000Z
+DTEND:20270905T143000Z
+SUMMARY:ELMS 4h Silverstone · Rennen (4h) (vorläufig)
+LOCATION:Silverstone
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r06-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270930T133000Z
+DTEND:20270930T150000Z
+SUMMARY:ELMS 4h Portimão · 1. Training (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r06-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T083000Z
+DTEND:20271001T100000Z
+SUMMARY:ELMS 4h Portimão · 2. Training (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271001T130000Z
+DTEND:20271001T140000Z
+SUMMARY:ELMS 4h Portimão · Qualifying (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T150000Z
+DTEND:20271002T190000Z
+SUMMARY:ELMS 4h Portimão · Rennen (4h) (vorläufig)
+LOCATION:Portimão
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

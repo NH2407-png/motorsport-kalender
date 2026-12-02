@@ -1,0 +1,111 @@
+{
+ "id": "nls-24h-nuerburgring",
+ "name": "NLS & 24h Nürburgring",
+ "short": "Nordschleife",
+ "color": "#827717",
+ "tv": "24h-Rennen: Nitro (Free-TV, komplett) + YouTube; NLS/Qualifiers: kostenloser YouTube-Stream",
+ "note": "NLS-Termine 2027 noch nicht veröffentlicht – werden ergänzt, sobald sie feststehen.",
+ "events": [
+  {
+   "key": "pro",
+   "name": "24h-Prolog",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "t",
+     "title": "Testfahrten / Prolog",
+     "date": "2027-04-02",
+     "days": 2
+    }
+   ]
+  },
+  {
+   "key": "qual",
+   "name": "24h Qualifiers",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-30T15:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-05-01T17:25",
+     "minutes": 275,
+     "confirmed": false
+    },
+    {
+     "key": "tq",
+     "title": "Top-Qualifying",
+     "start": "2027-05-02T10:35",
+     "minutes": 95,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-05-02T12:55",
+     "minutes": 275,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "24h",
+   "name": "24h-Rennen",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-27T13:15",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2 (Nacht)",
+     "start": "2027-05-27T20:15",
+     "minutes": 150,
+     "confirmed": false
+    },
+    {
+     "key": "tq1",
+     "title": "Top-Qualifying 1",
+     "start": "2027-05-28T08:50",
+     "minutes": 35,
+     "confirmed": false
+    },
+    {
+     "key": "tq2",
+     "title": "Top-Qualifying 2",
+     "start": "2027-05-28T09:45",
+     "minutes": 35,
+     "confirmed": false
+    },
+    {
+     "key": "q3",
+     "title": "Qualifying 3",
+     "start": "2027-05-28T11:55",
+     "minutes": 115,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (24h)",
+     "start": "2027-05-29T15:00",
+     "minutes": 1440,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

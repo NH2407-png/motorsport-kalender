@@ -1,0 +1,642 @@
+{
+ "id": "indycar",
+ "name": "IndyCar",
+ "short": "IndyCar",
+ "color": "#FFD600",
+ "tv": "Sky Sport / WOW",
+ "events": [
+  {
+   "key": "r01",
+   "name": "St. Petersburg",
+   "venue": "Streets of St. Petersburg",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-03-05T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-03-06T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-06T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-03-06T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-07T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Phoenix",
+   "venue": "Phoenix Raceway",
+   "tz": "America/Phoenix",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "Training",
+     "start": "2027-03-12T12:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-12T17:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-13T16:00",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Arlington",
+   "venue": "Streets of Arlington",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-03-19T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-03-20T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-20T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-03-20T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-03-21T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Barber",
+   "venue": "Barber Motorsports Park",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-04-02T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-04-03T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-03T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-04-03T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-04T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Long Beach",
+   "venue": "Streets of Long Beach",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-04-16T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-04-17T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-17T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-04-17T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-04-18T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Indianapolis Road Course",
+   "venue": "Indianapolis Motor Speedway",
+   "tz": "America/Indiana/Indianapolis",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-05-14T09:30",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-14T14:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-15T15:00",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Indianapolis 500",
+   "venue": "Indianapolis Motor Speedway",
+   "tz": "America/Indiana/Indianapolis",
+   "sessions": [
+    {
+     "key": "q1",
+     "title": "Qualifying Tag 1",
+     "start": "2027-05-22T11:00",
+     "minutes": 360,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying Tag 2 (Top 12 + Pole)",
+     "start": "2027-05-23T12:00",
+     "minutes": 300,
+     "confirmed": false
+    },
+    {
+     "key": "carb",
+     "title": "Carb Day (Abschlusstraining)",
+     "start": "2027-05-28T11:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Indy 500",
+     "start": "2027-05-30T12:45",
+     "minutes": 210,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Detroit",
+   "venue": "Streets of Detroit",
+   "tz": "America/Detroit",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-06-04T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-06-05T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-05T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-06-05T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-06T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "World Wide Technology Raceway",
+   "venue": "Madison (St. Louis)",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "Training",
+     "start": "2027-06-12T11:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-12T15:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-13T14:00",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Road America",
+   "venue": "Elkhart Lake",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-06-25T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-06-26T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-06-26T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-06-26T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-06-27T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "Mid-Ohio",
+   "venue": "Lexington",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-07-02T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-07-03T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-03T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-07-03T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-04T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r12",
+   "name": "Barcelona",
+   "venue": "Circuit de Barcelona-Catalunya",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-07-16T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-07-17T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-17T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-07-17T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-07-18T15:00",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r13",
+   "name": "Portland",
+   "venue": "Portland International Raceway",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-07-30T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-07-31T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-31T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-07-31T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-01T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r14",
+   "name": "Markham",
+   "venue": "Streets of Markham",
+   "tz": "America/Toronto",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-08-13T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-08-14T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-14T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-08-14T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-08-15T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r15",
+   "name": "Milwaukee (Doppel)",
+   "venue": "Milwaukee Mile",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "Training",
+     "start": "2027-08-27T13:00",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-28T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-08-28T15:00",
+     "minutes": 120,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-08-29T12:00",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r16",
+   "name": "Laguna Seca",
+   "venue": "WeatherTech Raceway Laguna Seca",
+   "tz": "America/Los_Angeles",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "1. Training",
+     "start": "2027-09-03T13:00",
+     "minutes": 75,
+     "confirmed": false
+    },
+    {
+     "key": "p2",
+     "title": "2. Training",
+     "start": "2027-09-04T09:30",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-04T13:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "final",
+     "title": "Abschlusstraining",
+     "start": "2027-09-04T17:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-09-05T12:30",
+     "minutes": 120,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

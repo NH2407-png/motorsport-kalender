@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//asian-le-mans//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Asian Le Mans Series
+X-WR-CALDESC:Asian Le Mans Series – alle Sessions. TV in Deutschland: kos
+ tenloser Livestream auf dem offiziellen YouTube-Kanal Saison 2026/27 als 
+ ‚Winter Le Mans Series‘ in Europa\; Läufe 1+2 (Le Castellet\, Nov. 20
+ 26) sind bereits gefahren.
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#EC407A
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:asian-le-mans-r34-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270115T090000Z
+DTEND:20270115T103000Z
+SUMMARY:AsLMS Jerez · 1. Training (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r34-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270115T140000Z
+DTEND:20270115T153000Z
+SUMMARY:AsLMS Jerez · 2. Training (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r34-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270116T080000Z
+DTEND:20270116T090000Z
+SUMMARY:AsLMS Jerez · Qualifying Rennen 1 (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r34-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270116T120000Z
+DTEND:20270116T160000Z
+SUMMARY:AsLMS Jerez · Rennen 1 (4h) (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r34-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270117T073000Z
+DTEND:20270117T083000Z
+SUMMARY:AsLMS Jerez · Qualifying Rennen 2 (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r34-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270117T103000Z
+DTEND:20270117T143000Z
+SUMMARY:AsLMS Jerez · Rennen 2 (4h) (vorläufig)
+LOCATION:Circuito de Jerez
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270219T100000Z
+DTEND:20270219T113000Z
+SUMMARY:AsLMS Portimão · 1. Training (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270219T150000Z
+DTEND:20270219T163000Z
+SUMMARY:AsLMS Portimão · 2. Training (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T100000Z
+SUMMARY:AsLMS Portimão · Qualifying Rennen 1 (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270220T130000Z
+DTEND:20270220T170000Z
+SUMMARY:AsLMS Portimão · Rennen 1 (4h) (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270221T083000Z
+DTEND:20270221T093000Z
+SUMMARY:AsLMS Portimão · Qualifying Rennen 2 (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-r56-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270221T113000Z
+DTEND:20270221T153000Z
+SUMMARY:AsLMS Portimão · Rennen 2 (4h) (vorläufig)
+LOCATION:Autódromo Internacional do Algarve
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem offiziellen Y
+ ouTube-Kanal\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison
+ ). Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erschein
+ t.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

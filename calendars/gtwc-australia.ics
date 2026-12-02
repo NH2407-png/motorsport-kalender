@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//gtwc-australia//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GT World Challenge Australia
+X-WR-CALDESC:GT World Challenge Australia – alle Sessions. TV in Deutschl
+ and: kostenloser Livestream auf YouTube (GT World) Lauf 6 noch nicht bekan
+ nt gegeben.
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#A5D6A7
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gtwc-australia-r01-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T000000Z
+DTEND:20270416T010000Z
+SUMMARY:GTWC AUS Phillip Island · 1. Training (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r01-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T040000Z
+DTEND:20270416T050000Z
+SUMMARY:GTWC AUS Phillip Island · 2. Training (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r01-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270416T230000Z
+DTEND:20270416T233000Z
+SUMMARY:GTWC AUS Phillip Island · Qualifying 1 (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r01-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T050000Z
+DTEND:20270417T060000Z
+SUMMARY:GTWC AUS Phillip Island · Rennen 1 (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r01-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T230000Z
+DTEND:20270417T233000Z
+SUMMARY:GTWC AUS Phillip Island · Qualifying 2 (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r01-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270418T020000Z
+DTEND:20270418T030000Z
+SUMMARY:GTWC AUS Phillip Island · Rennen 2 (vorläufig)
+LOCATION:Phillip Island
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T003000Z
+DTEND:20270528T013000Z
+SUMMARY:GTWC AUS The Bend · 1. Training (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T043000Z
+DTEND:20270528T053000Z
+SUMMARY:GTWC AUS The Bend · 2. Training (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T233000Z
+DTEND:20270529T000000Z
+SUMMARY:GTWC AUS The Bend · Qualifying 1 (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T053000Z
+DTEND:20270529T063000Z
+SUMMARY:GTWC AUS The Bend · Rennen 1 (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T233000Z
+DTEND:20270530T000000Z
+SUMMARY:GTWC AUS The Bend · Qualifying 2 (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r02-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270530T023000Z
+DTEND:20270530T033000Z
+SUMMARY:GTWC AUS The Bend · Rennen 2 (vorläufig)
+LOCATION:The Bend Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270723T000000Z
+DTEND:20270723T010000Z
+SUMMARY:GTWC AUS Sydney · 1. Training (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270723T040000Z
+DTEND:20270723T050000Z
+SUMMARY:GTWC AUS Sydney · 2. Training (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270723T230000Z
+DTEND:20270723T233000Z
+SUMMARY:GTWC AUS Sydney · Qualifying 1 (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T050000Z
+DTEND:20270724T060000Z
+SUMMARY:GTWC AUS Sydney · Rennen 1 (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T230000Z
+DTEND:20270724T233000Z
+SUMMARY:GTWC AUS Sydney · Qualifying 2 (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r03-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270725T020000Z
+DTEND:20270725T030000Z
+SUMMARY:GTWC AUS Sydney · Rennen 2 (vorläufig)
+LOCATION:Sydney Motorsport Park
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270917T000000Z
+DTEND:20270917T010000Z
+SUMMARY:GTWC AUS Queensland · 1. Training (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270917T040000Z
+DTEND:20270917T050000Z
+SUMMARY:GTWC AUS Queensland · 2. Training (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270917T230000Z
+DTEND:20270917T233000Z
+SUMMARY:GTWC AUS Queensland · Qualifying 1 (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T050000Z
+DTEND:20270918T060000Z
+SUMMARY:GTWC AUS Queensland · Rennen 1 (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T230000Z
+DTEND:20270918T233000Z
+SUMMARY:GTWC AUS Queensland · Qualifying 2 (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r04-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270919T020000Z
+DTEND:20270919T030000Z
+SUMMARY:GTWC AUS Queensland · Rennen 2 (vorläufig)
+LOCATION:Queensland Raceway
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-fp1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271028T230000Z
+DTEND:20271029T000000Z
+SUMMARY:GTWC AUS Bathurst · 1. Training (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-fp2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271029T030000Z
+DTEND:20271029T040000Z
+SUMMARY:GTWC AUS Bathurst · 2. Training (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271029T220000Z
+DTEND:20271029T223000Z
+SUMMARY:GTWC AUS Bathurst · Qualifying 1 (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T040000Z
+DTEND:20271030T050000Z
+SUMMARY:GTWC AUS Bathurst · Rennen 1 (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T220000Z
+DTEND:20271030T223000Z
+SUMMARY:GTWC AUS Bathurst · Qualifying 2 (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-australia-r05-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271031T010000Z
+DTEND:20271031T020000Z
+SUMMARY:GTWC AUS Bathurst · Rennen 2 (vorläufig)
+LOCATION:Mount Panorama
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
+ )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
+ omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,310 @@
+{
+ "id": "gtwc-asia",
+ "name": "GT World Challenge Asia",
+ "short": "GTWC Asia",
+ "color": "#66BB6A",
+ "tv": "kostenloser Livestream auf YouTube (GT World)",
+ "events": [
+  {
+   "key": "r01",
+   "name": "Sepang",
+   "venue": "Sepang International Circuit",
+   "tz": "Asia/Kuala_Lumpur",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-02T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-02T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-04-03T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-04-03T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-04-04T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-04-04T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Buriram",
+   "venue": "Chang International Circuit",
+   "tz": "Asia/Bangkok",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-04-30T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-04-30T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-05-01T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-05-01T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-05-02T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-05-02T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Suzuka",
+   "venue": "Suzuka",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-06-11T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-06-11T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-06-12T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-06-12T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-06-13T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-06-13T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Fuji",
+   "venue": "Fuji Speedway",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-07-09T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-07-09T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-07-10T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-07-10T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-07-11T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-07-11T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Peking",
+   "venue": "Beijing Street Circuit",
+   "tz": "Asia/Shanghai",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-10-01T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-10-01T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-10-02T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-10-02T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-10-03T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-10-03T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Shanghai",
+   "venue": "Shanghai International Circuit",
+   "tz": "Asia/Shanghai",
+   "sessions": [
+    {
+     "key": "fp1",
+     "title": "1. Training",
+     "start": "2027-10-22T10:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "fp2",
+     "title": "2. Training",
+     "start": "2027-10-22T14:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q1",
+     "title": "Qualifying 1",
+     "start": "2027-10-23T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race1",
+     "title": "Rennen 1",
+     "start": "2027-10-23T15:15",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying 2",
+     "start": "2027-10-24T09:00",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "race2",
+     "title": "Rennen 2",
+     "start": "2027-10-24T11:30",
+     "minutes": 60,
+     "confirmed": false
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-02"
+}

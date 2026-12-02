@@ -1,0 +1,1511 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//motorsport-kalender//nascar-cup//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NASCAR Cup Series
+X-WR-CALDESC:NASCAR Cup Series – alle Sessions. TV in Deutschland: kein d
+ eutscher TV-Sender bekannt\; Stream über NASCAR (international)
+X-WR-TIMEZONE:Europe/Berlin
+X-APPLE-CALENDAR-COLOR:#795548
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:nascar-cup-clash-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270212T193500Z
+DTEND:20270212T202500Z
+SUMMARY:NASCAR The Clash · Training (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-clash-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270212T204000Z
+DTEND:20270212T214000Z
+SUMMARY:NASCAR The Clash · Qualifying (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-clash-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270214T010000Z
+DTEND:20270214T033000Z
+SUMMARY:NASCAR The Clash · Rennen (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r01-pole@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270218T011500Z
+DTEND:20270218T024500Z
+SUMMARY:NASCAR Daytona 500 · Pole-Qualifying (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r01-duels@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270219T000000Z
+DTEND:20270219T023000Z
+SUMMARY:NASCAR Daytona 500 · Duel-Rennen (Startaufstellung) (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r01-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270219T223000Z
+DTEND:20270219T233000Z
+SUMMARY:NASCAR Daytona 500 · Training (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r01-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270221T193000Z
+DTEND:20270221T233000Z
+SUMMARY:NASCAR Daytona 500 · Rennen (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r02-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270227T153500Z
+DTEND:20270227T162500Z
+SUMMARY:NASCAR Atlanta · Training (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r02-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270227T164000Z
+DTEND:20270227T174000Z
+SUMMARY:NASCAR Atlanta · Qualifying (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r02-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270228T200000Z
+DTEND:20270228T233000Z
+SUMMARY:NASCAR Atlanta · Rennen (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r03-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270306T163500Z
+DTEND:20270306T172500Z
+SUMMARY:NASCAR COTA · Training (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r03-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270306T174000Z
+DTEND:20270306T184000Z
+SUMMARY:NASCAR COTA · Qualifying (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270307T200000Z
+DTEND:20270307T230000Z
+SUMMARY:NASCAR COTA · Rennen (vorläufig)
+LOCATION:Circuit of the Americas
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r04-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T173500Z
+DTEND:20270313T182500Z
+SUMMARY:NASCAR Phoenix · Training (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r04-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270313T184000Z
+DTEND:20270313T194000Z
+SUMMARY:NASCAR Phoenix · Qualifying (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r04-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270314T193000Z
+DTEND:20270314T223000Z
+SUMMARY:NASCAR Phoenix · Rennen (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r05-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T173500Z
+DTEND:20270320T182500Z
+SUMMARY:NASCAR Las Vegas · Training (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r05-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270320T184000Z
+DTEND:20270320T194000Z
+SUMMARY:NASCAR Las Vegas · Qualifying (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r05-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270321T193000Z
+DTEND:20270321T230000Z
+SUMMARY:NASCAR Las Vegas · Rennen (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r06-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T143500Z
+DTEND:20270403T152500Z
+SUMMARY:NASCAR Darlington · Training (vorläufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r06-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270403T154000Z
+DTEND:20270403T164000Z
+SUMMARY:NASCAR Darlington · Qualifying (vorläufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r06-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270404T190000Z
+DTEND:20270404T230000Z
+SUMMARY:NASCAR Darlington · Rennen (vorläufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r07-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T143500Z
+DTEND:20270410T152500Z
+SUMMARY:NASCAR Bristol · Training (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r07-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270410T154000Z
+DTEND:20270410T164000Z
+SUMMARY:NASCAR Bristol · Qualifying (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r07-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270411T190000Z
+DTEND:20270411T223000Z
+SUMMARY:NASCAR Bristol · Rennen (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r08-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T143500Z
+DTEND:20270417T152500Z
+SUMMARY:NASCAR Martinsville · Training (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r08-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270417T154000Z
+DTEND:20270417T164000Z
+SUMMARY:NASCAR Martinsville · Qualifying (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r08-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270418T190000Z
+DTEND:20270418T223000Z
+SUMMARY:NASCAR Martinsville · Rennen (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r09-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T153500Z
+DTEND:20270424T162500Z
+SUMMARY:NASCAR Talladega · Training (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r09-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270424T164000Z
+DTEND:20270424T174000Z
+SUMMARY:NASCAR Talladega · Qualifying (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r09-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270425T190000Z
+DTEND:20270425T223000Z
+SUMMARY:NASCAR Talladega · Rennen (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r10-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T153500Z
+DTEND:20270501T162500Z
+SUMMARY:NASCAR Texas · Training (vorläufig)
+LOCATION:Texas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r10-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T164000Z
+DTEND:20270501T174000Z
+SUMMARY:NASCAR Texas · Qualifying (vorläufig)
+LOCATION:Texas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r10-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T190000Z
+DTEND:20270502T223000Z
+SUMMARY:NASCAR Texas · Rennen (vorläufig)
+LOCATION:Texas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r11-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T153500Z
+DTEND:20270508T162500Z
+SUMMARY:NASCAR Kansas · Training (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r11-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270508T164000Z
+DTEND:20270508T174000Z
+SUMMARY:NASCAR Kansas · Qualifying (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r11-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270509T190000Z
+DTEND:20270509T223000Z
+SUMMARY:NASCAR Kansas · Rennen (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r12-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270515T143500Z
+DTEND:20270515T152500Z
+SUMMARY:NASCAR Dover · Training (vorläufig)
+LOCATION:Dover Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r12-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270515T154000Z
+DTEND:20270515T164000Z
+SUMMARY:NASCAR Dover · Qualifying (vorläufig)
+LOCATION:Dover Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r12-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270516T190000Z
+DTEND:20270516T223000Z
+SUMMARY:NASCAR Dover · Rennen (vorläufig)
+LOCATION:Dover Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-allstar-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T183500Z
+DTEND:20270522T192500Z
+SUMMARY:NASCAR All-Star Race · Training (vorläufig)
+LOCATION:North Wilkesboro Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-allstar-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270522T194000Z
+DTEND:20270522T204000Z
+SUMMARY:NASCAR All-Star Race · Qualifying (vorläufig)
+LOCATION:North Wilkesboro Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-allstar-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270524T000000Z
+DTEND:20270524T023000Z
+SUMMARY:NASCAR All-Star Race · Rennen (vorläufig)
+LOCATION:North Wilkesboro Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.\nShowrennen ohne Punkte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r13-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T183500Z
+DTEND:20270529T192500Z
+SUMMARY:NASCAR Coca-Cola 600 · Training (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r13-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T194000Z
+DTEND:20270529T204000Z
+SUMMARY:NASCAR Coca-Cola 600 · Qualifying (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r13-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270530T220000Z
+DTEND:20270531T030000Z
+SUMMARY:NASCAR Coca-Cola 600 · Rennen (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r14-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T153500Z
+DTEND:20270605T162500Z
+SUMMARY:NASCAR Nashville · Training (vorläufig)
+LOCATION:Nashville Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r14-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270605T164000Z
+DTEND:20270605T174000Z
+SUMMARY:NASCAR Nashville · Qualifying (vorläufig)
+LOCATION:Nashville Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r14-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270606T190000Z
+DTEND:20270606T223000Z
+SUMMARY:NASCAR Nashville · Rennen (vorläufig)
+LOCATION:Nashville Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r15-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T143500Z
+DTEND:20270612T152500Z
+SUMMARY:NASCAR Pocono · Training (vorläufig)
+LOCATION:Pocono Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r15-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270612T154000Z
+DTEND:20270612T164000Z
+SUMMARY:NASCAR Pocono · Qualifying (vorläufig)
+LOCATION:Pocono Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r15-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270613T190000Z
+DTEND:20270613T223000Z
+SUMMARY:NASCAR Pocono · Rennen (vorläufig)
+LOCATION:Pocono Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r16-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T143500Z
+DTEND:20270619T152500Z
+SUMMARY:NASCAR Michigan · Training (vorläufig)
+LOCATION:Michigan International Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r16-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270619T154000Z
+DTEND:20270619T164000Z
+SUMMARY:NASCAR Michigan · Qualifying (vorläufig)
+LOCATION:Michigan International Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r16-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270620T190000Z
+DTEND:20270620T223000Z
+SUMMARY:NASCAR Michigan · Rennen (vorläufig)
+LOCATION:Michigan International Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r17-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T153500Z
+DTEND:20270626T162500Z
+SUMMARY:NASCAR Chicagoland · Training (vorläufig)
+LOCATION:Chicagoland Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r17-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270626T164000Z
+DTEND:20270626T174000Z
+SUMMARY:NASCAR Chicagoland · Qualifying (vorläufig)
+LOCATION:Chicagoland Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r17-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270627T190000Z
+DTEND:20270627T223000Z
+SUMMARY:NASCAR Chicagoland · Rennen (vorläufig)
+LOCATION:Chicagoland Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r18-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T153500Z
+DTEND:20270703T162500Z
+SUMMARY:NASCAR Iowa · Training (vorläufig)
+LOCATION:Iowa Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r18-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270703T164000Z
+DTEND:20270703T174000Z
+SUMMARY:NASCAR Iowa · Qualifying (vorläufig)
+LOCATION:Iowa Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r18-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270704T190000Z
+DTEND:20270704T223000Z
+SUMMARY:NASCAR Iowa · Rennen (vorläufig)
+LOCATION:Iowa Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r19-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T173500Z
+DTEND:20270710T182500Z
+SUMMARY:NASCAR Sonoma · Training (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r19-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270710T184000Z
+DTEND:20270710T194000Z
+SUMMARY:NASCAR Sonoma · Qualifying (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r19-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270711T193000Z
+DTEND:20270711T223000Z
+SUMMARY:NASCAR Sonoma · Rennen (vorläufig)
+LOCATION:Sonoma Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r20-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T143500Z
+DTEND:20270717T152500Z
+SUMMARY:NASCAR Atlanta (Sommer) · Training (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r20-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270717T154000Z
+DTEND:20270717T164000Z
+SUMMARY:NASCAR Atlanta (Sommer) · Qualifying (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r20-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270718T190000Z
+DTEND:20270718T223000Z
+SUMMARY:NASCAR Atlanta (Sommer) · Rennen (vorläufig)
+LOCATION:EchoPark Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r21-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T143500Z
+DTEND:20270724T152500Z
+SUMMARY:NASCAR Indianapolis · Training (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r21-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270724T154000Z
+DTEND:20270724T164000Z
+SUMMARY:NASCAR Indianapolis · Qualifying (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r21-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270725T180000Z
+DTEND:20270725T213000Z
+SUMMARY:NASCAR Indianapolis · Rennen (vorläufig)
+LOCATION:Indianapolis Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r22-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T173500Z
+DTEND:20270731T182500Z
+SUMMARY:NASCAR San Diego · Training (vorläufig)
+LOCATION:Naval Base Coronado
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r22-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270731T184000Z
+DTEND:20270731T194000Z
+SUMMARY:NASCAR San Diego · Qualifying (vorläufig)
+LOCATION:Naval Base Coronado
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r22-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270801T193000Z
+DTEND:20270801T223000Z
+SUMMARY:NASCAR San Diego · Rennen (vorläufig)
+LOCATION:Naval Base Coronado
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r23-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270813T183500Z
+DTEND:20270813T192500Z
+SUMMARY:NASCAR Bristol (Nacht) · Training (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r23-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270813T194000Z
+DTEND:20270813T204000Z
+SUMMARY:NASCAR Bristol (Nacht) · Qualifying (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r23-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270814T233000Z
+DTEND:20270815T030000Z
+SUMMARY:NASCAR Bristol (Nacht) · Rennen (vorläufig)
+LOCATION:Bristol Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r24-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T153500Z
+DTEND:20270821T162500Z
+SUMMARY:NASCAR WWT Raceway · Training (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r24-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270821T164000Z
+DTEND:20270821T174000Z
+SUMMARY:NASCAR WWT Raceway · Qualifying (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r24-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270822T190000Z
+DTEND:20270822T223000Z
+SUMMARY:NASCAR WWT Raceway · Rennen (vorläufig)
+LOCATION:Madison (St. Louis)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r25-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270827T183500Z
+DTEND:20270827T192500Z
+SUMMARY:NASCAR Daytona (Nacht) · Training (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r25-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270827T194000Z
+DTEND:20270827T204000Z
+SUMMARY:NASCAR Daytona (Nacht) · Qualifying (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r25-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270828T233000Z
+DTEND:20270829T030000Z
+SUMMARY:NASCAR Daytona (Nacht) · Rennen (vorläufig)
+LOCATION:Daytona
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r26-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T183500Z
+DTEND:20270904T192500Z
+SUMMARY:NASCAR Darlington (Saisonfinale reguläre Saison) · Training (vorl
+ äufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r26-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270904T194000Z
+DTEND:20270904T204000Z
+SUMMARY:NASCAR Darlington (Saisonfinale reguläre Saison) · Qualifying (vo
+ rläufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r26-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270905T220000Z
+DTEND:20270906T020000Z
+SUMMARY:NASCAR Darlington (Saisonfinale reguläre Saison) · Rennen (vorlä
+ ufig)
+LOCATION:Darlington Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r27-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T183500Z
+DTEND:20270910T192500Z
+SUMMARY:NASCAR Richmond (Chase 1) · Training (vorläufig)
+LOCATION:Richmond Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r27-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270910T194000Z
+DTEND:20270910T204000Z
+SUMMARY:NASCAR Richmond (Chase 1) · Qualifying (vorläufig)
+LOCATION:Richmond Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r27-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270911T230000Z
+DTEND:20270912T023000Z
+SUMMARY:NASCAR Richmond (Chase 1) · Rennen (vorläufig)
+LOCATION:Richmond Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r28-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T143500Z
+DTEND:20270918T152500Z
+SUMMARY:NASCAR Watkins Glen (Chase 2) · Training (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r28-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270918T154000Z
+DTEND:20270918T164000Z
+SUMMARY:NASCAR Watkins Glen (Chase 2) · Qualifying (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r28-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270919T190000Z
+DTEND:20270919T220000Z
+SUMMARY:NASCAR Watkins Glen (Chase 2) · Rennen (vorläufig)
+LOCATION:Watkins Glen International
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r29-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T143500Z
+DTEND:20270925T152500Z
+SUMMARY:NASCAR New Hampshire (Chase 3) · Training (vorläufig)
+LOCATION:New Hampshire Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r29-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270925T154000Z
+DTEND:20270925T164000Z
+SUMMARY:NASCAR New Hampshire (Chase 3) · Qualifying (vorläufig)
+LOCATION:New Hampshire Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r29-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270926T190000Z
+DTEND:20270926T223000Z
+SUMMARY:NASCAR New Hampshire (Chase 3) · Rennen (vorläufig)
+LOCATION:New Hampshire Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r30-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T153500Z
+DTEND:20271002T162500Z
+SUMMARY:NASCAR Kansas (Chase 4) · Training (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r30-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271002T164000Z
+DTEND:20271002T174000Z
+SUMMARY:NASCAR Kansas (Chase 4) · Qualifying (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r30-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271003T190000Z
+DTEND:20271003T223000Z
+SUMMARY:NASCAR Kansas (Chase 4) · Rennen (vorläufig)
+LOCATION:Kansas Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r31-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T173500Z
+DTEND:20271009T182500Z
+SUMMARY:NASCAR Las Vegas (Chase 5) · Training (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r31-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271009T184000Z
+DTEND:20271009T194000Z
+SUMMARY:NASCAR Las Vegas (Chase 5) · Qualifying (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r31-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271010T193000Z
+DTEND:20271010T230000Z
+SUMMARY:NASCAR Las Vegas (Chase 5) · Rennen (vorläufig)
+LOCATION:Las Vegas Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r32-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271016T143500Z
+DTEND:20271016T152500Z
+SUMMARY:NASCAR Charlotte (Chase 6) · Training (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r32-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271016T154000Z
+DTEND:20271016T164000Z
+SUMMARY:NASCAR Charlotte (Chase 6) · Qualifying (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r32-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271017T190000Z
+DTEND:20271017T223000Z
+SUMMARY:NASCAR Charlotte (Chase 6) · Rennen (vorläufig)
+LOCATION:Charlotte Motor Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r33-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T173500Z
+DTEND:20271023T182500Z
+SUMMARY:NASCAR Phoenix (Chase 7) · Training (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r33-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271023T184000Z
+DTEND:20271023T194000Z
+SUMMARY:NASCAR Phoenix (Chase 7) · Qualifying (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r33-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271024T193000Z
+DTEND:20271024T223000Z
+SUMMARY:NASCAR Phoenix (Chase 7) · Rennen (vorläufig)
+LOCATION:Phoenix Raceway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r34-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T153500Z
+DTEND:20271030T162500Z
+SUMMARY:NASCAR Talladega (Chase 8) · Training (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r34-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271030T164000Z
+DTEND:20271030T174000Z
+SUMMARY:NASCAR Talladega (Chase 8) · Qualifying (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r34-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271031T190000Z
+DTEND:20271031T223000Z
+SUMMARY:NASCAR Talladega (Chase 8) · Rennen (vorläufig)
+LOCATION:Talladega Superspeedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r35-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271106T143500Z
+DTEND:20271106T152500Z
+SUMMARY:NASCAR Martinsville (Chase 9) · Training (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r35-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271106T154000Z
+DTEND:20271106T164000Z
+SUMMARY:NASCAR Martinsville (Chase 9) · Qualifying (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r35-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271107T200000Z
+DTEND:20271107T233000Z
+SUMMARY:NASCAR Martinsville (Chase 9) · Rennen (vorläufig)
+LOCATION:Martinsville Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r36-p@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271113T153500Z
+DTEND:20271113T162500Z
+SUMMARY:NASCAR Homestead (Finale) · Training (vorläufig)
+LOCATION:Homestead-Miami Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r36-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271113T164000Z
+DTEND:20271113T174000Z
+SUMMARY:NASCAR Homestead (Finale) · Qualifying (vorläufig)
+LOCATION:Homestead-Miami Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nascar-cup-r36-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20271114T200000Z
+DTEND:20271114T233000Z
+SUMMARY:NASCAR Homestead (Finale) · Rennen (vorläufig)
+LOCATION:Homestead-Miami Speedway
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
+ ber NASCAR (international)\nUhrzeit vorläufig (geschätzt nach dem Muster
+  der Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zei
+ tplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
