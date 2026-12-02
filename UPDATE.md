@@ -22,6 +22,13 @@ Die Dateinamen in `calendars/` bleiben über alle Saisons gleich – die Abo-Lin
 - Events, die älter als die vorherige Saison sind, löschen (die gerade beendete Saison bleibt also noch ein Jahr sichtbar).
 - `seed.py` ist nur die Erstbefüllung 2027 und wird **nicht** erneut ausgeführt (es würde gepflegte Daten überschreiben).
 
+## Keine Doppelungen
+Jedes Rennen steht nur in **einem** Kalender. Rennen, die zu mehreren Serien zählen, kommen in den Hauptkalender, nicht in `igtc.json`:
+- 24h Nürburgring → `nls-24h-nuerburgring.json`
+- 24h Spa → `gtwc-europe.json`
+- Texas 8 Hour (bzw. das IGTC-Rennen in Amerika) → `gtwc-america.json`
+In `igtc.json` nur IGTC-Läufe ohne anderen Kalender (z. B. 12h Bathurst, Suzuka). Im Hauptkalender beim Event `"note": "Auch Lauf zur Intercontinental GT Challenge"` setzen.
+
 ## Quellen pro Serie
 | Datei | Offizielle Quelle für Zeitpläne |
 |---|---|
