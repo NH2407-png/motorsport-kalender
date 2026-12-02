@@ -14,10 +14,18 @@ Ziel: vorläufige Uhrzeiten durch offizielle ersetzen, neue/verschobene Termine 
 4. Neue Termine ergänzen (z. B. NLS 2027, FIA Karting 2027, Dakar-Etappen, GTWC-Australia-Lauf 6).
 5. `python3 build.py` ausführen, Ausgabe prüfen, committen, pushen.
 
+## Saisonwechsel (2028, 2029, ...)
+Die Dateinamen in `calendars/` bleiben über alle Saisons gleich – die Abo-Links des Nutzers dürfen sich nie ändern.
+- Sobald eine Serie ihren Kalender für die nächste Saison veröffentlicht (meist Juni–Dezember des Vorjahres), die neuen Events **in dieselbe JSON-Datei** eintragen.
+- Event-`key` mit Jahr-Präfix vergeben, z. B. `2028-r01`, damit sie nie mit Events der Vorsaison kollidieren.
+- Uhrzeiten nach dem Muster der laufenden Saison schätzen (`confirmed: false`), bis der offizielle Zeitplan erscheint.
+- Events, die älter als die vorherige Saison sind, löschen (die gerade beendete Saison bleibt also noch ein Jahr sichtbar).
+- `seed.py` ist nur die Erstbefüllung 2027 und wird **nicht** erneut ausgeführt (es würde gepflegte Daten überschreiben).
+
 ## Quellen pro Serie
 | Datei | Offizielle Quelle für Zeitpläne |
 |---|---|
-| formel-1 | formula1.com/en/racing/2027 (Session-Zeiten je GP) |
+| formel-1 | formula1.com/en/racing/<Jahr> (Session-Zeiten je GP) |
 | formel-2 / formel-3 | fiaformula2.com / fiaformula3.com → Calendar |
 | indycar | indycar.com/schedule |
 | wec | fiawec.com → Calendar → Event → Timetable |
