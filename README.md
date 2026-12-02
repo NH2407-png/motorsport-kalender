@@ -16,7 +16,7 @@ Termine mit **(vorläufig)** im Titel haben noch keine offizielle Uhrzeit; sie s
 | Formel 3 | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/formel-3.ics` | #9E9E9E | Sky Sport F1 / WOW (bisher im Rahmen der F1-Wochenenden) |
 | IndyCar | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/indycar.ics` | #FFD600 | Sky Sport / WOW |
 | WEC | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/wec.ics` | #0D47A1 | Eurosport / HBO Max (Rennen); alle Sessions im FIAWEC+-Stream |
-| IMSA | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/imsa.ics` | #00BCD4 | kein deutscher TV-Sender bekannt; Stream über IMSA (international) |
+| IMSA | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/imsa.ics` | #00BCD4 | kein deutscher TV-Sender; außerhalb der USA kostenloser Livestream auf YouTube (IMSA) und IMSA.tv, englischer Kommentar |
 | European Le Mans Series | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/elms.ics` | #7B1FA2 | kostenloser Livestream auf dem offiziellen YouTube-Kanal |
 | Asian Le Mans Series | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/asian-le-mans.ics` | #EC407A | kostenloser Livestream auf dem offiziellen YouTube-Kanal |
 | NLS (Nürburgring Langstrecken-Serie) | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/nls-24h-nuerburgring.ics` | #827717 | 24h-Rennen: Nitro (Free-TV, komplett) + YouTube; NLS/Qualifiers: kostenloser YouTube-Stream |

@@ -3,7 +3,7 @@
  "name": "IMSA",
  "short": "IMSA",
  "color": "#00BCD4",
- "tv": "kein deutscher TV-Sender bekannt; Stream über IMSA (international)",
+ "tv": "kein deutscher TV-Sender; außerhalb der USA kostenloser Livestream auf YouTube (IMSA) und IMSA.tv, englischer Kommentar",
  "events": [
   {
    "key": "r01",

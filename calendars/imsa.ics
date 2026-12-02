@@ -5,7 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:IMSA
 X-WR-CALDESC:IMSA – alle Sessions. TV in Deutschland: kein deutscher TV-S
- ender bekannt\; Stream über IMSA (international)
+ ender\; außerhalb der USA kostenloser Livestream auf YouTube (IMSA) und I
+ MSA.tv\, englischer Kommentar
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#00BCD4
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
@@ -17,10 +18,10 @@ DTSTART:20270124T190500Z
 DTEND:20270124T195000Z
 SUMMARY:IMSA 24h Daytona · Qualifying (Roar) (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30,10 +31,10 @@ DTSTART:20270128T163000Z
 DTEND:20270128T180000Z
 SUMMARY:IMSA 24h Daytona · 1. Training (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43,10 +44,10 @@ DTSTART:20270128T204500Z
 DTEND:20270128T221500Z
 SUMMARY:IMSA 24h Daytona · 2. Training (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -56,10 +57,10 @@ DTSTART:20270129T000000Z
 DTEND:20270129T013000Z
 SUMMARY:IMSA 24h Daytona · Nachttraining (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -69,10 +70,10 @@ DTSTART:20270129T150000Z
 DTEND:20270129T160000Z
 SUMMARY:IMSA 24h Daytona · Abschlusstraining (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -82,10 +83,10 @@ DTSTART:20270130T184000Z
 DTEND:20270131T184000Z
 SUMMARY:IMSA 24h Daytona · Rennen (24h) (vorläufig)
 LOCATION:Daytona International Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,10 +96,10 @@ DTSTART:20270318T140000Z
 DTEND:20270318T153000Z
 SUMMARY:IMSA 12h Sebring · 1. Training (vorläufig)
 LOCATION:Sebring International Raceway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -108,10 +109,10 @@ DTSTART:20270318T190000Z
 DTEND:20270318T203000Z
 SUMMARY:IMSA 12h Sebring · 2. Training (vorläufig)
 LOCATION:Sebring International Raceway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -121,10 +122,10 @@ DTSTART:20270318T230000Z
 DTEND:20270319T003000Z
 SUMMARY:IMSA 12h Sebring · Nachttraining (vorläufig)
 LOCATION:Sebring International Raceway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -134,10 +135,10 @@ DTSTART:20270319T152000Z
 DTEND:20270319T162000Z
 SUMMARY:IMSA 12h Sebring · Qualifying (vorläufig)
 LOCATION:Sebring International Raceway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -147,10 +148,10 @@ DTSTART:20270320T141000Z
 DTEND:20270321T021000Z
 SUMMARY:IMSA 12h Sebring · Rennen (12h) (vorläufig)
 LOCATION:Sebring International Raceway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -160,10 +161,10 @@ DTSTART:20270416T170000Z
 DTEND:20270416T183000Z
 SUMMARY:IMSA Long Beach · 1. Training (vorläufig)
 LOCATION:Long Beach Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -173,10 +174,10 @@ DTSTART:20270416T213000Z
 DTEND:20270416T223000Z
 SUMMARY:IMSA Long Beach · 2. Training (vorläufig)
 LOCATION:Long Beach Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -186,10 +187,10 @@ DTSTART:20270416T233000Z
 DTEND:20270417T003000Z
 SUMMARY:IMSA Long Beach · Qualifying (vorläufig)
 LOCATION:Long Beach Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -199,10 +200,10 @@ DTSTART:20270417T210500Z
 DTEND:20270417T224500Z
 SUMMARY:IMSA Long Beach · Rennen (vorläufig)
 LOCATION:Long Beach Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -212,10 +213,10 @@ DTSTART:20270430T170000Z
 DTEND:20270430T183000Z
 SUMMARY:IMSA Laguna Seca · 1. Training (vorläufig)
 LOCATION:WeatherTech Raceway Laguna Seca
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -225,10 +226,10 @@ DTSTART:20270501T170000Z
 DTEND:20270501T180000Z
 SUMMARY:IMSA Laguna Seca · 2. Training (vorläufig)
 LOCATION:WeatherTech Raceway Laguna Seca
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -238,10 +239,10 @@ DTSTART:20270501T220000Z
 DTEND:20270501T230000Z
 SUMMARY:IMSA Laguna Seca · Qualifying (vorläufig)
 LOCATION:WeatherTech Raceway Laguna Seca
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -251,10 +252,10 @@ DTSTART:20270502T204000Z
 DTEND:20270502T232000Z
 SUMMARY:IMSA Laguna Seca · Rennen (vorläufig)
 LOCATION:WeatherTech Raceway Laguna Seca
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -264,10 +265,10 @@ DTSTART:20270604T140000Z
 DTEND:20270604T153000Z
 SUMMARY:IMSA Detroit · 1. Training (vorläufig)
 LOCATION:Detroit Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -277,10 +278,10 @@ DTSTART:20270604T183000Z
 DTEND:20270604T193000Z
 SUMMARY:IMSA Detroit · 2. Training (vorläufig)
 LOCATION:Detroit Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -290,10 +291,10 @@ DTSTART:20270604T203000Z
 DTEND:20270604T213000Z
 SUMMARY:IMSA Detroit · Qualifying (vorläufig)
 LOCATION:Detroit Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -303,10 +304,10 @@ DTSTART:20270605T164000Z
 DTEND:20270605T182000Z
 SUMMARY:IMSA Detroit · Rennen (vorläufig)
 LOCATION:Detroit Street Circuit
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -316,10 +317,10 @@ DTSTART:20270625T140000Z
 DTEND:20270625T153000Z
 SUMMARY:IMSA 6h Watkins Glen · 1. Training (vorläufig)
 LOCATION:Watkins Glen International
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -329,10 +330,10 @@ DTSTART:20270626T140000Z
 DTEND:20270626T150000Z
 SUMMARY:IMSA 6h Watkins Glen · 2. Training (vorläufig)
 LOCATION:Watkins Glen International
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -342,10 +343,10 @@ DTSTART:20270626T190000Z
 DTEND:20270626T200000Z
 SUMMARY:IMSA 6h Watkins Glen · Qualifying (vorläufig)
 LOCATION:Watkins Glen International
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -355,10 +356,10 @@ DTSTART:20270627T144000Z
 DTEND:20270627T204000Z
 SUMMARY:IMSA 6h Watkins Glen · Rennen (vorläufig)
 LOCATION:Watkins Glen International
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -368,10 +369,10 @@ DTSTART:20270709T140000Z
 DTEND:20270709T153000Z
 SUMMARY:IMSA Canadian Tire Motorsport Park · 1. Training (vorläufig)
 LOCATION:Bowmanville
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -381,10 +382,10 @@ DTSTART:20270710T140000Z
 DTEND:20270710T150000Z
 SUMMARY:IMSA Canadian Tire Motorsport Park · 2. Training (vorläufig)
 LOCATION:Bowmanville
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -394,10 +395,10 @@ DTSTART:20270710T190000Z
 DTEND:20270710T200000Z
 SUMMARY:IMSA Canadian Tire Motorsport Park · Qualifying (vorläufig)
 LOCATION:Bowmanville
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -407,10 +408,10 @@ DTSTART:20270711T160500Z
 DTEND:20270711T184500Z
 SUMMARY:IMSA Canadian Tire Motorsport Park · Rennen (vorläufig)
 LOCATION:Bowmanville
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -420,10 +421,10 @@ DTSTART:20270806T150000Z
 DTEND:20270806T163000Z
 SUMMARY:IMSA 6h Road America · 1. Training (vorläufig)
 LOCATION:Elkhart Lake
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -433,10 +434,10 @@ DTSTART:20270807T150000Z
 DTEND:20270807T160000Z
 SUMMARY:IMSA 6h Road America · 2. Training (vorläufig)
 LOCATION:Elkhart Lake
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -446,10 +447,10 @@ DTSTART:20270807T200000Z
 DTEND:20270807T210000Z
 SUMMARY:IMSA 6h Road America · Qualifying (vorläufig)
 LOCATION:Elkhart Lake
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -459,10 +460,10 @@ DTSTART:20270808T161000Z
 DTEND:20270808T221000Z
 SUMMARY:IMSA 6h Road America · Rennen (vorläufig)
 LOCATION:Elkhart Lake
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -472,10 +473,10 @@ DTSTART:20270820T140000Z
 DTEND:20270820T153000Z
 SUMMARY:IMSA Virginia International Raceway · 1. Training (vorläufig)
 LOCATION:Alton
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -485,10 +486,10 @@ DTSTART:20270821T140000Z
 DTEND:20270821T150000Z
 SUMMARY:IMSA Virginia International Raceway · 2. Training (vorläufig)
 LOCATION:Alton
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -498,10 +499,10 @@ DTSTART:20270821T190000Z
 DTEND:20270821T200000Z
 SUMMARY:IMSA Virginia International Raceway · Qualifying (vorläufig)
 LOCATION:Alton
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -511,10 +512,10 @@ DTSTART:20270822T173000Z
 DTEND:20270822T201000Z
 SUMMARY:IMSA Virginia International Raceway · Rennen (vorläufig)
 LOCATION:Alton
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -524,10 +525,10 @@ DTSTART:20270917T140000Z
 DTEND:20270917T153000Z
 SUMMARY:IMSA Battle on the Bricks · 1. Training (vorläufig)
 LOCATION:Indianapolis Motor Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -537,10 +538,10 @@ DTSTART:20270918T140000Z
 DTEND:20270918T150000Z
 SUMMARY:IMSA Battle on the Bricks · 2. Training (vorläufig)
 LOCATION:Indianapolis Motor Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -550,10 +551,10 @@ DTSTART:20270918T190000Z
 DTEND:20270918T200000Z
 SUMMARY:IMSA Battle on the Bricks · Qualifying (vorläufig)
 LOCATION:Indianapolis Motor Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -563,10 +564,10 @@ DTSTART:20270919T180500Z
 DTEND:20270919T204500Z
 SUMMARY:IMSA Battle on the Bricks · Rennen (vorläufig)
 LOCATION:Indianapolis Motor Speedway
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -576,10 +577,10 @@ DTSTART:20271007T143000Z
 DTEND:20271007T160000Z
 SUMMARY:IMSA Petit Le Mans · 1. Training (vorläufig)
 LOCATION:Michelin Raceway Road Atlanta
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -589,10 +590,10 @@ DTSTART:20271007T190000Z
 DTEND:20271007T203000Z
 SUMMARY:IMSA Petit Le Mans · 2. Training (vorläufig)
 LOCATION:Michelin Raceway Road Atlanta
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -602,10 +603,10 @@ DTSTART:20271007T233000Z
 DTEND:20271008T010000Z
 SUMMARY:IMSA Petit Le Mans · Nachttraining (vorläufig)
 LOCATION:Michelin Raceway Road Atlanta
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -615,10 +616,10 @@ DTSTART:20271008T150000Z
 DTEND:20271008T160000Z
 SUMMARY:IMSA Petit Le Mans · Qualifying (vorläufig)
 LOCATION:Michelin Raceway Road Atlanta
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -628,10 +629,10 @@ DTSTART:20271009T161000Z
 DTEND:20271010T021000Z
 SUMMARY:IMSA Petit Le Mans · Rennen (10h) (vorläufig)
 LOCATION:Michelin Raceway Road Atlanta
-DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Stream ü
- ber IMSA (international)\nUhrzeit vorläufig (geschätzt nach dem Muster d
- er Vorsaison). Wird automatisch aktualisiert\, sobald der offizielle Zeitp
- lan erscheint.
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender\; außerhalb der US
+ A kostenloser Livestream auf YouTube (IMSA) und IMSA.tv\, englischer Komme
+ ntar\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird 
+ automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
