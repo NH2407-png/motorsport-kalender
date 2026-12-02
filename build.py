@@ -95,7 +95,7 @@ def build_series(path: str) -> tuple[str, int]:
                                       "Wird automatisch aktualisiert, sobald der offizielle Zeitplan erscheint.")
                 else:
                     desc_parts.append("Uhrzeit offiziell bestätigt.")
-            desc_parts.insert(0, f"TV in Deutschland: {s['tv']}")
+            desc_parts.insert(0, f"TV in Deutschland: {ev.get('tv', s['tv'])}")
             if se.get("note"):
                 desc_parts.append(se["note"])
             if ev.get("note"):

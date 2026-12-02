@@ -24,10 +24,11 @@ Die Dateinamen in `calendars/` bleiben über alle Saisons gleich – die Abo-Lin
 
 ## Keine Doppelungen
 Jedes Rennen steht nur in **einem** Kalender. Rennen, die zu mehreren Serien zählen, kommen in den Hauptkalender, nicht in `igtc.json`:
-- 24h Nürburgring → `nls-24h-nuerburgring.json`
 - 24h Spa → `gtwc-europe.json`
 - Texas 8 Hour (bzw. das IGTC-Rennen in Amerika) → `gtwc-america.json`
-In `igtc.json` nur IGTC-Läufe ohne anderen Kalender (z. B. 12h Bathurst, Suzuka). Im Hauptkalender beim Event `"note": "Auch Lauf zur Intercontinental GT Challenge"` setzen.
+- **24h Nürburgring** (inkl. Prolog und 24h Qualifiers) → `igtc.json`. Es gehört **nicht** zur NLS (Veranstalter ADAC Nordrhein, eigene ADAC 24h Nürburgring Series). `nls-24h-nuerburgring.json` enthält nur NLS-Läufe (Dateiname bleibt wegen der Abo-Links).
+In `igtc.json` außerdem alle IGTC-Läufe ohne anderen Kalender (z. B. 12h Bathurst, Suzuka). Im Hauptkalender von Spa/Texas beim Event `"note": "Auch Lauf zur Intercontinental GT Challenge"` setzen.
+Abweichende Sender für ein einzelnes Event: Feld `"tv"` im Event setzen (überschreibt das `tv` der Serie).
 
 ## Quellen pro Serie
 | Datei | Offizielle Quelle für Zeitpläne |
@@ -40,8 +41,8 @@ In `igtc.json` nur IGTC-Läufe ohne anderen Kalender (z. B. 12h Bathurst, Suzuka
 | elms | europeanlemansseries.com → Calendar |
 | asian-le-mans | asianlemansseries.com → Calendar |
 | gtwc-europe / -america / -asia / -australia | gt-world-challenge-europe.com (bzw. -america, -asia, -australia) → Calendar → Timetable |
-| igtc | intercontinentalgtchallenge.com |
-| nls-24h-nuerburgring | nuerburgring-langstrecken-serie.de, 24h-rennen.de |
+| igtc | intercontinentalgtchallenge.com, 24h-rennen.de (24h Nürburgring) |
+| nls-24h-nuerburgring | nuerburgring-langstrecken-serie.de (nur NLS) |
 | dtm | dtm.com → Kalender → Zeitplan |
 | nascar-cup | nascar.com → Schedule (Start-Zeiten in ET) |
 | wrc | wrc.com → Calendar → Itinerary |

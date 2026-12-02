@@ -19,7 +19,7 @@ Termine mit **(vorläufig)** im Titel haben noch keine offizielle Uhrzeit; sie s
 | IMSA | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/imsa.ics` | #00BCD4 | kein deutscher TV-Sender bekannt; Stream über IMSA (international) |
 | European Le Mans Series | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/elms.ics` | #7B1FA2 | kostenloser Livestream auf dem offiziellen YouTube-Kanal |
 | Asian Le Mans Series | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/asian-le-mans.ics` | #EC407A | kostenloser Livestream auf dem offiziellen YouTube-Kanal |
-| NLS & 24h Nürburgring | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/nls-24h-nuerburgring.ics` | #827717 | 24h-Rennen: Nitro (Free-TV, komplett) + YouTube; NLS/Qualifiers: kostenloser YouTube-Stream |
+| NLS (Nürburgring Langstrecken-Serie) | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/nls-24h-nuerburgring.ics` | #827717 | 24h-Rennen: Nitro (Free-TV, komplett) + YouTube; NLS/Qualifiers: kostenloser YouTube-Stream |
 | GT World Challenge Europe | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/gtwc-europe.ics` | #2E7D32 | kostenloser Livestream auf YouTube (GT World) |
 | GT World Challenge America | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/gtwc-america.ics` | #43A047 | kostenloser Livestream auf YouTube (GT World) |
 | GT World Challenge Asia | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/gtwc-asia.ics` | #66BB6A | kostenloser Livestream auf YouTube (GT World) |

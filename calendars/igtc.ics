@@ -6,10 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Intercontinental GT Challenge
 X-WR-CALDESC:Intercontinental GT Challenge – alle Sessions. TV in Deutsch
  land: kostenloser Livestream auf YouTube (GT World) Weitere IGTC-Läufe st
- ehen nur in ihrem Hauptkalender\, damit nichts doppelt erscheint: 24h Nür
- burgring → Kalender ‚NLS & 24h Nürburgring‘\, 24h Spa → ‚GT Wor
- ld Challenge Europe‘\, Texas 8 Hour → ‚GT World Challenge America‘
- .
+ ehen nur in ihrem Hauptkalender\, damit nichts doppelt erscheint: 24h Spa 
+ → ‚GT World Challenge Europe‘\, Texas 8 Hour → ‚GT World Challen
+ ge America‘.
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#1B5E20
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
@@ -60,6 +59,148 @@ LOCATION:Mount Panorama
 DESCRIPTION:TV in Deutschland: kostenloser Livestream auf YouTube (GT World
  )\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison). Wird aut
  omatisch aktualisiert\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-nur-pro-t@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:IGTC 24h Nürburgring – Prolog · Testfahrten / Prolog
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-nur-qual-q@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270430T130000Z
+DTEND:20270430T150000Z
+SUMMARY:IGTC 24h Nürburgring – Qualifiers · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-nur-qual-race1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270501T152500Z
+DTEND:20270501T200000Z
+SUMMARY:IGTC 24h Nürburgring – Qualifiers · Rennen 1 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-nur-qual-tq@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T083500Z
+DTEND:20270502T101000Z
+SUMMARY:IGTC 24h Nürburgring – Qualifiers · Top-Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-nur-qual-race2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270502T105500Z
+DTEND:20270502T153000Z
+SUMMARY:IGTC 24h Nürburgring – Qualifiers · Rennen 2 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270527T111500Z
+DTEND:20270527T131500Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 1 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270527T181500Z
+DTEND:20270527T204500Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 2 (Nacht) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-tq1@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T065000Z
+DTEND:20270528T072500Z
+SUMMARY:IGTC 24h Nürburgring · Top-Qualifying 1 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-tq2@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T074500Z
+DTEND:20270528T082000Z
+SUMMARY:IGTC 24h Nürburgring · Top-Qualifying 2 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-q3@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270528T095500Z
+DTEND:20270528T115000Z
+SUMMARY:IGTC 24h Nürburgring · Qualifying 3 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-r03-race@motorsport-kalender
+DTSTAMP:20261202T000000Z
+DTSTART:20270529T130000Z
+DTEND:20270530T130000Z
+SUMMARY:IGTC 24h Nürburgring · Rennen (24h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: Nitro (Free-TV\, komplett) + kostenloser You
+ Tube-Stream\nUhrzeit vorläufig (geschätzt nach dem Muster der Vorsaison)
+ . Wird automatisch aktualisiert\, sobald der offizielle Zeitplan erscheint
+ .\nVeranstalter: ADAC Nordrhein (eigene ADAC 24h Nürburgring Series)\, We
+ rtungslauf der IGTC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
