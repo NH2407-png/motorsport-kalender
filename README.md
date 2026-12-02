@@ -27,7 +27,7 @@ Termine mit **(vorläufig)** im Titel haben noch keine offizielle Uhrzeit; sie s
 | Intercontinental GT Challenge | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/igtc.ics` | #1B5E20 | kostenloser Livestream auf YouTube (GT World) |
 | DTM | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/dtm.ics` | #212121 | ProSieben + Joyn (Rennen); Trainings und Qualifyings im FAN TV Channel auf Joyn |
 | NASCAR Cup Series | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/nascar-cup.ics` | #795548 | kein deutscher TV-Sender bekannt; Stream über NASCAR (international) |
-| Rallye-WM (WRC) | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/wrc.ics` | #8BC34A | Rally.TV (auch über DAZN), jede Wertungsprüfung live; Highlights bei Sport1 |
+| Rallye-WM (WRC) | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/wrc.ics` | #8BC34A | Sky Sport / WOW; jede Wertungsprüfung live bei Rally.TV (auch über DAZN); Highlights bei Sport1 |
 | Rallye Dakar | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/dakar.ics` | #D7B377 | kein deutscher TV-Sender bekannt; Zusammenfassungen auf dakar.com |
 | MotoGP (mit Moto2 & Moto3) | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/motogp.ics` | #FF6D00 | Sky Sport / WOW (alle Sessions); ausgewählte Rennen frei auf RTL; Qualifying + Sprint auch auf RTL+ |
 | Isle of Man TT | `https://raw.githubusercontent.com/NH2407-png/motorsport-kalender/main/calendars/isle-of-man-tt.ics` | #880E4F | TT+ (offizieller Stream) |

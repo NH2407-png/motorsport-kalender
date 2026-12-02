@@ -4,8 +4,9 @@ PRODID:-//motorsport-kalender//wrc//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rallye-WM (WRC)
-X-WR-CALDESC:Rallye-WM (WRC) – alle Sessions. TV in Deutschland: Rally.TV
-  (auch über DAZN)\, jede Wertungsprüfung live\; Highlights bei Sport1
+X-WR-CALDESC:Rallye-WM (WRC) – alle Sessions. TV in Deutschland: Sky Spor
+ t / WOW\; jede Wertungsprüfung live bei Rally.TV (auch über DAZN)\; High
+ lights bei Sport1
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#8BC34A
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
@@ -17,10 +18,10 @@ DTSTART:20270121T080000Z
 DTEND:20270121T110000Z
 SUMMARY:WRC Rallye Monte-Carlo · Shakedown (vorläufig)
 LOCATION:Monaco/Gap
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30,10 +31,10 @@ DTSTART:20270122T070000Z
 DTEND:20270122T180000Z
 SUMMARY:WRC Rallye Monte-Carlo · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Monaco/Gap
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43,10 +44,10 @@ DTSTART:20270123T070000Z
 DTEND:20270123T180000Z
 SUMMARY:WRC Rallye Monte-Carlo · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Monaco/Gap
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -56,10 +57,10 @@ DTSTART:20270124T070000Z
 DTEND:20270124T120000Z
 SUMMARY:WRC Rallye Monte-Carlo · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Monaco/Gap
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -69,10 +70,10 @@ DTSTART:20270124T121500Z
 DTEND:20270124T124500Z
 SUMMARY:WRC Rallye Monte-Carlo · Power Stage (vorläufig)
 LOCATION:Monaco/Gap
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -82,10 +83,10 @@ DTSTART:20270218T080000Z
 DTEND:20270218T110000Z
 SUMMARY:WRC Rallye Schweden · Shakedown (vorläufig)
 LOCATION:Umeå
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,10 +96,10 @@ DTSTART:20270219T070000Z
 DTEND:20270219T180000Z
 SUMMARY:WRC Rallye Schweden · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Umeå
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -108,10 +109,10 @@ DTSTART:20270220T070000Z
 DTEND:20270220T180000Z
 SUMMARY:WRC Rallye Schweden · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Umeå
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -121,10 +122,10 @@ DTSTART:20270221T070000Z
 DTEND:20270221T120000Z
 SUMMARY:WRC Rallye Schweden · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Umeå
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -134,10 +135,10 @@ DTSTART:20270221T121500Z
 DTEND:20270221T124500Z
 SUMMARY:WRC Rallye Schweden · Power Stage (vorläufig)
 LOCATION:Umeå
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -147,10 +148,10 @@ DTSTART:20270318T060000Z
 DTEND:20270318T090000Z
 SUMMARY:WRC Safari Rallye Kenia · Shakedown (vorläufig)
 LOCATION:Naivasha
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -160,10 +161,10 @@ DTSTART:20270319T050000Z
 DTEND:20270319T160000Z
 SUMMARY:WRC Safari Rallye Kenia · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Naivasha
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -173,10 +174,10 @@ DTSTART:20270320T050000Z
 DTEND:20270320T160000Z
 SUMMARY:WRC Safari Rallye Kenia · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Naivasha
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -186,10 +187,10 @@ DTSTART:20270321T050000Z
 DTEND:20270321T100000Z
 SUMMARY:WRC Safari Rallye Kenia · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Naivasha
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -199,10 +200,10 @@ DTSTART:20270321T101500Z
 DTEND:20270321T104500Z
 SUMMARY:WRC Safari Rallye Kenia · Power Stage (vorläufig)
 LOCATION:Naivasha
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -212,10 +213,10 @@ DTSTART:20270408T070000Z
 DTEND:20270408T100000Z
 SUMMARY:WRC Rallye Kroatien · Shakedown (vorläufig)
 LOCATION:Zagreb
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -225,10 +226,10 @@ DTSTART:20270409T060000Z
 DTEND:20270409T170000Z
 SUMMARY:WRC Rallye Kroatien · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Zagreb
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -238,10 +239,10 @@ DTSTART:20270410T060000Z
 DTEND:20270410T170000Z
 SUMMARY:WRC Rallye Kroatien · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Zagreb
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -251,10 +252,10 @@ DTSTART:20270411T060000Z
 DTEND:20270411T110000Z
 SUMMARY:WRC Rallye Kroatien · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Zagreb
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -264,10 +265,10 @@ DTSTART:20270411T111500Z
 DTEND:20270411T114500Z
 SUMMARY:WRC Rallye Kroatien · Power Stage (vorläufig)
 LOCATION:Zagreb
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -277,10 +278,10 @@ DTSTART:20270506T080000Z
 DTEND:20270506T110000Z
 SUMMARY:WRC Rallye Islas Canarias · Shakedown (vorläufig)
 LOCATION:Gran Canaria
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -291,10 +292,10 @@ DTEND:20270507T180000Z
 SUMMARY:WRC Rallye Islas Canarias · Tag 1 (Wertungsprüfungen) (vorläufig
  )
 LOCATION:Gran Canaria
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -305,10 +306,10 @@ DTEND:20270508T180000Z
 SUMMARY:WRC Rallye Islas Canarias · Tag 2 (Wertungsprüfungen) (vorläufig
  )
 LOCATION:Gran Canaria
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -319,10 +320,10 @@ DTEND:20270509T120000Z
 SUMMARY:WRC Rallye Islas Canarias · Tag 3 (Wertungsprüfungen) (vorläufig
  )
 LOCATION:Gran Canaria
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -332,10 +333,10 @@ DTSTART:20270509T121500Z
 DTEND:20270509T124500Z
 SUMMARY:WRC Rallye Islas Canarias · Power Stage (vorläufig)
 LOCATION:Gran Canaria
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -345,10 +346,10 @@ DTSTART:20270603T000000Z
 DTEND:20270603T030000Z
 SUMMARY:WRC Rallye Japan · Shakedown (vorläufig)
 LOCATION:Toyota City
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -358,10 +359,10 @@ DTSTART:20270603T230000Z
 DTEND:20270604T100000Z
 SUMMARY:WRC Rallye Japan · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Toyota City
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -371,10 +372,10 @@ DTSTART:20270604T230000Z
 DTEND:20270605T100000Z
 SUMMARY:WRC Rallye Japan · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Toyota City
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -384,10 +385,10 @@ DTSTART:20270605T230000Z
 DTEND:20270606T040000Z
 SUMMARY:WRC Rallye Japan · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Toyota City
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -397,10 +398,10 @@ DTSTART:20270606T041500Z
 DTEND:20270606T044500Z
 SUMMARY:WRC Rallye Japan · Power Stage (vorläufig)
 LOCATION:Toyota City
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -410,10 +411,10 @@ DTSTART:20270624T060000Z
 DTEND:20270624T090000Z
 SUMMARY:WRC Akropolis-Rallye · Shakedown (vorläufig)
 LOCATION:Griechenland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -423,10 +424,10 @@ DTSTART:20270625T050000Z
 DTEND:20270625T160000Z
 SUMMARY:WRC Akropolis-Rallye · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Griechenland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -436,10 +437,10 @@ DTSTART:20270626T050000Z
 DTEND:20270626T160000Z
 SUMMARY:WRC Akropolis-Rallye · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Griechenland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -449,10 +450,10 @@ DTSTART:20270627T050000Z
 DTEND:20270627T100000Z
 SUMMARY:WRC Akropolis-Rallye · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Griechenland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -462,10 +463,10 @@ DTSTART:20270627T101500Z
 DTEND:20270627T104500Z
 SUMMARY:WRC Akropolis-Rallye · Power Stage (vorläufig)
 LOCATION:Griechenland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -475,10 +476,10 @@ DTSTART:20270708T070000Z
 DTEND:20270708T100000Z
 SUMMARY:WRC Rally d'Italia · Shakedown (vorläufig)
 LOCATION:Rom/Latium
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -488,10 +489,10 @@ DTSTART:20270709T060000Z
 DTEND:20270709T170000Z
 SUMMARY:WRC Rally d'Italia · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Rom/Latium
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -501,10 +502,10 @@ DTSTART:20270710T060000Z
 DTEND:20270710T170000Z
 SUMMARY:WRC Rally d'Italia · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Rom/Latium
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -514,10 +515,10 @@ DTSTART:20270711T060000Z
 DTEND:20270711T110000Z
 SUMMARY:WRC Rally d'Italia · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Rom/Latium
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -527,10 +528,10 @@ DTSTART:20270711T111500Z
 DTEND:20270711T114500Z
 SUMMARY:WRC Rally d'Italia · Power Stage (vorläufig)
 LOCATION:Rom/Latium
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -540,10 +541,10 @@ DTSTART:20270722T060000Z
 DTEND:20270722T090000Z
 SUMMARY:WRC Rallye Estland · Shakedown (vorläufig)
 LOCATION:Tartu
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -553,10 +554,10 @@ DTSTART:20270723T050000Z
 DTEND:20270723T160000Z
 SUMMARY:WRC Rallye Estland · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tartu
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -566,10 +567,10 @@ DTSTART:20270724T050000Z
 DTEND:20270724T160000Z
 SUMMARY:WRC Rallye Estland · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tartu
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -579,10 +580,10 @@ DTSTART:20270725T050000Z
 DTEND:20270725T100000Z
 SUMMARY:WRC Rallye Estland · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tartu
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -592,10 +593,10 @@ DTSTART:20270725T101500Z
 DTEND:20270725T104500Z
 SUMMARY:WRC Rallye Estland · Power Stage (vorläufig)
 LOCATION:Tartu
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -605,10 +606,10 @@ DTSTART:20270729T060000Z
 DTEND:20270729T090000Z
 SUMMARY:WRC Rallye Finnland · Shakedown (vorläufig)
 LOCATION:Jyväskylä
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -618,10 +619,10 @@ DTSTART:20270730T050000Z
 DTEND:20270730T160000Z
 SUMMARY:WRC Rallye Finnland · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Jyväskylä
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -631,10 +632,10 @@ DTSTART:20270731T050000Z
 DTEND:20270731T160000Z
 SUMMARY:WRC Rallye Finnland · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Jyväskylä
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -644,10 +645,10 @@ DTSTART:20270801T050000Z
 DTEND:20270801T100000Z
 SUMMARY:WRC Rallye Finnland · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Jyväskylä
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -657,10 +658,10 @@ DTSTART:20270801T101500Z
 DTEND:20270801T104500Z
 SUMMARY:WRC Rallye Finnland · Power Stage (vorläufig)
 LOCATION:Jyväskylä
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -670,10 +671,10 @@ DTSTART:20270826T130000Z
 DTEND:20270826T160000Z
 SUMMARY:WRC Rally US · Shakedown (vorläufig)
 LOCATION:Tennessee/Kentucky
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -683,10 +684,10 @@ DTSTART:20270827T120000Z
 DTEND:20270827T230000Z
 SUMMARY:WRC Rally US · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tennessee/Kentucky
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -696,10 +697,10 @@ DTSTART:20270828T120000Z
 DTEND:20270828T230000Z
 SUMMARY:WRC Rally US · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tennessee/Kentucky
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -709,10 +710,10 @@ DTSTART:20270829T120000Z
 DTEND:20270829T170000Z
 SUMMARY:WRC Rally US · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Tennessee/Kentucky
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -722,10 +723,10 @@ DTSTART:20270829T171500Z
 DTEND:20270829T174500Z
 SUMMARY:WRC Rally US · Power Stage (vorläufig)
 LOCATION:Tennessee/Kentucky
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -735,10 +736,10 @@ DTSTART:20270930T080000Z
 DTEND:20270930T110000Z
 SUMMARY:WRC Rallye Schottland · Shakedown (vorläufig)
 LOCATION:Schottland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -748,10 +749,10 @@ DTSTART:20271001T070000Z
 DTEND:20271001T180000Z
 SUMMARY:WRC Rallye Schottland · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Schottland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -761,10 +762,10 @@ DTSTART:20271002T070000Z
 DTEND:20271002T180000Z
 SUMMARY:WRC Rallye Schottland · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Schottland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -774,10 +775,10 @@ DTSTART:20271003T070000Z
 DTEND:20271003T120000Z
 SUMMARY:WRC Rallye Schottland · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Schottland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -787,10 +788,10 @@ DTSTART:20271003T121500Z
 DTEND:20271003T124500Z
 SUMMARY:WRC Rallye Schottland · Power Stage (vorläufig)
 LOCATION:Schottland
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -800,10 +801,10 @@ DTSTART:20271021T120000Z
 DTEND:20271021T150000Z
 SUMMARY:WRC Rallye Paraguay · Shakedown (vorläufig)
 LOCATION:Paraguay
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -813,10 +814,10 @@ DTSTART:20271022T110000Z
 DTEND:20271022T220000Z
 SUMMARY:WRC Rallye Paraguay · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Paraguay
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -826,10 +827,10 @@ DTSTART:20271023T110000Z
 DTEND:20271023T220000Z
 SUMMARY:WRC Rallye Paraguay · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Paraguay
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -839,10 +840,10 @@ DTSTART:20271024T110000Z
 DTEND:20271024T160000Z
 SUMMARY:WRC Rallye Paraguay · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Paraguay
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -852,10 +853,10 @@ DTSTART:20271024T161500Z
 DTEND:20271024T164500Z
 SUMMARY:WRC Rallye Paraguay · Power Stage (vorläufig)
 LOCATION:Paraguay
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -865,10 +866,10 @@ DTSTART:20271104T120000Z
 DTEND:20271104T150000Z
 SUMMARY:WRC Rallye Chile Biobío · Shakedown (vorläufig)
 LOCATION:Concepción
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -878,10 +879,10 @@ DTSTART:20271105T110000Z
 DTEND:20271105T220000Z
 SUMMARY:WRC Rallye Chile Biobío · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Concepción
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -891,10 +892,10 @@ DTSTART:20271106T110000Z
 DTEND:20271106T220000Z
 SUMMARY:WRC Rallye Chile Biobío · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Concepción
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -904,10 +905,10 @@ DTSTART:20271107T110000Z
 DTEND:20271107T160000Z
 SUMMARY:WRC Rallye Chile Biobío · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Concepción
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -917,10 +918,10 @@ DTSTART:20271107T161500Z
 DTEND:20271107T164500Z
 SUMMARY:WRC Rallye Chile Biobío · Power Stage (vorläufig)
 LOCATION:Concepción
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -930,10 +931,10 @@ DTSTART:20271125T060000Z
 DTEND:20271125T090000Z
 SUMMARY:WRC Rallye Saudi-Arabien · Shakedown (vorläufig)
 LOCATION:Saudi-Arabien
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -943,10 +944,10 @@ DTSTART:20271126T050000Z
 DTEND:20271126T160000Z
 SUMMARY:WRC Rallye Saudi-Arabien · Tag 1 (Wertungsprüfungen) (vorläufig)
 LOCATION:Saudi-Arabien
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -956,10 +957,10 @@ DTSTART:20271127T050000Z
 DTEND:20271127T160000Z
 SUMMARY:WRC Rallye Saudi-Arabien · Tag 2 (Wertungsprüfungen) (vorläufig)
 LOCATION:Saudi-Arabien
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -969,10 +970,10 @@ DTSTART:20271128T050000Z
 DTEND:20271128T100000Z
 SUMMARY:WRC Rallye Saudi-Arabien · Tag 3 (Wertungsprüfungen) (vorläufig)
 LOCATION:Saudi-Arabien
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -982,10 +983,10 @@ DTSTART:20271128T101500Z
 DTEND:20271128T104500Z
 SUMMARY:WRC Rallye Saudi-Arabien · Power Stage (vorläufig)
 LOCATION:Saudi-Arabien
-DESCRIPTION:TV in Deutschland: Rally.TV (auch über DAZN)\, jede Wertungspr
- üfung live\; Highlights bei Sport1\nUhrzeit vorläufig (geschätzt nach d
- em Muster der Vorsaison). Wird automatisch aktualisiert\, sobald der offiz
- ielle Zeitplan erscheint.
+DESCRIPTION:TV in Deutschland: Sky Sport / WOW\; jede Wertungsprüfung live
+  bei Rally.TV (auch über DAZN)\; Highlights bei Sport1\nUhrzeit vorläufi
+ g (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisier
+ t\, sobald der offizielle Zeitplan erscheint.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
