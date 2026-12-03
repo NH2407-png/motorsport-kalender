@@ -4,7 +4,7 @@
  "short": "Dakar",
  "color": "#D7B377",
  "tv": "kein deutscher TV-Sender bekannt; Zusammenfassungen auf dakar.com",
- "note": "Einzelne Etappentermine werden ergänzt, sobald das Roadbook veröffentlicht ist.",
+ "note": "Etappenplan 2027 laut veröffentlichter Route (Prolog + 12 Etappen, Portugal/Marokko).",
  "events": [
   {
    "key": "2027",
@@ -19,19 +19,91 @@
      "days": 1
     },
     {
-     "key": "stages",
-     "title": "Etappen 1–12 inkl. Ruhetag in Agadir",
+     "key": "s01",
+     "title": "Etappe 1 Loulé/Faro",
      "date": "2027-01-10",
-     "days": 13
+     "days": 1
+    },
+    {
+     "key": "transfer",
+     "title": "Überführung Loulé/Faro → Bouârfa",
+     "date": "2027-01-11",
+     "days": 1
+    },
+    {
+     "key": "s02",
+     "title": "Etappe 2 Bouârfa",
+     "date": "2027-01-12",
+     "days": 1
+    },
+    {
+     "key": "s03",
+     "title": "Etappe 3 Bouârfa",
+     "date": "2027-01-13",
+     "days": 1
+    },
+    {
+     "key": "s04",
+     "title": "Etappe 4 Bouârfa → Zagora",
+     "date": "2027-01-14",
+     "days": 1
+    },
+    {
+     "key": "s05",
+     "title": "Etappe 5 Zagora",
+     "date": "2027-01-15",
+     "days": 1
+    },
+    {
+     "key": "s06",
+     "title": "Etappe 6 Zagora → Agadir",
+     "date": "2027-01-16",
+     "days": 1
+    },
+    {
+     "key": "rest",
+     "title": "Ruhetag Agadir",
+     "date": "2027-01-17",
+     "days": 1
+    },
+    {
+     "key": "s07",
+     "title": "Etappe 7 Agadir → Smara",
+     "date": "2027-01-18",
+     "days": 1
+    },
+    {
+     "key": "s08",
+     "title": "Etappe 8 Smara → Refuge (Marathon)",
+     "date": "2027-01-19",
+     "days": 1
+    },
+    {
+     "key": "s09",
+     "title": "Etappe 9 Refuge → Smara (Marathon)",
+     "date": "2027-01-20",
+     "days": 1
+    },
+    {
+     "key": "s10",
+     "title": "Etappe 10 Smara",
+     "date": "2027-01-21",
+     "days": 1
+    },
+    {
+     "key": "s11",
+     "title": "Etappe 11 Smara → Marrakesch",
+     "date": "2027-01-22",
+     "days": 1
     },
     {
      "key": "finish",
-     "title": "Zieleinlauf Marrakesch",
+     "title": "Etappe 12 Marrakesch + Zieleinlauf",
      "date": "2027-01-23",
      "days": 1
     }
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }

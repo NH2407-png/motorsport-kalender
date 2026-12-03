@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rallye Dakar
 X-WR-CALDESC:Rallye Dakar – alle Sessions. TV in Deutschland: kein deutsc
- her TV-Sender bekannt\; Zusammenfassungen auf dakar.com Einzelne Etappente
- rmine werden ergänzt\, sobald das Roadbook veröffentlicht ist.
+ her TV-Sender bekannt\; Zusammenfassungen auf dakar.com Etappenplan 2027 l
+ aut veröffentlichter Route (Prolog + 12 Etappen\, Portugal/Marokko).
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#D7B377
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dakar-2027-pro@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Dakar Rallye Dakar · Prolog (Loulé/Faro)
@@ -23,11 +23,143 @@ DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dakar-2027-stages@motorsport-kalender
-DTSTAMP:20261202T000000Z
+UID:dakar-2027-s01@motorsport-kalender
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Dakar Rallye Dakar · Etappe 1 Loulé/Faro
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-transfer@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Dakar Rallye Dakar · Überführung Loulé/Faro → Bouârfa
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s02@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dakar Rallye Dakar · Etappe 2 Bouârfa
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s03@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Dakar Rallye Dakar · Etappe 3 Bouârfa
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s04@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Dakar Rallye Dakar · Etappe 4 Bouârfa → Zagora
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s05@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Dakar Rallye Dakar · Etappe 5 Zagora
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s06@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Dakar Rallye Dakar · Etappe 6 Zagora → Agadir
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-rest@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Dakar Rallye Dakar · Ruhetag Agadir
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s07@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Dakar Rallye Dakar · Etappe 7 Agadir → Smara
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s08@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Dakar Rallye Dakar · Etappe 8 Smara → Refuge (Marathon)
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s09@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Dakar Rallye Dakar · Etappe 9 Refuge → Smara (Marathon)
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s10@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Dakar Rallye Dakar · Etappe 10 Smara
+LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
+DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
+ assungen auf dakar.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dakar-2027-s11@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:Dakar Rallye Dakar · Etappen 1–12 inkl. Ruhetag in Agadir
+SUMMARY:Dakar Rallye Dakar · Etappe 11 Smara → Marrakesch
 LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
 DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
  assungen auf dakar.com
@@ -35,10 +167,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-finish@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Dakar Rallye Dakar · Zieleinlauf Marrakesch
+SUMMARY:Dakar Rallye Dakar · Etappe 12 Marrakesch + Zieleinlauf
 LOCATION:Loulé (Portugal) → Marrakesch (Marokko)
 DESCRIPTION:TV in Deutschland: kein deutscher TV-Sender bekannt\; Zusammenf
  assungen auf dakar.com

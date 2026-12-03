@@ -5,11 +5,114 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FIA Karting-WM/EM
 X-WR-CALDESC:FIA Karting-WM/EM – alle Sessions. TV in Deutschland: kosten
- loser Livestream auf dem YouTube-Kanal FIA Karting Kalender 2027 noch nich
- t veröffentlicht – Termine werden ergänzt\, sobald die FIA sie bestät
- igt.
+ loser Livestream auf dem YouTube-Kanal FIA Karting Kalender 2027 laut FIA 
+ (Sept. 2026)\; Zuera\, Silverstone\, Wackersdorf und Sarno vorbehaltlich S
+ treckenhomologation. Arrive & Drive folgt.
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#607D8B
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fia-karting-r01-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kart EM OK/OK-Junior\, Lauf 1 · Rennwochenende
+LOCATION:Circuito Internacional de Zuera (Spanien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r02-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Kart EM KZ/KZ2 + Academy Trophy Junior · Rennwochenende
+LOCATION:Kristianstad (Schweden)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r03-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Kart EM OK/OK-Junior\, Lauf 2 + Academy Trophy Senior · Rennwochen
+ ende
+LOCATION:Silverstone (Großbritannien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r04-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:Kart EM OK/OK-Junior\, Lauf 3 + Academy Trophy Senior · Rennwochen
+ ende
+LOCATION:Genk (Belgien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r05-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Kart EM KZ/KZ2 + Academy Trophy Junior · Rennwochenende
+LOCATION:Pro Kart Raceland Wackersdorf
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r06-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Kart EM OK/OK-Junior\, Finale + Academy Trophy Senior · Rennwochen
+ ende
+LOCATION:Třinec (Tschechien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r07-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270906
+SUMMARY:Kart World Cup OK-N/OK-N Junior + Academy Trophy Junior · Rennwoch
+ enende
+LOCATION:Circuito Internazionale Napoli\, Sarno (Italien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r08-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+SUMMARY:Kart WM KZ + KZ2/KZ2 Masters · Rennwochenende
+LOCATION:Pista Salentina\, Ugento (Italien)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-karting-r09-wo@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+SUMMARY:Kart WM OK/OK-Junior · Rennwochenende
+LOCATION:Sakhir (Bahrain)
+DESCRIPTION:TV in Deutschland: kostenloser Livestream auf dem YouTube-Kanal
+  FIA Karting
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

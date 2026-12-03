@@ -4,8 +4,30 @@
  "short": "NLS",
  "color": "#827717",
  "tv": "kostenloser YouTube-Stream",
- "note": "Weitere NLS-Termine 2027 noch nicht veröffentlicht – werden ergänzt, sobald sie feststehen. Das 24h-Rennen selbst steht im Kalender ‚Intercontinental GT Challenge‘.",
+ "note": "NLS-Termine 2027 laut vorläufigem Kalender (8 Rennen); Uhrzeiten geschätzt bis zur Veröffentlichung der Zeitpläne. Das 24h-Rennen selbst steht im Kalender ‚Intercontinental GT Challenge‘.",
  "events": [
+  {
+   "key": "nls1",
+   "name": "NLS 1",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-03-20T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-03-20T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
   {
    "key": "nur-pro",
    "name": "24h Nürburgring – Prolog",
@@ -20,6 +42,28 @@
     }
    ],
    "tv": "kostenloser YouTube-Stream"
+  },
+  {
+   "key": "nls2",
+   "name": "NLS 2",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-04-17T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-04-17T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
   },
   {
    "key": "nur-qual",
@@ -57,7 +101,139 @@
     }
    ],
    "tv": "kostenloser YouTube-Stream"
+  },
+  {
+   "key": "nls3",
+   "name": "NLS 3",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-07-03T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-07-03T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "nls4",
+   "name": "NLS 4 (6h-Rennen)",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-08-07T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (6h)",
+     "start": "2027-08-07T12:00",
+     "minutes": 360,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "nls5",
+   "name": "NLS 5",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-11T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-09-11T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "nls6",
+   "name": "NLS 6",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-12T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-09-12T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "nls7",
+   "name": "NLS 7",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-09-25T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-09-25T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "key": "nls8",
+   "name": "NLS 8",
+   "venue": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-10-09T08:30",
+     "minutes": 90,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen (4h)",
+     "start": "2027-10-09T12:00",
+     "minutes": 240,
+     "confirmed": false
+    }
+   ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }

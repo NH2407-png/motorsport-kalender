@@ -4,7 +4,134 @@
  "short": "Kart",
  "color": "#607D8B",
  "tv": "kostenloser Livestream auf dem YouTube-Kanal FIA Karting",
- "note": "Kalender 2027 noch nicht veröffentlicht – Termine werden ergänzt, sobald die FIA sie bestätigt.",
- "events": [],
- "updated": "2026-12-02"
+ "note": "Kalender 2027 laut FIA (Sept. 2026); Zuera, Silverstone, Wackersdorf und Sarno vorbehaltlich Streckenhomologation. Arrive & Drive folgt.",
+ "events": [
+  {
+   "key": "r01",
+   "name": "EM OK/OK-Junior, Lauf 1",
+   "venue": "Circuito Internacional de Zuera (Spanien)",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-04-01",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "EM KZ/KZ2 + Academy Trophy Junior",
+   "venue": "Kristianstad (Schweden)",
+   "tz": "Europe/Stockholm",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-04-22",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "EM OK/OK-Junior, Lauf 2 + Academy Trophy Senior",
+   "venue": "Silverstone (Großbritannien)",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-05-13",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "EM OK/OK-Junior, Lauf 3 + Academy Trophy Senior",
+   "venue": "Genk (Belgien)",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-06-10",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "EM KZ/KZ2 + Academy Trophy Junior",
+   "venue": "Pro Kart Raceland Wackersdorf",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-07-01",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "EM OK/OK-Junior, Finale + Academy Trophy Senior",
+   "venue": "Třinec (Tschechien)",
+   "tz": "Europe/Prague",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-07-29",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "World Cup OK-N/OK-N Junior + Academy Trophy Junior",
+   "venue": "Circuito Internazionale Napoli, Sarno (Italien)",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-09-02",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "WM KZ + KZ2/KZ2 Masters",
+   "venue": "Pista Salentina, Ugento (Italien)",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-09-30",
+     "days": 4
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "WM OK/OK-Junior",
+   "venue": "Sakhir (Bahrain)",
+   "tz": "Asia/Bahrain",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-11-04",
+     "days": 4
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-03"
 }

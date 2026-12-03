@@ -5,16 +5,41 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NLS (Nürburgring Langstrecken-Serie)
 X-WR-CALDESC:NLS (Nürburgring Langstrecken-Serie) – alle Sessions. TV in
-  Deutschland: kostenloser YouTube-Stream Weitere NLS-Termine 2027 noch nic
- ht veröffentlicht – werden ergänzt\, sobald sie feststehen. Das 24h-Re
- nnen selbst steht im Kalender ‚Intercontinental GT Challenge‘.
+  Deutschland: kostenloser YouTube-Stream NLS-Termine 2027 laut vorläufige
+ m Kalender (8 Rennen)\; Uhrzeiten geschätzt bis zur Veröffentlichung der
+  Zeitpläne. Das 24h-Rennen selbst steht im Kalender ‚Intercontinental G
+ T Challenge‘.
 X-WR-TIMEZONE:Europe/Berlin
 X-APPLE-CALENDAR-COLOR:#827717
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls1-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270320T073000Z
+DTEND:20270320T090000Z
+SUMMARY:NLS NLS 1 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls1-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270320T110000Z
+DTEND:20270320T150000Z
+SUMMARY:NLS NLS 1 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nls-24h-nuerburgring-nur-pro-t@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:NLS 24h Nürburgring – Prolog · Testfahrten / Prolog
@@ -23,8 +48,32 @@ DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls2-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270417T063000Z
+DTEND:20270417T080000Z
+SUMMARY:NLS NLS 2 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls2-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270417T100000Z
+DTEND:20270417T140000Z
+SUMMARY:NLS NLS 2 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nls-24h-nuerburgring-nur-qual-q@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART:20270430T130000Z
 DTEND:20270430T150000Z
 SUMMARY:NLS 24h Nürburgring – Qualifiers · Qualifying (vorläufig)
@@ -36,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-24h-nuerburgring-nur-qual-race1@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART:20270501T152500Z
 DTEND:20270501T200000Z
 SUMMARY:NLS 24h Nürburgring – Qualifiers · Rennen 1 (vorläufig)
@@ -48,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-24h-nuerburgring-nur-qual-tq@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART:20270502T083500Z
 DTEND:20270502T101000Z
 SUMMARY:NLS 24h Nürburgring – Qualifiers · Top-Qualifying (vorläufig)
@@ -60,10 +109,154 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-24h-nuerburgring-nur-qual-race2@motorsport-kalender
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART:20270502T105500Z
 DTEND:20270502T153000Z
 SUMMARY:NLS 24h Nürburgring – Qualifiers · Rennen 2 (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls3-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270703T063000Z
+DTEND:20270703T080000Z
+SUMMARY:NLS NLS 3 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls3-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270703T100000Z
+DTEND:20270703T140000Z
+SUMMARY:NLS NLS 3 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls4-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270807T063000Z
+DTEND:20270807T080000Z
+SUMMARY:NLS NLS 4 (6h-Rennen) · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls4-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270807T100000Z
+DTEND:20270807T160000Z
+SUMMARY:NLS NLS 4 (6h-Rennen) · Rennen (6h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls5-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270911T063000Z
+DTEND:20270911T080000Z
+SUMMARY:NLS NLS 5 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls5-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270911T100000Z
+DTEND:20270911T140000Z
+SUMMARY:NLS NLS 5 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls6-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270912T063000Z
+DTEND:20270912T080000Z
+SUMMARY:NLS NLS 6 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls6-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270912T100000Z
+DTEND:20270912T140000Z
+SUMMARY:NLS NLS 6 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls7-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270925T063000Z
+DTEND:20270925T080000Z
+SUMMARY:NLS NLS 7 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls7-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20270925T100000Z
+DTEND:20270925T140000Z
+SUMMARY:NLS NLS 7 · Rennen (4h) (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls8-q@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20271009T063000Z
+DTEND:20271009T080000Z
+SUMMARY:NLS NLS 8 · Qualifying (vorläufig)
+LOCATION:Nürburgring Nordschleife
+DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
+ ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
+ rt\, sobald der offizielle Zeitplan erscheint.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-24h-nuerburgring-nls8-race@motorsport-kalender
+DTSTAMP:20261203T000000Z
+DTSTART:20271009T100000Z
+DTEND:20271009T140000Z
+SUMMARY:NLS NLS 8 · Rennen (4h) (vorläufig)
 LOCATION:Nürburgring Nordschleife
 DESCRIPTION:TV in Deutschland: kostenloser YouTube-Stream\nUhrzeit vorläuf
  ig (geschätzt nach dem Muster der Vorsaison). Wird automatisch aktualisie
