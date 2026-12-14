@@ -30,7 +30,7 @@
      "title": "Rennen",
      "start": "2027-02-13T20:00",
      "minutes": 150,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Showrennen ohne Punkte"
@@ -44,16 +44,16 @@
     {
      "key": "pole",
      "title": "Pole-Qualifying",
-     "start": "2027-02-17T20:15",
+     "start": "2027-02-17T20:00",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "duels",
      "title": "Duel-Rennen (Startaufstellung)",
      "start": "2027-02-18T19:00",
      "minutes": 150,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "p",
@@ -67,7 +67,7 @@
      "title": "Rennen",
      "start": "2027-02-21T14:30",
      "minutes": 240,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1117,5 +1117,5 @@
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-14"
 }

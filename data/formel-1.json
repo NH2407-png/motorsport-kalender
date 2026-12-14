@@ -44,21 +44,21 @@
      "title": "Sprint",
      "start": "2027-03-13T15:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-03-13T19:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-03-14T18:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -95,14 +95,14 @@
      "title": "Qualifying",
      "start": "2027-03-20T20:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-03-21T20:00",
+     "start": "2027-03-21T21:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -129,23 +129,23 @@
     {
      "key": "sprint",
      "title": "Sprint",
-     "start": "2027-04-03T11:00",
+     "start": "2027-04-03T12:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
-     "start": "2027-04-03T15:00",
+     "start": "2027-04-03T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-04-04T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -175,21 +175,21 @@
      "title": "Sprint",
      "start": "2027-04-10T11:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-04-10T15:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-04-11T14:00",
+     "start": "2027-04-11T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -224,16 +224,16 @@
     {
      "key": "q",
      "title": "Qualifying",
-     "start": "2027-04-17T15:00",
+     "start": "2027-04-17T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-04-18T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -269,14 +269,14 @@
      "title": "Qualifying",
      "start": "2027-05-01T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-05-02T16:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -305,21 +305,21 @@
      "title": "Sprint",
      "start": "2027-05-22T12:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-05-22T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-05-23T14:00",
+     "start": "2027-05-23T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -349,21 +349,21 @@
      "title": "Sprint",
      "start": "2027-06-05T12:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-06-05T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-06-06T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -400,14 +400,14 @@
      "title": "Qualifying",
      "start": "2027-06-19T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-06-20T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -436,21 +436,21 @@
      "title": "Sprint",
      "start": "2027-07-03T12:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-07-03T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-07-04T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -487,14 +487,14 @@
      "title": "Qualifying",
      "start": "2027-07-10T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-07-11T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -530,14 +530,14 @@
      "title": "Qualifying",
      "start": "2027-07-24T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-07-25T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -573,14 +573,14 @@
      "title": "Qualifying",
      "start": "2027-07-31T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-08-01T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -609,21 +609,21 @@
      "title": "Sprint",
      "start": "2027-09-04T12:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-09-04T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-09-05T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -660,14 +660,14 @@
      "title": "Qualifying",
      "start": "2027-09-11T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-09-12T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -703,14 +703,14 @@
      "title": "Qualifying",
      "start": "2027-09-25T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-09-26T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -746,14 +746,14 @@
      "title": "Qualifying",
      "start": "2027-10-02T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-10-03T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -789,14 +789,14 @@
      "title": "Qualifying",
      "start": "2027-10-09T21:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-10-10T20:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -832,14 +832,14 @@
      "title": "Qualifying",
      "start": "2027-10-23T16:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-10-24T14:00",
+     "start": "2027-10-24T15:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -875,14 +875,14 @@
      "title": "Qualifying",
      "start": "2027-10-30T15:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-10-31T14:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -911,21 +911,21 @@
      "title": "Sprint",
      "start": "2027-11-06T11:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-11-06T15:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-11-07T14:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -960,16 +960,16 @@
     {
      "key": "q",
      "title": "Qualifying",
-     "start": "2027-11-19T22:00",
+     "start": "2027-11-19T20:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-11-20T22:00",
+     "start": "2027-11-20T20:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -998,21 +998,21 @@
      "title": "Sprint",
      "start": "2027-12-04T17:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-12-04T21:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-12-05T19:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
@@ -1042,25 +1042,25 @@
      "title": "Sprint",
      "start": "2027-12-11T14:00",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q",
      "title": "Qualifying",
      "start": "2027-12-11T18:00",
      "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen",
      "start": "2027-12-12T17:00",
      "minutes": 120,
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "note": "Sprint-Wochenende"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-14"
 }
