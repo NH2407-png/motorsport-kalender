@@ -3,7 +3,7 @@
  "name": "Formel 1",
  "short": "F1",
  "color": "#E10600",
- "tv": "Sky Sport F1 / WOW (alle Sessions); ob RTL 2027 einzelne Rennen frei zeigt, ist offen",
+ "tv": "Sky Sport F1 / WOW (alle Sessions); RTL voraussichtlich einzelne Rennen im Free-TV (laut Medienbericht bis zu 8, Auswahl noch offen)",
  "events": [
   {
    "key": "test",
@@ -1062,5 +1062,5 @@
    "note": "Sprint-Wochenende"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-17"
 }

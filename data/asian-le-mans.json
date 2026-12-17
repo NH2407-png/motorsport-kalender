@@ -15,44 +15,44 @@
     {
      "key": "fp1",
      "title": "1. Training",
-     "start": "2027-01-15T10:00",
+     "start": "2027-01-15T10:30",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "fp2",
      "title": "2. Training",
-     "start": "2027-01-15T15:00",
+     "start": "2027-01-15T14:00",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q1",
-     "title": "Qualifying Rennen 1",
-     "start": "2027-01-16T09:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "Qualifying GT3 (Q1 + Q2)",
+     "start": "2027-01-15T16:50",
+     "minutes": 45,
+     "confirmed": true
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying Hypercar & LMP2 (Q1 + Q2)",
+     "start": "2027-01-15T17:40",
+     "minutes": 45,
+     "confirmed": true
     },
     {
      "key": "race1",
      "title": "Rennen 1 (4h)",
-     "start": "2027-01-16T13:00",
+     "start": "2027-01-16T14:00",
      "minutes": 240,
-     "confirmed": false
-    },
-    {
-     "key": "q2",
-     "title": "Qualifying Rennen 2",
-     "start": "2027-01-17T08:30",
-     "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race2",
      "title": "Rennen 2 (4h)",
-     "start": "2027-01-17T11:30",
+     "start": "2027-01-17T14:00",
      "minutes": 240,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -65,47 +65,47 @@
     {
      "key": "fp1",
      "title": "1. Training",
-     "start": "2027-02-19T10:00",
+     "start": "2027-02-19T10:10",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "fp2",
      "title": "2. Training",
-     "start": "2027-02-19T15:00",
+     "start": "2027-02-19T13:30",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "q1",
-     "title": "Qualifying Rennen 1",
-     "start": "2027-02-20T09:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "Qualifying GT3 (Q1 + Q2)",
+     "start": "2027-02-19T16:05",
+     "minutes": 40,
+     "confirmed": true
+    },
+    {
+     "key": "q2",
+     "title": "Qualifying Hypercar & LMP2 (Q1 + Q2)",
+     "start": "2027-02-19T16:50",
+     "minutes": 40,
+     "confirmed": true
     },
     {
      "key": "race1",
      "title": "Rennen 1 (4h)",
-     "start": "2027-02-20T13:00",
+     "start": "2027-02-20T13:15",
      "minutes": 240,
-     "confirmed": false
-    },
-    {
-     "key": "q2",
-     "title": "Qualifying Rennen 2",
-     "start": "2027-02-21T08:30",
-     "minutes": 60,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "race2",
      "title": "Rennen 2 (4h)",
-     "start": "2027-02-21T11:30",
+     "start": "2027-02-21T13:15",
      "minutes": 240,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-17"
 }

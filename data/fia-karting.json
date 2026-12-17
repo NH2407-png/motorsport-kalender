@@ -4,7 +4,7 @@
  "short": "Kart",
  "color": "#607D8B",
  "tv": "kostenloser Livestream auf dem YouTube-Kanal FIA Karting",
- "note": "Kalender 2027 laut FIA (Sept. 2026); Zuera, Silverstone, Wackersdorf und Sarno vorbehaltlich Streckenhomologation. Arrive & Drive folgt.",
+ "note": "Kalender 2027 laut FIA (Sept. 2026); Zuera, Silverstone, Wackersdorf, Sarno und Taschkent vorbehaltlich Streckenhomologation.",
  "events": [
   {
    "key": "r01",
@@ -119,6 +119,20 @@
    ]
   },
   {
+   "key": "ad",
+   "name": "Arrive & Drive World Cup",
+   "venue": "Tashkent Racing Autodrome (Usbekistan)",
+   "tz": "Asia/Tashkent",
+   "sessions": [
+    {
+     "key": "wo",
+     "title": "Rennwochenende",
+     "date": "2027-10-15",
+     "days": 3
+    }
+   ]
+  },
+  {
    "key": "r09",
    "name": "WM OK/OK-Junior",
    "venue": "Sakhir (Bahrain)",
@@ -133,5 +147,5 @@
    ]
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-17"
 }

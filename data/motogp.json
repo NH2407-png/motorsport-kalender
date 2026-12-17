@@ -28,30 +28,37 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-03-05T11:45",
+     "start": "2027-03-05T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-03-05T14:15",
+     "start": "2027-03-05T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-03-05T15:05",
+     "start": "2027-03-05T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-03-05T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-03-05T16:00",
-     "minutes": 60,
-     "confirmed": false
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
@@ -69,24 +76,24 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-03-06T11:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-03-06T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-03-06T11:50",
+     "start": "2027-03-06T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-03-06T12:15",
+     "start": "2027-03-06T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
@@ -107,35 +114,28 @@
      "title": "MotoGP · Sprint",
      "start": "2027-03-06T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-03-07T10:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
      "start": "2027-03-07T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-03-07T13:15",
+     "start": "2027-03-07T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
      "start": "2027-03-07T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -162,29 +162,36 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-03-12T15:45",
+     "start": "2027-03-12T16:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-03-12T18:15",
+     "start": "2027-03-12T17:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-03-12T19:05",
+     "start": "2027-03-12T18:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-03-12T19:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-03-12T20:00",
-     "minutes": 60,
+     "minutes": 15,
      "confirmed": false
     },
     {
@@ -203,22 +210,22 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-03-13T15:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-03-13T15:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-03-13T15:50",
+     "start": "2027-03-13T16:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-03-13T16:15",
+     "start": "2027-03-13T16:25",
      "minutes": 15,
      "confirmed": false
     },
@@ -241,35 +248,28 @@
      "title": "MotoGP · Sprint",
      "start": "2027-03-13T20:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-03-14T14:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-03-14T16:00",
+     "start": "2027-03-14T17:00",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-03-14T17:15",
+     "start": "2027-03-14T18:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-03-14T19:00",
+     "start": "2027-03-14T20:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -282,128 +282,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-04-02T09:00",
+     "start": "2027-04-02T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-04-02T09:50",
+     "start": "2027-04-02T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-04-02T10:45",
+     "start": "2027-04-02T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-04-02T13:15",
+     "start": "2027-04-02T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-04-02T14:05",
+     "start": "2027-04-02T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-04-02T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-04-02T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-04-02T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-04-03T08:40",
+     "start": "2027-04-03T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-04-03T09:25",
+     "start": "2027-04-03T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-04-03T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-04-03T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-04-03T10:50",
+     "start": "2027-04-03T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-04-03T11:15",
+     "start": "2027-04-03T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-04-03T12:50",
+     "start": "2027-04-03T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-04-03T13:45",
+     "start": "2027-04-03T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-04-03T15:00",
+     "start": "2027-04-03T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-04-04T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-04-04T11:00",
+     "start": "2027-04-04T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-04-04T12:15",
+     "start": "2027-04-04T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-04-04T14:00",
+     "start": "2027-04-04T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -416,128 +416,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-04-09T09:00",
+     "start": "2027-04-09T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-04-09T09:50",
+     "start": "2027-04-09T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-04-09T10:45",
+     "start": "2027-04-09T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-04-09T13:15",
+     "start": "2027-04-09T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-04-09T14:05",
+     "start": "2027-04-09T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-04-09T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-04-09T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-04-09T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-04-10T08:40",
+     "start": "2027-04-10T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-04-10T09:25",
+     "start": "2027-04-10T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-04-10T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-04-10T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-04-10T10:50",
+     "start": "2027-04-10T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-04-10T11:15",
+     "start": "2027-04-10T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-04-10T12:50",
+     "start": "2027-04-10T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-04-10T13:45",
+     "start": "2027-04-10T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-04-10T15:00",
+     "start": "2027-04-10T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-04-11T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-04-11T11:00",
+     "start": "2027-04-11T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-04-11T12:15",
+     "start": "2027-04-11T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-04-11T14:00",
+     "start": "2027-04-11T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -550,107 +550,107 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-04-23T09:00",
+     "start": "2027-04-23T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-04-23T09:50",
+     "start": "2027-04-23T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-04-23T10:45",
+     "start": "2027-04-23T12:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-04-23T13:15",
+     "start": "2027-04-23T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-04-23T14:05",
+     "start": "2027-04-23T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-04-23T15:00",
-     "minutes": 60,
+     "title": "MotoGP · 2. Training",
+     "start": "2027-04-23T15:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-04-23T16:00",
+     "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-04-24T08:40",
+     "start": "2027-04-24T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-04-24T09:25",
+     "start": "2027-04-24T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-04-24T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-04-24T11:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-04-24T10:50",
+     "start": "2027-04-24T12:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-04-24T11:15",
+     "start": "2027-04-24T12:25",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-04-24T12:50",
+     "start": "2027-04-24T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-04-24T13:45",
+     "start": "2027-04-24T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-04-24T15:00",
+     "start": "2027-04-24T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-04-25T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
@@ -662,7 +662,7 @@
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-04-25T12:15",
+     "start": "2027-04-25T12:20",
      "minutes": 40,
      "confirmed": false
     },
@@ -671,7 +671,7 @@
      "title": "MotoGP · Rennen",
      "start": "2027-04-25T14:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -684,128 +684,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-05-07T09:00",
+     "start": "2027-05-07T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-05-07T09:50",
+     "start": "2027-05-07T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-05-07T10:45",
+     "start": "2027-05-07T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-05-07T13:15",
+     "start": "2027-05-07T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-05-07T14:05",
+     "start": "2027-05-07T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-05-07T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-05-07T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-05-07T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-05-08T08:40",
+     "start": "2027-05-08T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-05-08T09:25",
+     "start": "2027-05-08T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-05-08T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-05-08T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-05-08T10:50",
+     "start": "2027-05-08T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-05-08T11:15",
+     "start": "2027-05-08T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-05-08T12:50",
+     "start": "2027-05-08T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-05-08T13:45",
+     "start": "2027-05-08T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-05-08T15:00",
+     "start": "2027-05-08T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-05-09T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-05-09T11:00",
+     "start": "2027-05-09T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-05-09T12:15",
+     "start": "2027-05-09T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-05-09T14:00",
+     "start": "2027-05-09T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -818,128 +818,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-05-14T09:00",
+     "start": "2027-05-14T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-05-14T09:50",
+     "start": "2027-05-14T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-05-14T10:45",
+     "start": "2027-05-14T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-05-14T13:15",
+     "start": "2027-05-14T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-05-14T14:05",
+     "start": "2027-05-14T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-05-14T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-05-14T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-05-14T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-05-15T08:40",
+     "start": "2027-05-15T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-05-15T09:25",
+     "start": "2027-05-15T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-05-15T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-05-15T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-05-15T10:50",
+     "start": "2027-05-15T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-05-15T11:15",
+     "start": "2027-05-15T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-05-15T12:50",
+     "start": "2027-05-15T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-05-15T13:45",
+     "start": "2027-05-15T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-05-15T15:00",
+     "start": "2027-05-15T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-05-16T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-05-16T11:00",
+     "start": "2027-05-16T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-05-16T12:15",
+     "start": "2027-05-16T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-05-16T14:00",
+     "start": "2027-05-16T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -952,128 +952,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-05-28T09:00",
+     "start": "2027-05-28T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-05-28T09:50",
+     "start": "2027-05-28T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-05-28T10:45",
+     "start": "2027-05-28T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-05-28T13:15",
+     "start": "2027-05-28T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-05-28T14:05",
+     "start": "2027-05-28T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-05-28T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-05-28T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-05-28T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-05-29T08:40",
+     "start": "2027-05-29T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-05-29T09:25",
+     "start": "2027-05-29T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-05-29T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-05-29T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-05-29T10:50",
+     "start": "2027-05-29T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-05-29T11:15",
+     "start": "2027-05-29T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-05-29T12:50",
+     "start": "2027-05-29T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-05-29T13:45",
+     "start": "2027-05-29T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-05-29T15:00",
+     "start": "2027-05-29T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-05-30T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-05-30T11:00",
+     "start": "2027-05-30T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-05-30T12:15",
+     "start": "2027-05-30T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-05-30T14:00",
+     "start": "2027-05-30T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1086,128 +1086,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-06-11T09:00",
+     "start": "2027-06-11T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-06-11T09:50",
+     "start": "2027-06-11T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-06-11T10:45",
+     "start": "2027-06-11T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-06-11T13:15",
+     "start": "2027-06-11T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-06-11T14:05",
+     "start": "2027-06-11T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-06-11T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-06-11T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-06-11T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-06-12T08:40",
+     "start": "2027-06-12T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-06-12T09:25",
+     "start": "2027-06-12T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-06-12T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-06-12T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-06-12T10:50",
+     "start": "2027-06-12T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-06-12T11:15",
+     "start": "2027-06-12T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-06-12T12:50",
+     "start": "2027-06-12T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-06-12T13:45",
+     "start": "2027-06-12T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-06-12T15:00",
+     "start": "2027-06-12T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-06-13T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-06-13T11:00",
+     "start": "2027-06-13T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-06-13T12:15",
+     "start": "2027-06-13T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-06-13T14:00",
+     "start": "2027-06-13T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1220,128 +1220,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-06-25T09:00",
+     "start": "2027-06-25T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-06-25T09:50",
+     "start": "2027-06-25T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-06-25T10:45",
+     "start": "2027-06-25T12:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-06-25T13:15",
+     "start": "2027-06-25T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-06-25T14:05",
+     "start": "2027-06-25T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-06-25T15:00",
-     "minutes": 60,
+     "title": "MotoGP · 2. Training",
+     "start": "2027-06-25T15:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-06-25T16:00",
+     "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-06-26T08:40",
+     "start": "2027-06-26T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-06-26T09:25",
+     "start": "2027-06-26T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-06-26T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-06-26T11:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-06-26T10:50",
+     "start": "2027-06-26T12:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-06-26T11:15",
+     "start": "2027-06-26T12:25",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-06-26T12:50",
+     "start": "2027-06-26T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-06-26T13:45",
+     "start": "2027-06-26T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-06-26T15:00",
+     "start": "2027-06-26T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-06-27T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-06-27T11:00",
+     "start": "2027-06-27T13:00",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-06-27T12:15",
+     "start": "2027-06-27T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-06-27T14:00",
+     "start": "2027-06-27T16:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1368,29 +1368,36 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-07-09T10:45",
+     "start": "2027-07-09T11:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-07-09T13:15",
+     "start": "2027-07-09T12:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-07-09T14:05",
+     "start": "2027-07-09T13:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-07-09T14:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-07-09T15:00",
-     "minutes": 60,
+     "minutes": 15,
      "confirmed": false
     },
     {
@@ -1409,22 +1416,22 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-07-10T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-07-10T10:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-07-10T10:50",
+     "start": "2027-07-10T11:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-07-10T11:15",
+     "start": "2027-07-10T11:25",
      "minutes": 15,
      "confirmed": false
     },
@@ -1447,14 +1454,7 @@
      "title": "MotoGP · Sprint",
      "start": "2027-07-10T15:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-07-11T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
@@ -1466,7 +1466,7 @@
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-07-11T12:15",
+     "start": "2027-07-11T12:20",
      "minutes": 40,
      "confirmed": false
     },
@@ -1475,7 +1475,7 @@
      "title": "MotoGP · Rennen",
      "start": "2027-07-11T14:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1488,128 +1488,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-07-16T09:00",
+     "start": "2027-07-16T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-07-16T09:50",
+     "start": "2027-07-16T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-07-16T10:45",
+     "start": "2027-07-16T12:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-07-16T13:15",
+     "start": "2027-07-16T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-07-16T14:05",
+     "start": "2027-07-16T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-07-16T15:00",
-     "minutes": 60,
+     "title": "MotoGP · 2. Training",
+     "start": "2027-07-16T15:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-07-16T16:00",
+     "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-07-17T08:40",
+     "start": "2027-07-17T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-07-17T09:25",
+     "start": "2027-07-17T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-07-17T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-07-17T11:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-07-17T10:50",
+     "start": "2027-07-17T12:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-07-17T11:15",
+     "start": "2027-07-17T12:25",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-07-17T12:50",
+     "start": "2027-07-17T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-07-17T13:45",
+     "start": "2027-07-17T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-07-17T15:00",
+     "start": "2027-07-17T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-07-18T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-07-18T11:00",
+     "start": "2027-07-18T13:00",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-07-18T12:15",
+     "start": "2027-07-18T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-07-18T14:00",
+     "start": "2027-07-18T16:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1622,128 +1622,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-08-13T09:00",
+     "start": "2027-08-13T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-08-13T09:50",
+     "start": "2027-08-13T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-08-13T10:45",
+     "start": "2027-08-13T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-08-13T13:15",
+     "start": "2027-08-13T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-08-13T14:05",
+     "start": "2027-08-13T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-08-13T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-08-13T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-08-13T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-08-14T08:40",
+     "start": "2027-08-14T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-08-14T09:25",
+     "start": "2027-08-14T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-08-14T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-08-14T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-08-14T10:50",
+     "start": "2027-08-14T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-08-14T11:15",
+     "start": "2027-08-14T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-08-14T12:50",
+     "start": "2027-08-14T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-08-14T13:45",
+     "start": "2027-08-14T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-08-14T15:00",
+     "start": "2027-08-14T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-08-15T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-08-15T11:00",
+     "start": "2027-08-15T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-08-15T12:15",
+     "start": "2027-08-15T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-08-15T14:00",
+     "start": "2027-08-15T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1756,128 +1756,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-08-27T09:00",
+     "start": "2027-08-27T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-08-27T09:50",
+     "start": "2027-08-27T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-08-27T10:45",
+     "start": "2027-08-27T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-08-27T13:15",
+     "start": "2027-08-27T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-08-27T14:05",
+     "start": "2027-08-27T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-08-27T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-08-27T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-08-27T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-08-28T08:40",
+     "start": "2027-08-28T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-08-28T09:25",
+     "start": "2027-08-28T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-08-28T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-08-28T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-08-28T10:50",
+     "start": "2027-08-28T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-08-28T11:15",
+     "start": "2027-08-28T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-08-28T12:50",
+     "start": "2027-08-28T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-08-28T13:45",
+     "start": "2027-08-28T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-08-28T15:00",
+     "start": "2027-08-28T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-08-29T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-08-29T11:00",
+     "start": "2027-08-29T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-08-29T12:15",
+     "start": "2027-08-29T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-08-29T14:00",
+     "start": "2027-08-29T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1904,29 +1904,36 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-09-10T10:45",
+     "start": "2027-09-10T11:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-09-10T13:15",
+     "start": "2027-09-10T12:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-09-10T14:05",
+     "start": "2027-09-10T13:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-09-10T14:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-09-10T15:00",
-     "minutes": 60,
+     "minutes": 15,
      "confirmed": false
     },
     {
@@ -1945,22 +1952,22 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-09-11T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-09-11T10:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-09-11T10:50",
+     "start": "2027-09-11T11:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-09-11T11:15",
+     "start": "2027-09-11T11:25",
      "minutes": 15,
      "confirmed": false
     },
@@ -1983,14 +1990,7 @@
      "title": "MotoGP · Sprint",
      "start": "2027-09-11T15:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-09-12T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
@@ -2002,7 +2002,7 @@
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-09-12T12:15",
+     "start": "2027-09-12T12:20",
      "minutes": 40,
      "confirmed": false
     },
@@ -2011,7 +2011,7 @@
      "title": "MotoGP · Rennen",
      "start": "2027-09-12T14:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2024,128 +2024,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-09-17T09:00",
+     "start": "2027-09-17T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-09-17T09:50",
+     "start": "2027-09-17T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-09-17T10:45",
+     "start": "2027-09-17T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-09-17T13:15",
+     "start": "2027-09-17T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-09-17T14:05",
+     "start": "2027-09-17T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-09-17T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-09-17T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-09-17T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-09-18T08:40",
+     "start": "2027-09-18T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-09-18T09:25",
+     "start": "2027-09-18T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-09-18T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-09-18T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-09-18T10:50",
+     "start": "2027-09-18T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-09-18T11:15",
+     "start": "2027-09-18T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-09-18T12:50",
+     "start": "2027-09-18T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-09-18T13:45",
+     "start": "2027-09-18T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-09-18T15:00",
+     "start": "2027-09-18T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-09-19T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-09-19T11:00",
+     "start": "2027-09-19T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-09-19T12:15",
+     "start": "2027-09-19T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-09-19T14:00",
+     "start": "2027-09-19T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2158,128 +2158,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-10-01T09:00",
+     "start": "2027-10-01T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-10-01T09:50",
+     "start": "2027-10-01T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-10-01T10:45",
+     "start": "2027-10-01T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-10-01T13:15",
+     "start": "2027-10-01T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-10-01T14:05",
+     "start": "2027-10-01T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-10-01T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-10-01T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-10-01T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-10-02T08:40",
+     "start": "2027-10-02T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-10-02T09:25",
+     "start": "2027-10-02T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-10-02T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-10-02T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-10-02T10:50",
+     "start": "2027-10-02T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-10-02T11:15",
+     "start": "2027-10-02T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-10-02T12:50",
+     "start": "2027-10-02T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-10-02T13:45",
+     "start": "2027-10-02T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-10-02T15:00",
+     "start": "2027-10-02T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-10-03T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-10-03T11:00",
+     "start": "2027-10-03T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-10-03T12:15",
+     "start": "2027-10-03T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-10-03T14:00",
+     "start": "2027-10-03T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2306,29 +2306,36 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-10-15T10:45",
+     "start": "2027-10-15T11:00",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-10-15T13:15",
+     "start": "2027-10-15T12:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-10-15T14:05",
+     "start": "2027-10-15T13:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-10-15T14:15",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-10-15T15:00",
-     "minutes": 60,
+     "minutes": 15,
      "confirmed": false
     },
     {
@@ -2347,22 +2354,22 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-10-16T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-10-16T10:30",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-10-16T10:50",
+     "start": "2027-10-16T11:00",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-10-16T11:15",
+     "start": "2027-10-16T11:25",
      "minutes": 15,
      "confirmed": false
     },
@@ -2385,14 +2392,7 @@
      "title": "MotoGP · Sprint",
      "start": "2027-10-16T15:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-10-17T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
@@ -2404,7 +2404,7 @@
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-10-17T12:15",
+     "start": "2027-10-17T12:20",
      "minutes": 40,
      "confirmed": false
     },
@@ -2413,7 +2413,7 @@
      "title": "MotoGP · Rennen",
      "start": "2027-10-17T14:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2426,128 +2426,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-10-22T09:00",
+     "start": "2027-10-22T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-10-22T09:50",
+     "start": "2027-10-22T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-10-22T10:45",
+     "start": "2027-10-22T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-10-22T13:15",
+     "start": "2027-10-22T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-10-22T14:05",
+     "start": "2027-10-22T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-10-22T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-10-22T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-10-22T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-10-23T08:40",
+     "start": "2027-10-23T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-10-23T09:25",
+     "start": "2027-10-23T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-10-23T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-10-23T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-10-23T10:50",
+     "start": "2027-10-23T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-10-23T11:15",
+     "start": "2027-10-23T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-10-23T12:50",
+     "start": "2027-10-23T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-10-23T13:45",
+     "start": "2027-10-23T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-10-23T15:00",
+     "start": "2027-10-23T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-10-24T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-10-24T11:00",
+     "start": "2027-10-24T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-10-24T12:15",
+     "start": "2027-10-24T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-10-24T14:00",
+     "start": "2027-10-24T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2574,30 +2574,37 @@
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-10-29T11:45",
+     "start": "2027-10-29T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-10-29T14:15",
+     "start": "2027-10-29T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-10-29T15:05",
+     "start": "2027-10-29T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
+     "title": "MotoGP · 2. Training",
+     "start": "2027-10-29T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
      "start": "2027-10-29T16:00",
-     "minutes": 60,
-     "confirmed": false
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
@@ -2615,24 +2622,24 @@
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-10-30T11:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-10-30T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-10-30T11:50",
+     "start": "2027-10-30T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-10-30T12:15",
+     "start": "2027-10-30T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
@@ -2653,35 +2660,28 @@
      "title": "MotoGP · Sprint",
      "start": "2027-10-30T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-10-31T10:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
      "start": "2027-10-31T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-10-31T13:15",
+     "start": "2027-10-31T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
      "start": "2027-10-31T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2694,128 +2694,128 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-11-12T09:00",
+     "start": "2027-11-12T11:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-11-12T09:50",
+     "start": "2027-11-12T12:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-11-12T10:45",
+     "start": "2027-11-12T13:30",
      "minutes": 45,
      "confirmed": false
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-11-12T13:15",
+     "start": "2027-11-12T15:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-11-12T14:05",
+     "start": "2027-11-12T15:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-11-12T15:00",
-     "minutes": 60,
+     "title": "MotoGP · 2. Training",
+     "start": "2027-11-12T16:45",
+     "minutes": 30,
+     "confirmed": false
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-11-12T17:30",
+     "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-11-13T08:40",
+     "start": "2027-11-13T11:10",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-11-13T09:25",
+     "start": "2027-11-13T11:55",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-11-13T10:10",
-     "minutes": 30,
+     "title": "MotoGP · 3. Training",
+     "start": "2027-11-13T13:00",
+     "minutes": 20,
      "confirmed": false
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-11-13T10:50",
+     "start": "2027-11-13T13:30",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-11-13T11:15",
+     "start": "2027-11-13T13:55",
      "minutes": 15,
      "confirmed": false
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-11-13T12:50",
+     "start": "2027-11-13T15:20",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-11-13T13:45",
+     "start": "2027-11-13T16:15",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-11-13T15:00",
+     "start": "2027-11-13T17:30",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-11-14T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-11-14T11:00",
+     "start": "2027-11-14T13:30",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-11-14T12:15",
+     "start": "2027-11-14T14:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-11-14T14:00",
+     "start": "2027-11-14T16:30",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -2828,131 +2828,132 @@
     {
      "key": "m3fp1",
      "title": "Moto3 · 1. Training",
-     "start": "2027-11-26T09:00",
+     "start": "2027-11-26T10:00",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2fp1",
      "title": "Moto2 · 1. Training",
-     "start": "2027-11-26T09:50",
+     "start": "2027-11-26T10:50",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgfp1",
      "title": "MotoGP · 1. Training",
-     "start": "2027-11-26T10:45",
+     "start": "2027-11-26T12:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3p",
      "title": "Moto3 · Practice",
-     "start": "2027-11-26T13:15",
+     "start": "2027-11-26T13:30",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2p",
      "title": "Moto2 · Practice",
-     "start": "2027-11-26T14:05",
+     "start": "2027-11-26T14:20",
      "minutes": 40,
      "confirmed": false
     },
     {
      "key": "mgp",
-     "title": "MotoGP · Practice",
-     "start": "2027-11-26T15:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "MotoGP · 2. Training",
+     "start": "2027-11-26T15:15",
+     "minutes": 30,
+     "confirmed": true
+    },
+    {
+     "key": "mgsq",
+     "title": "MotoGP · Sprint-Qualifying",
+     "start": "2027-11-26T16:00",
+     "minutes": 15,
+     "confirmed": true
     },
     {
      "key": "m3fp2",
      "title": "Moto3 · 2. Training",
-     "start": "2027-11-27T08:40",
+     "start": "2027-11-27T09:40",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "m2fp2",
      "title": "Moto2 · 2. Training",
-     "start": "2027-11-27T09:25",
+     "start": "2027-11-27T10:25",
      "minutes": 30,
      "confirmed": false
     },
     {
      "key": "mgfp2",
-     "title": "MotoGP · 2. Training",
-     "start": "2027-11-27T10:10",
-     "minutes": 30,
-     "confirmed": false
+     "title": "MotoGP · 3. Training",
+     "start": "2027-11-27T11:30",
+     "minutes": 20,
+     "confirmed": true
     },
     {
      "key": "mgq1",
      "title": "MotoGP · Qualifying 1",
-     "start": "2027-11-27T10:50",
+     "start": "2027-11-27T12:00",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgq2",
      "title": "MotoGP · Qualifying 2",
-     "start": "2027-11-27T11:15",
+     "start": "2027-11-27T12:25",
      "minutes": 15,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3q",
      "title": "Moto3 · Qualifying",
-     "start": "2027-11-27T12:50",
+     "start": "2027-11-27T13:50",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "m2q",
      "title": "Moto2 · Qualifying",
-     "start": "2027-11-27T13:45",
+     "start": "2027-11-27T14:45",
      "minutes": 35,
      "confirmed": false
     },
     {
      "key": "mgsp",
      "title": "MotoGP · Sprint",
-     "start": "2027-11-27T15:00",
+     "start": "2027-11-27T16:00",
      "minutes": 30,
-     "confirmed": false
-    },
-    {
-     "key": "mgwu",
-     "title": "MotoGP · Warm-up",
-     "start": "2027-11-28T09:40",
-     "minutes": 10,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m3r",
      "title": "Moto3 · Rennen",
-     "start": "2027-11-28T11:00",
+     "start": "2027-11-28T12:00",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "m2r",
      "title": "Moto2 · Rennen",
-     "start": "2027-11-28T12:15",
+     "start": "2027-11-28T13:20",
      "minutes": 40,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "mgr",
      "title": "MotoGP · Rennen",
-     "start": "2027-11-28T14:00",
+     "start": "2027-11-28T15:00",
      "minutes": 45,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-17",
+ "note": "Neues Format ab 2027: eigenes Sprint-Qualifying am Freitag, kein Warm-up mehr. Zeiten der Moto2/Moto3-Trainings und -Qualifyings noch geschätzt."
 }

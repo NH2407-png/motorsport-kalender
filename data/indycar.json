@@ -42,9 +42,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-03-07T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-03-07T12:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -71,9 +72,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-03-13T16:00",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-03-13T19:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -114,9 +116,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-03-21T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-03-21T11:30",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX) mit 30 Min. Vorberichten."
     }
    ]
   },
@@ -157,9 +160,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-04-04T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-04-04T12:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -200,9 +204,40 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-04-18T12:30",
-     "minutes": 120,
+     "start": "2027-04-18T14:30",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
+    }
+   ]
+  },
+  {
+   "key": "kansas",
+   "name": "Kansas",
+   "venue": "Kansas Speedway",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "p1",
+     "title": "Training",
+     "start": "2027-05-07T12:00",
+     "minutes": 90,
      "confirmed": false
+    },
+    {
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-05-07T17:00",
+     "minutes": 60,
+     "confirmed": false
+    },
+    {
+     "key": "race",
+     "title": "Rennen",
+     "start": "2027-05-08T14:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -229,9 +264,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-05-15T15:00",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-05-15T14:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -309,8 +345,9 @@
      "key": "race",
      "title": "Rennen",
      "start": "2027-06-06T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -337,9 +374,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-06-13T14:00",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-06-13T19:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -380,9 +418,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-06-27T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-06-27T13:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -423,9 +462,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-07-04T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-07-04T13:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -466,9 +506,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-07-18T15:00",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-07-18T17:00",
+     "minutes": 210,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX) mit rund einer Stunde Vorberichten."
     }
    ]
   },
@@ -509,9 +550,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-08-01T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-08-01T11:30",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -552,9 +594,10 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-08-15T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-08-15T12:00",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -581,16 +624,18 @@
     {
      "key": "race1",
      "title": "Rennen 1",
-     "start": "2027-08-28T15:00",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-08-28T14:30",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     },
     {
      "key": "race2",
      "title": "Rennen 2",
      "start": "2027-08-29T12:00",
-     "minutes": 120,
-     "confirmed": false
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX), der Rennstart folgt kurz danach."
     }
    ]
   },
@@ -631,12 +676,13 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-09-05T12:30",
-     "minutes": 120,
-     "confirmed": false
+     "start": "2027-09-05T11:30",
+     "minutes": 150,
+     "confirmed": true,
+     "note": "Beginn der Live-Übertragung (FOX) mit 30 Min. Vorberichten."
     }
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-17"
 }

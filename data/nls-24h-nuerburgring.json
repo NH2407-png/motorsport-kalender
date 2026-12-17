@@ -36,7 +36,7 @@
    "sessions": [
     {
      "key": "t",
-     "title": "Testfahrten / Prolog",
+     "title": "Testfahrten / Prolog (Samstag: 4h-Rennen)",
      "date": "2027-04-02",
      "days": 2
     }
@@ -235,5 +235,5 @@
    ]
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-17"
 }

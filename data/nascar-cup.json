@@ -181,9 +181,9 @@
     {
      "key": "race",
      "title": "Rennen",
-     "start": "2027-03-21T12:30",
+     "start": "2027-03-21T13:00",
      "minutes": 210,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -1117,5 +1117,5 @@
    ]
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-17"
 }

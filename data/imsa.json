@@ -12,46 +12,45 @@
    "tz": "America/New_York",
    "sessions": [
     {
-     "key": "roarq",
-     "title": "Qualifying (Roar)",
-     "start": "2027-01-24T14:05",
-     "minutes": 45,
-     "confirmed": false
+     "key": "roar",
+     "title": "Roar Before the 24 (Testtage)",
+     "date": "2027-01-23",
+     "days": 2
     },
     {
      "key": "p1",
      "title": "1. Training",
-     "start": "2027-01-28T11:30",
+     "start": "2027-01-28T09:55",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
-     "key": "p2",
-     "title": "2. Training",
-     "start": "2027-01-28T15:45",
-     "minutes": 90,
-     "confirmed": false
+     "key": "q",
+     "title": "Qualifying",
+     "start": "2027-01-28T14:10",
+     "minutes": 75,
+     "confirmed": true
     },
     {
      "key": "night",
-     "title": "Nachttraining",
-     "start": "2027-01-28T19:00",
+     "title": "2. Training (Nacht)",
+     "start": "2027-01-28T18:15",
      "minutes": 90,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "p4",
-     "title": "Abschlusstraining",
-     "start": "2027-01-29T10:00",
-     "minutes": 60,
-     "confirmed": false
+     "title": "3. Training",
+     "start": "2027-01-29T11:05",
+     "minutes": 75,
+     "confirmed": true
     },
     {
      "key": "race",
      "title": "Rennen (24h)",
      "start": "2027-01-30T13:40",
      "minutes": 1440,
-     "confirmed": false
+     "confirmed": true
     }
    ]
   },
@@ -430,5 +429,5 @@
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-17"
 }

@@ -13,47 +13,48 @@
    "sessions": [
     {
      "key": "shake",
-     "title": "Shakedown",
-     "start": "2027-01-21T09:00",
+     "title": "Shakedown (Gap)",
+     "start": "2027-01-20T14:01",
      "minutes": 180,
-     "confirmed": false
+     "confirmed": true
     },
     {
      "key": "day0",
      "title": "Donnerstag: WP 1–3",
-     "start": "2027-01-21T17:00",
-     "minutes": 240,
-     "confirmed": false
+     "start": "2027-01-21T15:05",
+     "minutes": 310,
+     "confirmed": true
     },
     {
      "key": "day1",
      "title": "Freitag: WP 4–9",
-     "start": "2027-01-22T08:00",
-     "minutes": 660,
-     "confirmed": false
+     "start": "2027-01-22T09:25",
+     "minutes": 490,
+     "confirmed": true
     },
     {
      "key": "day2",
      "title": "Samstag: WP 10–15",
      "start": "2027-01-23T08:05",
-     "minutes": 660,
-     "confirmed": false
+     "minutes": 670,
+     "confirmed": true
     },
     {
      "key": "day3",
-     "title": "Sonntag: WP 16–18",
-     "start": "2027-01-24T08:00",
-     "minutes": 300,
-     "confirmed": false
+     "title": "Sonntag: WP 16–17",
+     "start": "2027-01-24T08:15",
+     "minutes": 150,
+     "confirmed": true
     },
     {
      "key": "ps",
-     "title": "Power Stage (Col de Turini)",
+     "title": "WP 18 Power Stage (Col de Turini)",
      "start": "2027-01-24T13:15",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     }
-   ]
+   ],
+   "note": "Zeitplan laut ACM, Stand 20.11.2026; kleine Änderungen bis zum Roadbook möglich."
   },
   {
    "key": "r02",
@@ -63,40 +64,48 @@
    "sessions": [
     {
      "key": "shake",
-     "title": "Shakedown",
-     "start": "2027-02-18T09:00",
+     "title": "Shakedown (Umeå)",
+     "start": "2027-02-18T10:55",
      "minutes": 180,
-     "confirmed": false
+     "confirmed": true
+    },
+    {
+     "key": "day0",
+     "title": "Donnerstag: WP 1",
+     "start": "2027-02-18T19:05",
+     "minutes": 30,
+     "confirmed": true
     },
     {
      "key": "day1",
-     "title": "Tag 1 (Wertungsprüfungen)",
-     "start": "2027-02-19T08:00",
-     "minutes": 660,
-     "confirmed": false
+     "title": "Freitag: WP 2–8",
+     "start": "2027-02-19T08:58",
+     "minutes": 635,
+     "confirmed": true
     },
     {
      "key": "day2",
-     "title": "Tag 2 (Wertungsprüfungen)",
-     "start": "2027-02-20T08:00",
-     "minutes": 660,
-     "confirmed": false
+     "title": "Samstag: WP 9–15",
+     "start": "2027-02-20T10:20",
+     "minutes": 515,
+     "confirmed": true
     },
     {
      "key": "day3",
-     "title": "Tag 3 (Wertungsprüfungen)",
-     "start": "2027-02-21T08:00",
-     "minutes": 300,
-     "confirmed": false
+     "title": "Sonntag: WP 16–17",
+     "start": "2027-02-21T08:33",
+     "minutes": 195,
+     "confirmed": true
     },
     {
      "key": "ps",
-     "title": "Power Stage",
+     "title": "WP 18 Power Stage",
      "start": "2027-02-21T13:15",
      "minutes": 30,
-     "confirmed": false
+     "confirmed": true
     }
-   ]
+   ],
+   "note": "Zeitplan laut wrc.com, Version 0.4; kleine Änderungen möglich."
   },
   {
    "key": "r03",
@@ -658,5 +667,5 @@
    ]
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-17"
 }
